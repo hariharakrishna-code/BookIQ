@@ -1,5 +1,15 @@
 # BookIQ — Intelligent Book Analytics
 
+
+## Live Application
+
+[Launch BookIQ on Streamlit Cloud](https://bookiq-lscx8gxtqfkjjjgy5d7rxl.streamlit.app/)
+
+The deployed application is publicly accessible.
+All nine application pages were successfully verified
+in an incognito browser on December 9, 2026.
+
+
 An interactive data science research platform for book-rating
 prediction, natural language processing, content-based
 recommendations, and analytical exploration.
