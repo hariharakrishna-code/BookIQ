@@ -1,0 +1,63 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Credentials and configuration secrets
+.env
+.env.*
+!.env.example
+secrets.toml
+credentials.json
+kaggle.json
+*.pem
+*.key
+
+# Development backups
+*backup*/
+*.bak
+*.log
+
+# Raw and processed research datasets
+/data/
+/Data/
+/book-crossings/
+/raw_data/
+/artifacts/
+
+BX-Books.csv
+BX-Book-Ratings.csv
+BX-Users.csv
+clean_data.csv
+explicit_ratings.csv
+consolidated_ratings.csv
+train_ratings.csv
+validation_ratings.csv
+test_ratings.csv
+evaluation_splits.csv
+
+# Large external metadata dumps
+*.gz
+*.zip
+
+# Publication hold: analytical data and notebook
+# outputs require redistribution and privacy review.
+/streamlit_app/data/
+/research/
+/notebooks/
+
+# Generated research outputs
+/results/
+/figures/
