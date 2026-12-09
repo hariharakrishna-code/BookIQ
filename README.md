@@ -479,3 +479,16 @@ Python 3.11.14 environment on macOS ARM64.
 See [VALIDATION_REPORT.md](VALIDATION_REPORT.md)
 for testing methodology, results, resolved test
 issues and validation limitations.
+
+### Public Deployment Data
+
+The public application includes all 1,130 book records,
+precomputed rating predictions, recommendation similarities,
+and analytical results.
+
+Full-text book descriptions are withheld from the public
+deployment pending redistribution permission. Description
+availability and original research statistics are preserved.
+
+The deployed application uses precomputed research results
+and does not retrain models using the replacement messages.
