@@ -1,4 +1,5 @@
 streamlit==1.63.0
 pandas==3.0.5
-numpy==1.26.4
+numpy==1.26.4; python_version < "3.13"
+numpy>=2.3.3,<3; python_version >= "3.13"
 plotly==7.0.0
