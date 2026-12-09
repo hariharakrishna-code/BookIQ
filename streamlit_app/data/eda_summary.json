@@ -1,0 +1,13 @@
+{
+    "original_rating_records": 1149780,
+    "explicit_rating_records": 433671,
+    "zero_rating_records": 716109,
+    "invalid_or_missing_rating_records": 0,
+    "final_book_population": 1130,
+    "unique_authors": 484,
+    "unique_publishers": 186,
+    "mean_book_rating": 7.779396772825779,
+    "median_book_rating": 7.770157553290083,
+    "books_with_descriptions": 1000,
+    "books_without_descriptions": 130
+}

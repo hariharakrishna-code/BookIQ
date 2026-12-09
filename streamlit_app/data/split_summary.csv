@@ -1,0 +1,4 @@
+dataset,isbn_count,unique_groups,with_description,without_description,population_percentage,description_coverage_percentage
+Training,894,737,793,101,79.12,88.7
+Testing,236,185,207,29,20.88,87.71
+Total,1130,922,1000,130,100.0,88.5

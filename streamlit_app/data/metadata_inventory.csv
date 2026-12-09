@@ -1,0 +1,27 @@
+column,dtype,missing_count,blank_count,missing_or_blank_pct,unique_nonmissing_values,eligibility
+isbn,str,0,0,0.0,894,Excluded: identifier or split control
+title,str,0,0,0.0,821,Candidate: title-derived features
+author,str,0,0,0.0,411,Candidate: categorical metadata
+year,float64,8,0,0.8948545861297539,33,Candidate: numerical metadata
+publisher,str,0,0,0.0,169,Candidate: categorical metadata
+mean_rating,float64,0,0,0.0,697,Excluded: rating-derived or target
+usable_work_key,str,1,0,0.11185682326621924,742,Excluded: identifier or split control
+work_metadata_eligible,bool,0,0,0.0,2,Requires manual eligibility review
+final_description,str,101,0,11.297539149888143,656,Text representation input
+final_description_source,str,0,0,0.0,3,Requires manual eligibility review
+final_description_word_count,float64,101,0,11.297539149888143,257,Candidate: text length feature
+has_final_description,bool,0,0,0.0,2,Candidate: availability indicator
+final_description_status,str,0,0,0.0,3,Requires manual eligibility review
+model_text,str,0,101,11.297539149888143,657,Text representation input
+description_missing,int64,0,0,0.0,2,Candidate: availability indicator
+eligible_group_work_key,str,5,0,0.5592841163310962,740,Excluded: identifier or split control
+normalized_group_description,str,0,101,11.297539149888143,657,Excluded: identifier or split control
+normalized_group_title,str,0,0,0.0,810,Requires manual eligibility review
+normalized_group_author,str,0,0,0.0,376,Requires manual eligibility review
+title_author_group_key,str,0,0,0.0,814,Excluded: identifier or split control
+split_group,str,0,0,0.0,737,Excluded: identifier or split control
+dataset_split,str,0,0,0.0,1,Excluded: identifier or split control
+processed_tokens,object,0,0,0.0,657,Text representation input
+processed_text,str,0,101,11.297539149888143,657,Text representation input
+processed_token_count,int64,0,0,0.0,171,Candidate: text length feature
+has_processed_text,bool,0,0,0.0,2,Candidate: availability indicator

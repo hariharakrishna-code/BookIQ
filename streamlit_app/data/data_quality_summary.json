@@ -1,0 +1,14 @@
+{
+    "total_books": 1130,
+    "edition_metadata_eligible": 1127,
+    "work_metadata_eligible": 1123,
+    "external_metadata_eligible": 1127,
+    "books_with_original_descriptions": 1046,
+    "books_with_final_descriptions": 1000,
+    "books_without_final_descriptions": 130,
+    "description_records_reviewed": 1385,
+    "flagged_description_records": 159,
+    "eligible_description_records": 1321,
+    "selected_description_records": 1000,
+    "final_description_coverage_pct": 88.49557522123894
+}

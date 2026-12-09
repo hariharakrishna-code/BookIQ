@@ -1,0 +1,32 @@
+{
+    "total_books": 1130,
+    "training_books": 894,
+    "testing_books": 236,
+    "books_with_descriptions": 1000,
+    "books_without_descriptions": 130,
+    "recommendation_eligible_books": 1000,
+    "selected_experiment": "E06",
+    "selected_model": "Ridge Regression",
+    "text_representation": "TF-IDF + Truncated SVD",
+    "ridge_alpha": 1.0,
+    "svd_components": 300,
+    "cv_rmse": 0.5018725017757901,
+    "test_rmse": 0.4837391565099671,
+    "test_mae": 0.38681328525280867,
+    "test_r2": 0.16125504835303484,
+    "baseline_test_rmse": 0.52918867987572,
+    "extended_metadata_test_rmse": 0.48611055268801767,
+    "baseline_improvement_pct": 8.588529024548814,
+    "incremental_nlp_improvement_pct": 0.4878306313116576,
+    "nlp_bootstrap_ci": [
+        -0.018545344034969758,
+        0.02283090472699116
+    ],
+    "recommendation_query_success_pct": 100.0,
+    "full_top_5_availability_pct": 100.0,
+    "eligible_catalog_coverage_pct": 80.2,
+    "connected_group_coverage_pct": 98.15270935960592,
+    "mean_top_1_similarity": 0.2179674655199051,
+    "mean_top_5_similarity": 0.15337038040161133,
+    "overall_pair_similarity": 0.01914149336516857
+}

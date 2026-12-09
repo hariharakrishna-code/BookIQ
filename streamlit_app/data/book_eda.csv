@@ -1,0 +1,1131 @@
+isbn,title,author,year,publisher,explicit_rating_count,mean_rating,rating_std,has_final_description,final_description_word_count,final_description_source
+000649840X,Angelas Ashes,Frank Mccourt,,Harpercollins Uk,43,7.767441860465116,1.7706228296485524,True,212.0,work
+002542730X,Politically Correct Bedtime Stories: Modern Tales for Our Life and Times,James Finn Garner,1994.0,John Wiley & Sons Inc,77,7.805194805194805,1.762466580787764,True,42.0,work
+0028604199,Once upon a More Enlightened Time: More Politically Correct Bedtime Stories,James Finn Garner,1995.0,MacMillan Publishing Company.,33,7.909090909090909,1.646276791043132,True,11.0,work
+006000438X,The Death of Vishnu: A Novel,Manil Suri,2002.0,Perennial,35,7.542857142857143,1.5967403771223336,True,175.0,work
+0060008032,Angels,Marian Keyes,2003.0,HarperTorch,35,7.257142857142857,1.615055219286492,True,128.0,work
+0060096195,The Boy Next Door,Meggin Cabot,2002.0,Avon Trade,53,8.132075471698114,1.2253372510496323,True,260.0,work
+006016848X,"Men Are from Mars, Women Are from Venus: A Practical Guide for Improving Communication and Getting What You Want in Your Relationships",John Gray,1992.0,HarperCollins Publishers,57,6.947368421052632,1.7669692841495064,True,108.0,work
+0060173289,Divine Secrets of the Ya-Ya Sisterhood : A Novel,Rebecca Wells,1996.0,HarperCollins,59,7.610169491525424,1.9120033648843422,True,262.0,work
+0060175400,The Poisonwood Bible,Barbara Kingsolver,1999.0,HarperCollins,78,8.384615384615385,1.684387971093013,True,107.0,work
+0060175966,The Professor and the Madman,Simon Winchester,1998.0,HarperCollins Publishers,34,8.147058823529411,1.39549823710683,True,112.0,work
+0060188731,Bel Canto,Ann Patchett,2001.0,HarperCollins Publishers,45,7.911111111111111,1.9048051943132733,True,185.0,work
+006019491X,Daughter of Fortune : A Novel (Oprah's Book Club (Hardcover)),Isabel Allende,1999.0,HarperCollins,40,8.1,1.3737465148925718,True,31.0,work
+0060199652,Prodigal Summer,Barbara Kingsolver,2000.0,HarperCollins,60,8.266666666666667,1.549922542259983,True,67.0,work
+0060248025,Falling Up,Shel Silverstein,1996.0,HarperCollins,30,8.766666666666667,1.4781939897267773,False,,unavailable
+0060391626,I Know This Much Is True (Oprah's Book Club),Wally Lamb,1998.0,Regan Books,75,8.36,1.7135390909507189,False,,unavailable
+0060392452,Stupid White Men ...and Other Sorry Excuses for the State of the Nation!,Michael Moore,2002.0,Regan Books,158,7.80379746835443,2.145826524825162,True,151.0,edition
+0060502258,The Divine Secrets of the Ya-Ya Sisterhood: A Novel,Rebecca Wells,2002.0,HarperTorch,166,7.771084337349397,1.8011800926552113,True,58.0,work
+0060512822,The Poisonwood Bible,Barbara Kingsolver,2003.0,HarperTorch,34,8.264705882352942,1.5629968015906275,True,107.0,work
+0060517794,Little Altars Everywhere,Rebecca Wells,2003.0,HarperTorch,30,8.0,1.4142135623730951,True,36.0,work
+0060740450,One Hundred Years of Solitude (Oprah's Book Club),Gabriel Garcia Marquez,2004.0,Perennial,31,6.516129032258065,2.718712535275174,False,,unavailable
+0060809833,Brave New World,Aldous Huxley,1989.0,Harpercollins,30,8.266666666666667,2.083321839048751,True,111.0,work
+0060914653,The Unbearable Lightness of Being,Milan Kundera,1988.0,Harpercollins,30,8.133333333333333,1.7952683659406263,True,30.0,work
+0060915544,The Bean Trees,Barbara Kingsolver,1989.0,Perennial,117,8.521367521367521,1.2498157836553254,True,27.0,work
+0060916508,Their Eyes Were Watching God: A Novel,Zora Neale Hurston,1990.0,Perennial,52,8.403846153846153,1.683362826974571,True,46.0,work
+0060920084,The Lost Continent: Travels in Small-Town America,Bill Bryson,1990.0,Perennial,37,7.405405405405405,1.4806053465364066,True,41.0,work
+0060921145,Animal Dreams,Barbara Kingsolver,1991.0,Perennial,67,7.970149253731344,1.517275761014311,True,165.0,work
+0060922532,Pigs in Heaven,Barbara Kingsolver,1994.0,Perennial,53,7.716981132075472,1.5489122546852285,True,30.0,work
+0060926317,Mutant Message Down Under,Marlo Morgan,1995.0,Perennial,40,7.55,1.9074751737471023,True,155.0,work
+0060928336,Divine Secrets of the Ya-Ya Sisterhood: A Novel,Rebecca Wells,1997.0,Perennial,320,7.8875,1.6342244812670053,True,58.0,work
+0060929790,One Hundred Years of Solitude,Gabriel Garcia Marquez,1998.0,Perennial,41,8.24390243902439,1.7857839707657537,False,,unavailable
+0060929871,Brave New World,Aldous Huxley,1998.0,Perennial,69,7.855072463768116,1.6827442775107901,True,111.0,work
+006092988X,A Tree Grows in Brooklyn,Betty Smith,1998.0,Perennial,35,8.971428571428572,1.3169866292079828,True,125.0,work
+0060930187,The Bell Jar : A Novel (Perennial Classics),Sylvia Plath,2000.0,Perennial,42,8.023809523809524,2.0540037670435356,True,32.0,work
+0060930535,The Poisonwood Bible: A Novel,Barbara Kingsolver,1999.0,Perennial,218,8.178899082568808,1.684878444356512,True,107.0,work
+0060931418,Their Eyes Were Watching God,Zora Neale Hurston,1998.0,Perennial,33,8.0,1.299038105676658,True,46.0,work
+0060932759,Daughter of Fortune,Isabel Allende,2000.0,Perennial,52,7.480769230769231,1.2755680720705076,True,31.0,work
+0060934417,Bel Canto: A Novel,Ann Patchett,2002.0,Perennial,159,8.150943396226415,1.510254732664404,True,185.0,work
+0060934913,Kitchen Confidential: Adventures in the Culinary Underbelly,Anthony Bourdain,2001.0,Ecco,30,8.133333333333333,1.357821107848725,True,27.0,work
+0060938455,Fast Food Nation: The Dark Side of the All-American Meal,Eric Schlosser,2002.0,Perennial,154,8.415584415584416,1.435776753184246,True,294.0,work
+0060958022,Five Quarters of the Orange,Joanne Harris,2002.0,Perennial,67,7.597014925373134,1.91532655252418,False,,unavailable
+0060959037,Prodigal Summer: A Novel,Barbara Kingsolver,2001.0,Perennial,138,8.159420289855072,1.297084753808871,True,67.0,work
+0060964049,"Tales of the City (Tales of the City Series, V. 1)",Armistead Maupin,1989.0,Perennial,41,8.146341463414634,1.7827082712793487,True,37.0,work
+0060976845,Little Altars Everywhere: A Novel,Rebecca Wells,1996.0,Perennial,186,7.596774193548387,1.7033481568165765,False,,unavailable
+0060977493,The God of Small Things,Arundhati Roy,1998.0,Perennial,97,7.680412371134021,1.9447921469517921,True,83.0,work
+0060987103,Wicked: The Life and Times of the Wicked Witch of the West,Gregory Maguire,1996.0,Regan Books,156,7.871794871794871,1.695222694355347,True,152.0,work
+0060987529,Confessions of an Ugly Stepsister : A Novel,Gregory Maguire,2000.0,Regan Books,99,7.4646464646464645,1.4092488324268917,True,321.0,work
+0060987561,I Know This Much Is True,Wally Lamb,1999.0,Regan Books,94,8.26595744680851,1.7850967981638748,True,74.0,work
+006099486X,"The Professor and the Madman: A Tale of Murder, Insanity, and the Making of The Oxford English Dictionary",Simon Winchester,1999.0,Perennial,55,7.672727272727273,1.440865807802474,True,112.0,work
+0061000043,A Thief of Time (Joe Leaphorn/Jim Chee Novels),Tony Hillerman,1990.0,HarperTorch,34,7.764705882352941,1.4986625053069271,True,59.0,work
+0061000175,Skinwalkers (Joe Leaphorn/Jim Chee Novels),Tony Hillerman,1990.0,HarperTorch,36,7.416666666666667,1.841970994032518,True,179.0,work
+0061009059,One for the Money (Stephanie Plum Novels (Paperback)),Janet Evanovich,1995.0,HarperTorch,134,7.940298507462686,1.4076119276259167,True,155.0,work
+006101351X,The Perfect Storm : A True Story of Men Against the Sea,Sebastian Junger,1998.0,HarperTorch,119,7.38655462184874,1.7855789722269262,True,282.0,work
+0061015725,Prey,Michael Crichton,2003.0,Avon Books,77,7.571428571428571,1.665663858713865,True,112.0,work
+0061020710,The Color of Magic,Terry Pratchett,2000.0,HarperTorch,45,7.311111111111111,1.8928360422467347,True,69.0,work
+0061097101,The Saving Graces: A Novel,Patricia Gaffney,2000.0,HarperTorch,83,7.481927710843373,1.7062399524094947,True,38.0,work
+0061097314,The Bean Trees,Barbara Kingsolver,1998.0,HarperTorch,72,7.861111111111111,1.4661010433017838,True,27.0,work
+0061097853,The First Eagle (Jim Chee Novels),Tony Hillerman,1999.0,HarperTorch,31,7.870967741935484,1.499820777823603,True,171.0,work
+0061097861,Hunting Badger (Joe Leaphorn/Jim Chee Novels),Tony Hillerman,2000.0,HarperCollins,32,7.84375,1.272776365831545,True,104.0,work
+0062502182,The Alchemist: A Fable About Following Your Dream,Paulo Coelho,1995.0,HarperSanFrancisco,105,8.076190476190476,1.7247922845689057,True,84.0,work
+0064400026,Little House on the Prairie,Laura Ingalls Wilder,1953.0,HarperTrophy,30,8.233333333333333,2.0457413011581815,True,129.0,work
+0064400557,Charlotte's Web (Trophy Newbery),E. B. White,1974.0,HarperTrophy,68,9.073529411764707,1.1758284024286274,True,88.0,work
+0064401847,Bridge to Terabithia,Katherine Paterson,1987.0,HarperTrophy,38,8.473684210526315,1.6883838763142727,True,34.0,work
+0064407667,"The Bad Beginning (A Series of Unfortunate Events, Book 1)",Lemony Snicket,1999.0,HarperCollins,113,7.371681415929204,2.1802469153478214,True,43.0,work
+0064407675,"The Reptile Room (A Series of Unfortunate Events, Book 2)",Lemony Snicket,1999.0,HarperCollins,48,7.958333333333333,1.809647118925527,True,50.0,work
+0064407683,"The Wide Window (A Series of Unfortunate Events, Book 3)",Lemony Snicket,2000.0,HarperCollins,30,8.266666666666667,1.5521583045227214,True,28.0,work
+0064471047,"The Lion, the Witch, and the Wardrobe (The Chronicles of Narnia, Book 2)",C. S. Lewis,1994.0,HarperCollins,42,8.714285714285714,1.5816896535916094,True,134.0,work
+0064471101,The Magician's Nephew (rack) (Narnia),C. S. Lewis,2002.0,HarperCollins,37,8.72972972972973,1.1462171756756283,True,91.0,work
+0064472272,"Angus, Thongs and Full-Frontal Snogging: Confessions of Georgia Nicolson",Louise Rennison,2001.0,HarperTempest,57,7.947368421052632,1.7156949095210343,True,43.0,work
+0066214122,Prey: A Novel,Michael Crichton,2002.0,HarperCollins,91,7.813186813186813,1.8791965653916385,True,112.0,work
+0070212570,Fried Green Tomatoes at the Whistle Stop Cafe,Fannie Flagg,1989.0,McGraw-Hill,86,8.593023255813954,1.161924437927357,True,101.0,work
+0099245027,The Testament,John Grisham,1999.0,Trafalgar Square,35,6.857142857142857,1.6114089038671047,True,159.0,work
+0099771519,Memoirs of a Geisha Uk,Arthur Golden,,Trafalgar Square,86,8.174418604651162,1.4323313818437762,True,204.0,work
+0140042393,The Grapes of Wrath,John Steinbeck,1976.0,Penguin USA,31,9.129032258064516,1.4546920747216798,True,107.0,work
+0140042598,On the Road,Jack Kerouac,1991.0,Penguin Books,49,8.26530612244898,2.128922949561601,True,68.0,work
+0140067477,The Tao of Pooh,Benjamin Hoff,1983.0,Penguin Books,101,8.03960396039604,1.7431052296359386,True,151.0,work
+0140119906,Love in the Time of Cholera (Penguin Great Books of the 20th Century),Gabriel Garcia Marquez,1994.0,Penguin Books,60,8.116666666666667,1.508076186838959,False,,unavailable
+0140177396,Of Mice and Men (Penguin Great Books of the 20th Century),John Steinbeck,1993.0,Penguin Books,51,8.294117647058824,1.4872002911115747,True,208.0,work
+0140179836,The Liar's Club: A Memoir,Mary Karr,1998.0,Penguin USA (Paper),38,8.0,1.3754606108107539,True,179.0,work
+0140185216,On the Road (Penguin 20th Century Classics),Jack Kerouac,1998.0,Penguin USA (Paper),33,7.454545454545454,1.9699446231256905,True,68.0,work
+014023313X,The Stone Diaries,Carol Shields,1995.0,Penguin Books,60,7.416666666666667,1.778322068279836,True,66.0,work
+0140244824,Songs in Ordinary Time (Oprah's Book Club (Paperback)),Mary McGarry Morris,1996.0,Penguin Books,66,6.53030303030303,1.9152802323154616,True,155.0,work
+014025448X,At Home in Mitford (The Mitford Years),Jan Karon,1996.0,Viking Books,83,7.771084337349397,1.9338152685301848,True,65.0,work
+0140254544,A Light in the Window (The Mitford Years),Jan Karon,1996.0,Penguin Books,44,8.090909090909092,1.4756659012149247,True,34.0,work
+014028009X,Bridget Jones's Diary,Helen Fielding,1999.0,Penguin Books,131,7.732824427480916,1.8431763031033648,True,66.0,work
+0140280553,"Galileo's Daughter: A Historical Memoir of Science, Faith, and Love",Dava Sobel,2000.0,Penguin Books,36,7.277777777777778,1.6666666666666667,True,414.0,work
+0140293248,The Girls' Guide to Hunting and Fishing,Melissa Bank,2000.0,Penguin Books,165,6.909090909090909,1.8139640657766756,True,49.0,work
+014029628X,Girl in Hyacinth Blue,Susan Vreeland,2000.0,Penguin Books,80,7.8625,1.4819056325547413,True,56.0,edition
+0140298479,Bridget Jones: The Edge of Reason,Helen Fielding,2001.0,Penguin Books,113,7.539823008849558,1.837289337924645,True,200.0,work
+014038572X,The Outsiders (Now in Speak!),S. E. Hinton,1997.0,Puffin Books,49,8.10204081632653,1.5033975128463708,True,122.0,work
+0140430725,"Pride and Prejudice (The Penguin English Library, El 72)",Jane Austen,1985.0,Penguin Books,33,8.787878787878787,1.5763402186230246,True,115.0,work
+0140440046,Candide (Penguin Classics),Francois M. Voltaire,1990.0,Penguin Books,30,7.633333333333334,1.828572711411701,True,96.0,work
+014100018X,Chocolat,Joanne Harris,2000.0,Penguin Books,52,7.846153846153846,1.4737522523672242,True,191.0,work
+0141000198,Bridget Jones's Diary,Helen Fielding,2001.0,Penguin Putnam,78,7.5256410256410255,1.8567137494471102,True,66.0,work
+014131088X,Speak,Laurie Halse Anderson,2001.0,Speak,40,8.375,1.7495420646264654,True,202.0,work
+0142000205,Icy Sparks,Gwyn Hyman Rubio,2001.0,Penguin Books,129,7.27906976744186,1.6392487998796816,True,181.0,work
+0142000663,The Grapes of Wrath: John Steinbeck Centennial Edition (1902-2002),John Steinbeck,2002.0,Penguin Books,35,8.457142857142857,1.4621269185848471,True,107.0,work
+0142001430,Year of Wonders,Geraldine Brooks,2002.0,Penguin Books,88,8.318181818181818,1.2275145858669854,True,42.0,work
+0142001740,The Secret Life of Bees,Sue Monk Kidd,2003.0,Penguin Books,307,8.452768729641694,1.4885896586465415,True,155.0,work
+0142001805,The Eyre Affair: A Novel,Jasper Fforde,2003.0,Penguin Books,68,8.382352941176471,1.4354718581925814,True,291.0,work
+0142002267,"Word Freak: Heartbreak, Triumph, Genius, and Obsession in the World of Competitive Scrabble Players",Stefan Fatsis,2002.0,Penguin Books,37,8.08108108108108,1.3411930505332923,True,80.0,work
+0142004235,East of Eden (Oprah's Book Club),John Steinbeck,2003.0,Penguin Books,69,8.63768115942029,1.7902597124501705,True,257.0,work
+015100692X,The Crimson Petal and the White,Michel Faber,2002.0,Harcourt,35,7.628571428571429,1.8800143035393655,True,30.0,work
+0151008116,Life of Pi,Yann Martel,2002.0,Harcourt,94,8.138297872340425,1.403536729543698,True,67.0,work
+0156005891,Eden Close,Anita Shreve,1998.0,Harvest Books,33,7.909090909090909,1.4440316037840975,True,143.0,work
+0156006529,Where or When  : A Novel,Anita Shreve,1999.0,Harvest Books,30,6.866666666666666,1.6965143440419919,True,285.0,work
+0156007754,Blindness (Harvest Book),Jose Saramago,1999.0,Harvest Books,47,8.425531914893616,1.3632550696142165,False,,unavailable
+0156027321,Life of Pi,Yann Martel,2003.0,Harvest Books,226,8.030973451327434,1.7947865064504127,True,67.0,work
+0156028778,The Crimson Petal and the White,Michel Faber,2003.0,Harvest Books,37,6.945945945945946,2.320751146910389,True,55.0,work
+0156528207,The Little Prince,Antoine de Saint-ExupÃ©ry,1968.0,Harcourt,51,8.980392156862745,1.3189419407757321,False,,unavailable
+0156628708,Mrs Dalloway,Virginia Woolf,1990.0,Harvest Books,53,7.056603773584905,1.9356483145648626,True,99.0,work
+0310205719,The Purpose-Driven Life: What on Earth Am I Here For?,Rick Warren,2002.0,Zondervan Publishing Company,34,8.352941176470589,2.333969864794374,True,15.0,work
+031205436X,Generation X: Tales for an Accelerated Culture,Douglas Coupland,1992.0,St. Martin's Press,34,7.4411764705882355,1.7954686477029151,True,21.0,work
+0312144075,The Samurai's Garden : A Novel,Gail Tsukiyama,1996.0,St. Martin's Griffin,40,8.1,1.565657066947309,True,126.0,work
+0312195516,The Red Tent (Bestselling Backlist),Anita Diamant,1998.0,Picador USA,383,8.182767624020888,1.694776596745351,True,38.0,work
+0312199430,One Thousand White Women : The Journals of May Dodd: A Novel,Jim Fergus,1999.0,St. Martin's Griffin,39,7.871794871794871,1.9218889718121093,True,68.0,work
+0312201656,I Capture the Castle,Dodie Smith,1999.0,St. Martin's Griffin,40,8.1,1.4641003188271435,True,140.0,work
+0312243022,The Hours : A Novel,Michael Cunningham,2000.0,Picador,73,7.52054794520548,1.9938070022579073,True,144.0,work
+0312244266,Winter Solstice,Rosamunde Pilcher,2000.0,Thomas Dunne Books,38,7.394736842105263,1.5163874867451677,True,98.0,work
+0312263120,Digital Fortress : A Thriller,Dan Brown,2000.0,St. Martin's Griffin,46,7.413043478260869,1.557435027451964,True,58.0,work
+0312265840,Seven Up (A Stephanie Plum Novel),Janet Evanovich,2001.0,St. Martin's Press,42,8.023809523809524,1.5379443873052336,True,113.0,work
+0312265859,Hard Eight : A Stephanie Plum Novel (A Stephanie Plum Novel),Janet Evanovich,2002.0,St. Martin's Press,52,8.384615384615385,1.4024327064887148,True,244.0,work
+0312265867,To the Nines: A Stephanie Plum Novel,Janet Evanovich,2003.0,St. Martin's Press,57,8.701754385964913,1.3224019310209436,True,193.0,work
+0312274920,Round Ireland With a Fridge,Tony Hawks,2001.0,St. Martin's Press,41,7.902439024390244,1.1576890352935993,True,174.0,work
+0312278586,The Nanny Diaries: A Novel,Emma McLaughlin,2002.0,St. Martin's Press,226,7.54424778761062,1.741082067277439,False,,unavailable
+0312282990,The Amazing Adventures of Kavalier & Clay,Michael Chabon,2001.0,Picador,94,8.106382978723405,1.9754846151396361,True,952.0,work
+0312283709,Running with Scissors,Augusten Burroughs,2002.0,St. Martin's Press,31,7.516129032258065,1.786448389812134,True,114.0,work
+0312291639,The Nanny Diaries: A Novel,Emma McLaughlin,2003.0,St. Martin's Griffin,167,7.293413173652695,1.7156662173112223,False,,unavailable
+0312305060,The Hours: A Novel,Michael Cunningham,2002.0,Picador,129,7.627906976744186,1.8543435809684974,True,144.0,work
+0312306326,Visions of Sugar Plums,Janet Evanovich,2002.0,St. Martin's Press,56,7.428571428571429,1.8863831950167385,True,266.0,work
+0312421273,The Corrections: A Novel,Jonathan Franzen,2002.0,Picador USA,72,7.138888888888889,2.3274573901520506,True,148.0,work
+0312422156,Middlesex: A Novel,Jeffrey Eugenides,2003.0,Picador,59,8.305084745762711,1.5000487036706465,True,87.0,work
+031242227X,Running with Scissors: A Memoir,Augusten Burroughs,2003.0,Picador USA,77,7.441558441558442,1.9900641783720554,True,114.0,work
+0312924585,Silence of the Lambs,Thomas Harris,1991.0,St. Martin's Press,112,8.366071428571429,1.2944478506665449,True,88.0,work
+0312924801,September,Rosamunde Pilcher,1991.0,St. Martin's Press,34,7.294117647058823,1.6792749475223272,False,,unavailable
+0312966091,Three To Get Deadly : A Stephanie Plum Novel (A Stephanie Plum Novel),Janet Evanovich,1998.0,St. Martin's Paperbacks,95,8.157894736842104,1.331418931734304,True,33.0,work
+0312966970,Four To Score (A Stephanie Plum Novel),Janet Evanovich,1999.0,St. Martin's Paperbacks,103,8.135922330097088,1.306458644575738,True,86.0,work
+0312971346,High Five (A Stephanie Plum Novel),Janet Evanovich,2000.0,St. Martin's Paperbacks,85,8.352941176470589,1.4032774761500408,True,87.0,work
+0312976275,Hot Six : A Stephanie Plum Novel (A Stephanie Plum Novel),Janet Evanovich,2001.0,St. Martin's Paperbacks,78,7.846153846153846,1.736371220386071,True,151.0,work
+0312978367,The Prometheus Deception,Robert Ludlum,2001.0,St. Martin's Press,32,7.21875,2.0593512132112965,False,,unavailable
+0312978383,Winter Solstice,Rosamunde Pilcher,2001.0,St. Martin's Paperbacks,31,8.064516129032258,1.5691926559214613,True,98.0,work
+0312979096,Now You See Me,Tina Wainscott,2002.0,St. Martin's Paperbacks,37,7.972972972972973,1.4040909769211791,True,155.0,work
+0312980140,Seven Up (A Stephanie Plum Novel),Janet Evanovich,2002.0,St. Martin's Paperbacks,92,8.08695652173913,1.573490373066459,True,113.0,work
+0312980159,Fast Women,Jennifer Crusie,2002.0,St. Martin's Press,52,7.75,1.6553537623213266,True,129.0,work
+0312982518,The Sigma Protocol,Robert Ludlum,2002.0,St. Martin's Paperbacks,37,7.297297297297297,1.6644128905623958,True,184.0,work
+0312983271,Full House (Janet Evanovich's Full Series),Janet Evanovich,2002.0,St. Martin's Paperbacks,113,6.920353982300885,1.837805333817029,True,144.0,work
+031298328X,Full Tilt (Janet Evanovich's Full Series),Janet Evanovich,2003.0,St. Martin's Paperbacks,51,6.568627450980392,2.090501394027608,True,38.0,work
+0312983298,Full Speed (Janet Evanovich's Full Series),Janet Evanovich,2003.0,St. Martin's Paperbacks,38,7.131578947368421,2.06869919477524,True,47.0,work
+0312983301,Full Blast (Janet Evanovich's Full Series),Janet Evanovich,2004.0,St. Martin's Paperbacks,31,7.419354838709677,1.7082972721082457,True,156.0,work
+0312983824,Faking It,Jennifer Crusie,2003.0,St. Martin's Paperbacks,47,7.531914893617022,1.5583026416695276,True,281.0,work
+0312983867,Hard Eight : A Stephanie Plum Novel (A Stephanie Plum Novel),Janet Evanovich,2003.0,St. Martin's Paperbacks,70,8.228571428571428,1.589562227323662,True,244.0,work
+0312986343,Visions of Sugar Plums: A Stephanie Plum Holiday Novel,Janet Evanovich,2004.0,St. Martin's Paperbacks,41,6.926829268292683,1.8626626627282654,True,266.0,work
+0312990456,One for the Money (A Stephanie Plum Novel),Janet Evanovich,2003.0,St. Martin's Paperbacks,68,8.397058823529411,1.5174576724024045,True,155.0,work
+0312995423,Digital Fortress : A Thriller,Dan Brown,2003.0,St. Martin's Press,91,7.7032967032967035,1.7919232715127649,True,58.0,work
+0316089699,Sea Glass: A Novel,Anita Shreve,2003.0,Back Bay Books,48,7.708333333333333,1.3984540603342137,True,66.0,work
+0316096199,Lucky : A Memoir,Alice Sebold,2002.0,Back Bay Books,133,8.19548872180451,1.4536195503708407,True,27.0,work
+0316154059,City of Bones,Michael Connelly,2002.0,Warner Books,34,7.823529411764706,1.24244598041937,True,114.0,work
+0316168688,The Dogs of Babel (Today Show Book Club #12),Carolyn Parkhurst,2003.0,"Little, Brown",47,8.148936170212766,1.546085145923692,True,31.0,work
+0316168815,The Lovely Bones,Alice Sebold,2004.0,Back Bay Books,44,7.886363636363637,2.4324923489055714,True,266.0,work
+0316182540,White Oleander : A Novel,Janet Fitch,2001.0,"Little, Brown",52,8.076923076923077,1.2656263092837203,True,65.0,work
+0316284955,White Oleander : A Novel (Oprah's Book Club),Janet Fitch,2000.0,Back Bay Books,171,7.853801169590644,1.727536548076422,True,65.0,work
+0316569321,White Oleander : A Novel,Janet Fitch,1999.0,"Little, Brown",120,7.5,1.8103344785894533,True,65.0,work
+0316601950,The Pilot's Wife : A Novel,Anita Shreve,1999.0,Back Bay Books,272,7.5036764705882355,1.741607523465372,True,165.0,work
+0316602051,The Jester,James Patterson,2003.0,"Little, Brown",41,7.609756097560975,1.985926091027657,True,64.0,work
+0316602906,The Big Bad Wolf: A Novel,James Patterson,2003.0,"Little, Brown",53,7.849056603773585,1.8542697755668005,True,107.0,work
+0316603287,The Lake House,James Patterson,2003.0,"Little, Brown",44,7.068181818181818,2.4908925016036827,True,97.0,work
+0316603570,3rd Degree,James Patterson,2004.0,"Little, Brown",39,8.282051282051283,1.4500221041639687,True,244.0,work
+0316666009,1st to Die: A Novel,James Patterson,2001.0,Little Brown and Company,59,7.661016949152542,1.4575625554864016,True,156.0,work
+0316666343,The Lovely Bones: A Novel,Alice Sebold,2002.0,"Little, Brown",707,8.185289957567186,1.5290978545098783,True,266.0,work
+0316678104,Fortune's Rocks : A Novel,Anita Shreve,2001.0,Back Bay Books,36,8.027777777777779,1.8591259253609491,True,60.0,work
+0316690619,Cradle and All,James Patterson,2000.0,Little Brown and Company,39,6.666666666666667,2.3988301242297836,False,,unavailable
+0316693006,Four Blind Mice,James Patterson,2002.0,"Little, Brown",59,8.508474576271187,1.4782664749273773,True,213.0,work
+0316693200,2nd Chance,James Patterson,2002.0,"Little, Brown",59,7.8474576271186445,1.6898638929280247,True,92.0,work
+0316693235,Violets Are Blue,James Patterson,2001.0,"Little, Brown",53,7.433962264150943,1.8345973563937896,True,108.0,work
+0316693251,Roses Are Red,James Patterson,2000.0,Little Brown and Company,41,8.268292682926829,1.7179113807746673,True,128.0,work
+0316693286,Pop Goes the Weasel,James Patterson,1999.0,Replica Books,34,7.823529411764706,1.4867207810906913,True,152.0,work
+0316693294,Cat and Mouse,James Patterson,1997.0,Replica Books,37,8.027027027027026,1.5543216899715178,True,240.0,work
+0316769487,The Catcher in the Rye,J.D. Salinger,1991.0,"Little, Brown",243,7.68724279835391,2.221449207454726,True,45.0,work
+0316769509,Nine Stories,J.D. Salinger,1991.0,"Little, Brown",36,8.027777777777779,1.6815997674172583,True,13.0,work
+0316776963,Me Talk Pretty One Day,David Sedaris,2001.0,Back Bay Books,159,7.8930817610062896,1.7667505571663227,True,126.0,work
+0316777722,Me Talk Pretty One Day,David Sedaris,2000.0,"Little, Brown",57,7.807017543859649,1.96794487157132,True,126.0,work
+0316777730,Naked,David Sedaris,1998.0,Back Bay Books,67,8.17910447761194,1.4346932217147306,True,46.0,work
+0316779237,Holidays on Ice : Stories,David Sedaris,1998.0,Back Bay Books,33,8.06060606060606,2.1204273440068917,True,33.0,work
+0316779423,Barrel Fever : Stories and Essays (Barrel Fever),David Sedaris,1995.0,Back Bay Books,39,7.538461538461538,1.7297117777271729,True,212.0,work
+0316779490,Naked,David Sedaris,1997.0,Little Brown & Co,32,7.71875,1.8877256327433096,True,46.0,work
+0316780375,The Weight of Water : A Novel Tag: Author of Resistance and Strange Fits of Passion,Anita Shreve,1998.0,Back Bay Books,62,7.241935483870968,1.44500818388933,True,43.0,work
+0316780812,Sea Glass: A Novel,Anita Shreve,2002.0,"Little, Brown",32,8.0,1.1913667943625412,True,66.0,work
+0316781010,Fortune's Rocks: A Novel,Anita Shreve,1999.0,Back Bay Books,42,7.809523809523809,1.742413454310068,True,60.0,work
+0316781142,The Last Time They Met : A Novel,Anita Shreve,2001.0,"Little, Brown",60,6.95,2.0288178072254923,True,72.0,work
+0316781266,The Last Time They Met : A Novel,Anita Shreve,2002.0,Back Bay Books,82,6.7926829268292686,1.9228181791514447,True,156.0,work
+0316782505,The Weight of Water,Anita Shreve,2001.0,"Little, Brown",46,7.695652173913044,1.2448929488539484,True,43.0,work
+0316788228,The Pilot's Wife,Anita Shreve,2001.0,"Little, Brown",50,7.92,1.5497201854080709,True,165.0,work
+0316789089,The Pilot's Wife : A Novel Tag: Author of the Weight of Water (Oprah's Book Club (Hardcover)),Anita Shreve,1999.0,"Little, Brown",65,7.753846153846154,1.5715315900297837,True,165.0,work
+0316899984,"River, Cross My Heart",Breena Clarke,1999.0,Little Brown & Company,65,6.8307692307692305,1.6256655441813552,True,40.0,work
+0316969443,Suzanne's Diary for Nicholas,James Patterson,2001.0,"Little, Brown",79,7.594936708860759,2.0601156760014665,True,135.0,work
+0316969680,The Beach House,James Patterson,2002.0,"Little, Brown",78,7.448717948717949,1.924870958045813,True,148.0,work
+0330262130,Restaurant At the End of the Universe,Douglas Adams,,Pan Books Ltd,34,8.882352941176471,1.387491870188641,True,112.0,work
+0330332775,Bridget Jones's Diary,Helen Fielding,1997.0,Picador (UK),72,7.458333333333333,1.8983870099209539,True,66.0,work
+0330375253,Bridget Jones's Diary,Helen Fielding,2001.0,Picador,41,7.878048780487805,1.8867315912871596,True,66.0,work
+0345301110,Story of O,Pauline Reage,1989.0,Ballantine Books,32,7.5625,1.6448845434529202,True,14.0,work
+0345313860,"The Vampire Lestat (Vampire Chronicles, Book II)",ANNE RICE,1986.0,Ballantine Books,143,7.951048951048951,1.7129526083438473,True,77.0,work
+0345314255,Sword of Shannara,Terry Brooks,1995.0,Del Rey Books,38,7.342105263157895,2.3627322227006102,True,30.0,work
+0345325818,The Silmarillion,J.R.R. TOLKIEN,1985.0,Del Rey,30,8.333333333333334,1.8067561584486032,True,38.0,work
+0345334531,Feast of All Saints,Anne Rice,1986.0,Ballantine Books,33,6.9393939393939394,2.030076875690209,True,224.0,work
+0345337662,Interview with the Vampire,Anne Rice,1993.0,Ballantine Books,230,7.778260869565218,1.7253457401101586,True,329.0,work
+0345339681,The Hobbit : The Enchanting Prelude to The Lord of the Rings,J.R.R. TOLKIEN,1986.0,Del Rey,161,8.73913043478261,1.726708353813821,True,113.0,work
+0345339703,"The Fellowship of the Ring (The Lord of the Rings, Part 1)",J.R.R. TOLKIEN,1986.0,Del Rey,131,8.83969465648855,1.6539779269903296,True,180.0,work
+0345339711,"The Two Towers (The Lord of the Rings, Part 2)",J.R.R. TOLKIEN,1986.0,Del Rey,83,9.120481927710843,1.2137182374980047,True,362.0,work
+0345339738,"The Return of the King (The Lord of the Rings, Part 3)",J.R.R. TOLKIEN,1986.0,Del Rey,77,9.402597402597403,1.0913504461486945,True,122.0,work
+0345342968,Fahrenheit 451,RAY BRADBURY,1987.0,Del Rey,164,8.628048780487806,1.3842031120014786,True,251.0,work
+0345348036,The Princess Bride: S Morgenstern's Classic Tale of True Love and High Adventure,WILLIAM GOLDMAN,1987.0,Del Rey,74,8.837837837837839,1.5352214335578873,True,171.0,work
+0345348109,The Killer Angels,Michael Shaara,1993.0,Ballantine Books,39,8.384615384615385,1.7261972902945493,True,88.0,work
+0345350499,The Mists of Avalon,MARION ZIMMER BRADLEY,1987.0,Del Rey,83,8.63855421686747,1.4945291554248543,True,38.0,work
+0345350685,The Autobiography of Malcolm X,Malcolm X,1989.0,Ballantine Books,30,8.6,1.6525841832592434,False,,unavailable
+0345351525,The Queen of the Damned (Vampire Chronicles (Paperback)),Anne Rice,1993.0,Ballantine Books,100,7.42,1.8377632430141095,True,230.0,work
+0345353145,Sphere,MICHAEL CRICHTON,1988.0,Ballantine Books,136,7.4411764705882355,1.5336458902809347,True,92.0,work
+0345354613,Eaters of the Dead,MICHAEL CRICHTON,1988.0,Ballantine Books,44,7.681818181818182,1.8397766203224206,True,126.0,work
+0345354621,The Terminal Man,Michael Crichton,1988.0,Ballantine Books,30,7.333333333333333,1.4700066463216706,True,69.0,work
+0345361792,A Prayer for Owen Meany,John Irving,1990.0,Ballantine Books,181,8.607734806629834,1.624720781602383,True,135.0,work
+0345366239,The Eight,Katherine Neville,1995.0,Ballantine Books,34,7.970588235294118,2.0959599538975557,False,,unavailable
+034536676X,The World According to Garp,John Irving,1994.0,Ballantine Books,59,8.186440677966102,1.5140101611191212,False,,unavailable
+0345368754,Foucault's Pendulum,Umberto Eco,1990.0,Ballantine Books,42,7.666666666666667,1.816813971800658,False,,unavailable
+0345369947,The Mummy or Ramses the Damned,Anne Rice,1991.0,Ballantine Books,56,7.910714285714286,1.564106317175585,True,40.0,work
+0345370775,Jurassic Park,Michael Crichton,1999.0,Ballantine Books,200,7.85,1.5029284646480172,True,95.0,work
+0345370805,How to Make an American Quilt,Whitney Otto,1992.0,Ballantine Books,42,7.119047619047619,1.4348005887176225,True,51.0,work
+0345378482,The Andromeda Strain,MICHAEL CRICHTON,1992.0,Ballantine Books,70,7.6,1.4586076346584977,True,91.0,work
+0345378490,Congo,Michael Crichton,1995.0,Ballantine Books,98,7.255102040816326,1.4594959198284156,True,86.0,work
+0345380371,Rising Sun,MICHAEL CRICHTON,1992.0,Ballantine Books,88,7.329545454545454,1.4361633988703941,True,80.0,work
+0345384350,Icebound,Dean R. Koontz,1995.0,Ballantine Books,36,7.583333333333333,1.61023512036508,True,39.0,work
+0345384369,Intensity,DEAN KOONTZ,1996.0,Ballantine Books,50,8.22,1.607253964413356,True,173.0,work
+0345384466,The Witching Hour (Lives of the Mayfair Witches),ANNE RICE,1993.0,Ballantine Books,97,7.958762886597938,1.7495090131067004,True,341.0,work
+034538475X,The Tale of the Body Thief (Vampire Chronicles (Paperback)),Anne Rice,1993.0,Ballantine Books,90,7.188888888888889,1.823038853582915,True,156.0,work
+0345386108,Winter Moon,Dean R. Koontz,1995.0,Ballantine Books,34,6.852941176470588,1.6354473568540804,True,48.0,work
+0345387651,The Cider House Rules,John Irving,1994.0,Ballantine Books,92,7.728260869565218,1.7672432177094062,True,45.0,work
+0345391055,Disclosure,Michael Crichton,1994.0,Ballantine Books,78,7.358974358974359,1.6668997506013308,True,68.0,work
+0345391802,The Hitchhiker's Guide to the Galaxy,Douglas Adams,1995.0,Ballantine Books,72,8.402777777777779,1.8359456420673186,True,133.0,work
+0345391810,The Restaurant at the End of the Universe (Hitchhiker's Trilogy (Paperback)),Douglas Adams,1995.0,Ballantine Books,31,8.0,1.8257418583505534,True,112.0,work
+0345392825,Reviving Ophelia: Saving the Selves of Adolescent Girls (Ballantine Reader's Circle),Mary Pipher,1995.0,Ballantine Books,36,7.583333333333333,1.7133926245067956,False,,unavailable
+0345396936,Cry to Heaven,Anne Rice,1995.0,Ballantine Books,32,7.65625,2.073012067562093,True,92.0,work
+0345397819,Lasher: Lives of the Mayfair Witches (Lives of the Mayfair Witches),Anne Rice,1995.0,Ballantine Books,39,7.846153846153846,1.8286961351345035,True,172.0,work
+0345402871,Airframe,Michael Crichton,1997.0,Ballantine Books,79,7.455696202531645,1.5916244592693238,True,80.0,work
+034540288X,The Lost World,Michael Crichton,1996.0,Ballantine Books,98,7.23469387755102,1.6232906658190718,True,93.0,work
+0345404114,Sleepers,Lorenzo Carcaterra,1996.0,Ballantine Books,44,7.409090909090909,1.7296078574002112,True,136.0,work
+0345404319,Taltos: Lives of the Mayfair Witches,Anne Rice,1996.0,Ballantine Books,36,7.777777777777778,1.6407508927510879,True,222.0,work
+0345409671,"Memnoch the Devil (Vampire Chronicles, No 5)",Anne Rice,1997.0,Ballantine Books,35,7.771428571428571,1.816358902823323,True,132.0,work
+0345409973,The Cobra Event,Richard Preston,1998.0,Ballantine Books,30,8.166666666666666,1.2887666740841361,True,194.0,work
+0345413350,"The Golden Compass (His Dark Materials, Book 1)",PHILIP PULLMAN,1997.0,Del Rey,80,7.9625,1.672137644991425,True,207.0,work
+0345413369,"The Subtle Knife (His Dark Materials, Book 2)",PHILIP PULLMAN,1998.0,Del Rey,45,8.555555555555555,1.5159089016097893,True,148.0,work
+0345413873,Monster : A Novel (Alex Delaware Novels (Paperback)),JONATHAN KELLERMAN,2000.0,Ballantine Books,48,7.1875,1.8060919370581285,True,116.0,work
+0345413881,Dr. Death (Alex Delaware Novels (Paperback)),Jonathan Kellerman,2001.0,Ballantine Books,39,7.641025641025641,1.3275854514509353,True,180.0,work
+034541389X,Flesh and Blood,Jonathan Kellerman,2002.0,Ballantine Books,60,7.316666666666666,1.741727825812357,False,,unavailable
+0345413903,The Murder Book,Jonathan Kellerman,2003.0,Ballantine Books,69,7.753623188405797,1.630642214710378,True,327.0,work
+0345416260,Pope Joan (Ballantine Reader's Circle),Donna Woolfolk Cross,1996.0,Ballantine Books,41,7.902439024390244,1.9850047613139432,False,,unavailable
+0345417623,Timeline,MICHAEL CRICHTON,2000.0,Ballantine Books,195,7.851282051282051,1.7858077087453537,True,70.0,work
+0345422384,Pandora: New Tales of the Vampires (New Tales of the Vampires),Anne Rice,1999.0,Ballantine Books,38,7.2631578947368425,1.5885436220829172,True,190.0,work
+0345423291,What We Keep : A Novel (Ballantine Reader's Circle),Elizabeth Berg,1999.0,Ballantine Books,32,7.90625,1.4448880970176292,False,,unavailable
+0345423402,A Kiss of Shadows (Meredith Gentry Novels (Paperback)),LAURELL K. HAMILTON,2002.0,Ballantine Books,42,7.476190476190476,1.928453130109476,True,214.0,work
+0345424719,A Widow for One Year,JOHN IRVING,1999.0,Ballantine Books,57,8.017543859649123,1.4698302631617928,False,,unavailable
+0345427637,The Angel of Darkness,Caleb Carr,1998.0,Ballantine Books,48,7.291666666666667,2.0312278367585197,True,38.0,work
+034543479X,A Widow for One Year,JOHN IRVING,2001.0,Fawcett,39,7.435897435897436,1.8749718846295127,True,229.0,work
+0345435028,What We Keep,Elizabeth Berg,2002.0,Ballantine Books,32,7.78125,1.3850439611050431,False,,unavailable
+0345435168,Open House (Oprah's Book Club (Paperback)),Elizabeth Berg,2001.0,Ballantine Books,63,7.222222222222222,1.496710850223124,False,,unavailable
+0345435249,Darwin's Radio,Greg Bear,2000.0,Ballantine Books,34,7.588235294117647,1.5592859099663559,True,169.0,work
+0345436911,The Dress Lodger (Ballantine Reader's Circle),Sheri Holman,2001.0,Ballantine Books,55,7.472727272727273,1.6199513647768642,True,50.0,work
+0345438329,Big Stone Gap: A Novel (Ballantine Reader's Circle),Adriana Trigiani,2001.0,Ballantine Books,92,7.5,1.3946522667155943,True,34.0,work
+0345439104,Drowning Ruth (Oprah's Book Club),CHRISTINA SCHWARZ,2001.0,Ballantine Books,95,7.505263157894737,1.6234562828581565,False,,unavailable
+0345441036,Black House,Stephen King,2002.0,Ballantine Books,50,7.88,1.802945435918114,True,116.0,work
+0345443284,While I Was Gone,Sue Miller,1999.0,Ballantine Books,138,7.021739130434782,1.614113805376129,False,,unavailable
+0345444884,The Talisman,STEPHEN KING,2001.0,Ballantine Books,52,8.211538461538462,2.145095075012911,True,44.0,work
+0345445848,Big Cherry Holler: A Big Stone Gap Novel (Ballantine Reader's Circle),Adriana Trigiani,2002.0,Ballantine Books,49,7.448979591836735,1.8034830247075142,True,171.0,work
+0345446860,Back When We Were Grownups : A Novel (Ballantine Reader's Circle),ANNE TYLER,2002.0,Ballantine Books,68,7.117647058823529,1.4406612470658016,False,,unavailable
+0345447840,The Surgeon,TESS GERRITSEN,2002.0,Ballantine Books,44,7.840909090909091,1.6416551746556196,True,165.0,work
+0345447867,The Apprentice,Tess Gerritsen,2003.0,Ballantine Books,32,7.8125,1.5332339846262546,True,283.0,work
+0345449347,The Fourth Hand,John Irving,2002.0,Ballantine Books,34,6.617647058823529,2.015315688968656,False,,unavailable
+0345453816,Killjoy,Julie Garwood,2003.0,Ballantine Books,30,7.666666666666667,1.5161960871578068,True,34.0,work
+0345459202,Big Stone Gap,Adriana Trigiani,2003.0,Fawcett Books,35,8.057142857142857,1.5328339218365352,False,,unavailable
+0345465083,Seabiscuit,LAURA HILLENBRAND,2003.0,Ballantine Books,62,8.241935483870968,1.752613821948289,True,39.0,work
+0349101779,The Wasp Factory,Iain Banks,,Abacus,35,7.628571428571429,2.301990370063599,True,161.0,work
+0373218036,"Truly, Madly Manhattan",Nora Roberts,2003.0,Silhouette,42,7.261904761904762,1.7538740924513063,True,139.0,work
+0373218192,Engaging The Enemy,Nora Roberts,2003.0,Silhouette,45,7.355555555555555,1.6118249898732173,True,89.0,work
+0373218397,Summer Pleasures,Nora Roberts,2002.0,Silhouette,46,7.195652173913044,1.5437265908960738,True,138.0,work
+0373218400,Table For Two,Nora Roberts,2002.0,Silhouette,33,6.757575757575758,1.8033008455035833,True,71.0,work
+0373250126,Milkrun,Sarah Mlynowski,2001.0,Harlequin,38,7.0,1.8599622199011085,True,127.0,work
+0373484003,Irish Hearts,Nora Roberts,2000.0,Silhouette,33,8.0,1.5612494995995998,True,136.0,work
+0373484224,Stanislaski Brothers (Silhouette Promo),Nora Roberts,2000.0,Silhouette,32,6.96875,2.0396769984643437,True,312.0,work
+0373484410,Time And Again,Nora Roberts,2001.0,Silhouette,33,7.363636363636363,1.816902959333922,True,175.0,work
+0374100128,The Corrections (Oprah Edition),Jonathan Franzen,2001.0,Farrar Straus Giroux,42,6.761904761904762,2.045930211354451,True,148.0,work
+0374129983,The Corrections,Jonathan Franzen,2001.0,Farrar Straus & Giroux,61,6.80327868852459,2.4208791249678114,True,148.0,work
+0374199698,Middlesex: A Novel,Jeffrey Eugenides,2002.0,"Farrar, Straus and Giroux",40,8.1,1.8646509262923918,True,87.0,work
+0374281602,Reversible Errors: A Novel,Scott Turow,2002.0,Farrar Straus Giroux,35,6.6571428571428575,1.9545250234332872,True,34.0,work
+0375400117,Memoirs of a Geisha,Arthur Golden,1997.0,Alfred A. Knopf,46,8.5,1.5881505666095461,True,204.0,work
+0375406530,Waiting,Ha Jin,1999.0,Pantheon Books,31,7.258064516129032,1.5909691372553156,True,300.0,work
+0375412530,Back When We Were Grownups: A Novel,ANNE TYLER,2001.0,Knopf,45,7.066666666666666,1.4206272622267315,False,,unavailable
+0375412824,The Dive From Clausen's Pier (Alex Awards),ANN PACKER,2002.0,Knopf,55,7.4363636363636365,1.8233428434003092,True,130.0,work
+037541309X,Balzac and the Little Chinese Seamstress,Dai Sijie,2001.0,Alfred A. Knopf,44,8.045454545454545,1.0332730892438857,False,,unavailable
+0375413634,The Emperor of Ocean Park (Today Show Book Club #1),Stephen L. Carter,2002.0,Alfred A. Knopf,41,7.585365853658536,1.2242469063897519,True,166.0,work
+0375414053,"I Don't Know How She Does It: The Life of Kate Reddy, Working Mother",Allison Pearson,2002.0,Alfred A. Knopf,33,7.757575757575758,1.3699977880981922,True,233.0,work
+0375500510,Black and Blue : A Novel,ANNA QUINDLEN,1998.0,Random House,44,7.886363636363637,1.5584116704070488,False,,unavailable
+0375502238,Blessings,ANNA QUINDLEN,2002.0,Random House,56,7.803571428571429,1.4699368305183342,True,198.0,work
+0375504397,Black House,Stephen King,2001.0,Random House Trade,49,7.428571428571429,2.29128784747792,True,116.0,work
+0375504613,A Short Guide to a Happy Life,ANNA QUINDLEN,2000.0,Random House,43,7.883720930232558,1.5307841489713598,True,235.0,work
+0375506039,Open House,Elizabeth Berg,2000.0,Random House Trade,54,7.277777777777778,1.446096458938151,False,,unavailable
+0375506276,The Fourth Hand,JOHN IRVING,2001.0,Random House,32,7.34375,1.6580084244309106,True,123.0,work
+0375700757,Cold Mountain : A Novel,CHARLES FRAZIER,1998.0,Vintage,134,7.776119402985074,1.8420395326298158,True,154.0,work
+0375702709,A Lesson Before Dying (Vintage Contemporaries (Paperback)),Ernest J. Gaines,1997.0,Vintage Books USA,83,7.72289156626506,1.5719589535078105,True,316.0,work
+0375703055,Ellen Foster,Kaye Gibbons,1997.0,Vintage Books,73,7.342465753424658,1.9164433064214423,True,34.0,work
+0375703063,A Virtuous Woman (Oprah's Book Club (Paperback)),Kaye Gibbons,1997.0,Vintage Books,55,7.109090909090909,1.696103675123569,False,,unavailable
+0375703764,House of Leaves,Mark Z. Danielewski,2000.0,Pantheon Books,40,8.375,1.7199806200458574,True,103.0,work
+0375703861,White Teeth: A Novel,Zadie Smith,2001.0,Vintage Books USA,63,7.444444444444445,1.9982070816656208,True,73.0,work
+037570504X,"Breath, Eyes, Memory",Edwidge Danticat,1998.0,Vintage Books USA,51,7.137254901960785,1.6250490188685047,True,98.0,work
+0375705198,Amy and Isabelle : A novel,ELIZABETH STROUT,2000.0,Vintage,32,7.21875,1.6604386322935585,True,245.0,work
+0375705856,Plainsong (Vintage Contemporaries),KENT HARUF,2000.0,Vintage,67,7.686567164179104,1.479239723067026,True,183.0,work
+0375706410,Waiting (Vintage International),Ha Jin,2000.0,Vintage Books USA,39,7.538461538461538,1.501685962092254,True,300.0,work
+0375706771,Midwives: A Novel,Chris Bohjalian,1998.0,Vintage,153,7.73202614379085,1.6780570529622096,True,258.0,work
+0375707972,The Reader,Bernhard Schlink,1999.0,Vintage Books USA,145,7.206896551724138,1.6786922478034052,False,,unavailable
+0375719180,The Miracle Life of Edgar Mint: A Novel,Brady Udall,2002.0,Vintage Books USA,32,7.75,1.524001524002286,True,102.0,work
+0375725784,A Heartbreaking Work of Staggering Genius,Dave Eggers,2001.0,Vintage Books USA,144,7.180555555555555,2.1795385980497106,True,125.0,work
+0375725849,Perfume: The Story of a Murderer (Vintage International),Patrick Suskind,2001.0,Vintage Books USA,33,8.727272727272727,1.1256311360945266,True,167.0,work
+0375726403,Empire Falls,Richard Russo,2002.0,Vintage Books USA,145,7.6482758620689655,1.66887784355386,True,234.0,work
+0375727132,The Dive From Clausen's Pier : A Novel (Vintage Contemporaries (Paperback)),ANN PACKER,2003.0,Vintage,52,7.576923076923077,1.4327562063756674,True,188.0,work
+0375727345,House of Sand and Fog,Andre Dubus III,2000.0,Vintage Books,229,7.327510917030568,1.6255048894769981,False,,unavailable
+0375756981,The Vagina Monologues: The V-Day Edition,Eve Ensler,2000.0,Villard Books,39,7.794871794871795,2.1048751329321576,True,211.0,work
+0375760911,The Idiot Girls' Action Adventure Club,Laurie Notaro,2002.0,Villard Books,50,7.42,1.9906926289252047,False,,unavailable
+037582233X,Stargirl,JERRY SPINELLI,2002.0,Knopf Books for Young Readers,35,8.371428571428572,1.2622508906411476,True,152.0,work
+0380001411,Christy,Catherine Marshall,1976.0,Avon,32,8.5625,1.543717757923719,True,110.0,work
+0380002930,Watership Down,Richard Adams,1976.0,Avon,100,8.62,1.7796833221876098,True,146.0,work
+0380012863,Jonathan Livingston Seagull,Richard Bach,1976.0,Avon,57,8.105263157894736,1.5432365169890263,True,27.0,work
+0380018179,The Thorn Birds,Colleen McCullough,1978.0,Avon,73,8.068493150684931,1.5122533510854261,True,44.0,work
+0380710218,Postmortem,Patricia Daniels Cornwell,1993.0,Harper Mass Market Paperbacks (Mm),60,7.9,1.5806027599450037,True,69.0,work
+0380717018,Body of Evidence (Kay Scarpetta Mysteries (Paperback)),Patricia D. Cornwell,1992.0,Avon,49,7.714285714285714,1.9039432764659772,True,19.0,work
+0380718332,All That Remains (Kay Scarpetta Mysteries (Paperback)),Patricia D. Cornwell,1993.0,Avon,63,8.031746031746032,1.5130428001563494,True,42.0,work
+0380718340,Cruel & Unusual (Kay Scarpetta Mysteries (Paperback)),Patricia D. Cornwell,1994.0,Avon,80,8.1,1.3650242266130315,True,298.0,work
+0380727501,Notes from a Small Island,Bill Bryson,1997.0,Perennial,50,8.02,1.6349499149789868,True,180.0,work
+0380728133,Bloodsucking Fiends: A Love Story,Christopher Moore,1996.0,Perennial,31,7.838709677419355,1.6950275158739732,True,322.0,work
+0380730138,Vinegar Hill (Oprah's Book Club (Paperback)),A. Manette Ansay,1998.0,Perennial,89,6.685393258426966,1.755481710748425,True,307.0,work
+0380730847,The Forgotten (Peter Decker & Rina Lazarus Novels (Paperback)),Faye Kellerman,2002.0,Avon,39,7.461538461538462,1.1435437497937313,True,274.0,work
+0380731851,Mystic River,Dennis Lehane,2002.0,HarperTorch,104,7.701923076923077,1.399582515368909,True,188.0,work
+0380778556,Rebecca,Daphne Du Maurier,1994.0,Avon,41,7.975609756097561,1.8369513450013963,True,139.0,work
+0380789019,Neverwhere,Neil Gaiman,1998.0,Avon,126,8.023809523809524,1.4447936085920963,True,86.0,work
+0380789035,American Gods,Neil Gaiman,2002.0,HarperTorch,151,8.013245033112582,1.5619934057346399,True,36.0,work
+038079487X,What Looks Like Crazy On An Ordinary Day,Pearl Cleage,1998.0,Perennial,98,7.479591836734694,1.4231487655915804,True,174.0,work
+0380807343,Coraline,Neil Gaiman,2003.0,HarperTrophy,31,7.935483870967742,1.611117290805105,True,73.0,work
+0380813815,"Lamb : The Gospel According to Biff, Christ's Childhood Pal",Christopher Moore,2003.0,Perennial,61,8.78688524590164,1.3554181900599371,False,,unavailable
+0380814021,The Princess Diaries,Meg Cabot,2001.0,HarperTrophy,40,7.975,1.5930538323674162,True,108.0,work
+0380817691,Stalker: A Peter Decker and Rina Lazarus Novel,Faye Kellerman,2001.0,Avon,34,7.617647058823529,1.595727361127738,True,266.0,work
+0380820293,Last Chance Saloon,Marian Keyes,2002.0,Avon,36,7.805555555555555,1.0907256940599408,True,97.0,work
+038082101X,Daughter of Fortune: A Novel,Isabel Allende,2001.0,HarperTorch,53,7.39622641509434,1.5852641449578124,True,31.0,work
+0380977788,Coraline,Neil Gaiman,2002.0,HarperCollins,63,8.222222222222221,1.3963598349030477,True,73.0,work
+0385199570,The Stand (The Complete and Uncut Edition),Stephen King,1990.0,Doubleday Books,39,9.025641025641026,1.4776791811767296,True,84.0,work
+0385265700,The Book of Ruth (Oprah's Book Club (Paperback)),Jane Hamilton,1990.0,Anchor,115,7.4,1.8722348030882068,True,296.0,work
+038529929X,Hannibal,Thomas Harris,1999.0,Del Sol Press,54,7.0,2.2654084558194163,True,69.0,work
+038531258X,Cold Sassy Tree,Olive Ann Burns,1986.0,Delta,32,7.84375,1.6285630911743898,True,282.0,edition
+0385315236,The Horse Whisperer,Nicholas Evans,1995.0,Delacorte Press,41,7.585365853658536,1.5964900525229957,True,307.0,work
+0385324057,Summer Sisters,Judy Blume,1998.0,Delacorte Press,42,7.261904761904762,2.048908380500233,True,42.0,work
+038533334X,Charming Billy,Alice McDermott,1999.0,Delta,51,6.803921568627451,1.6972873397646877,True,142.0,work
+0385334036,The Smoke Jumper,Nicholas Evans,2001.0,Delacorte Press,40,7.15,1.8194110064129025,True,30.0,work
+0385335482,Confessions of a Shopaholic (Summer Display Opportunity),SOPHIE KINSELLA,2001.0,Delta,163,7.803680981595092,1.5903214043720757,False,,unavailable
+0385335830,Diary of a Mad Bride (Summer Display Opportunity),Laura Wolf,2002.0,Delta,51,7.686274509803922,1.4211290733558495,False,,unavailable
+0385335881,Shopaholic Takes Manhattan (Summer Display Opportunity),Sophie Kinsella,2002.0,Delta,89,8.101123595505618,1.6240027976648592,True,240.0,work
+0385336179,Shopaholic Ties the Knot,Sophie Kinsella,2003.0,Delta,68,7.897058823529412,1.7375545165492463,True,204.0,work
+0385337116,The Rule of Four,Ian Caldwell,2004.0,Dial Books,37,7.108108108108108,1.6293110981806558,True,175.0,work
+0385420161,"Like Water for Chocolate: A Novel in Monthly Installments, With Recipes, Romances, and Home Remedies",Laura Esquivel,1992.0,Doubleday Books,61,8.278688524590164,1.4958960251410478,True,107.0,work
+038542017X,"Like Water for Chocolate : A Novel in Monthly Installments with Recipes, Romances, and Home Remedies",LAURA ESQUIVEL,1995.0,Anchor,57,7.894736842105263,1.6549083976194205,True,107.0,work
+038542471X,The Client,John Grisham,1993.0,Doubleday Books,43,7.767441860465116,1.3599231298710823,True,167.0,work
+0385424728,The Chamber,John Grisham,1994.0,Doubleday Books,55,7.3090909090909095,1.903921170877572,True,30.0,work
+0385424736,The Rainmaker,John Grisham,1995.0,Doubleday Books,50,7.72,1.4988430912690287,True,32.0,work
+0385472943,The Runaway Jury,JOHN GRISHAM,1996.0,Doubleday,33,7.787878787878788,1.4949409636666207,True,21.0,work
+0385472951,The Partner,John Grisham,1997.0,Doubleday Books,58,7.637931034482759,1.6404778493194245,True,177.0,work
+0385474016,"Like Water for Chocolate: A Novel in Monthly Installments With Recipes, Romances and Home Remedies",Laura Esquivel,1994.0,Anchor Books/Doubleday,59,7.440677966101695,1.6428653106657576,True,107.0,work
+0385474547,Things Fall Apart : A Novel,CHINUA ACHEBE,1994.0,Anchor,40,7.525,1.8534444718567673,True,247.0,work
+0385475721,The Blind Assassin,Margaret Atwood,2000.0,Nan A. Talese,42,7.5476190476190474,1.5174172690492314,True,48.0,work
+0385479565,The Hot Zone,Richard Preston,1995.0,Anchor,72,7.958333333333333,1.648195769857042,True,27.0,work
+0385482388,The Mistress of Spices,Chitra Banerjee Divakaruni,1998.0,Anchor Books/Doubleday,42,7.285714285714286,1.6569986720885252,False,,unavailable
+0385484518,"Tuesdays with Morrie: An Old Man, a Young Man, and Life's Greatest Lesson",MITCH ALBOM,1997.0,Doubleday,200,8.615,1.5455479911555072,True,77.0,work
+0385486804,Into the Wild,Jon Krakauer,1997.0,Anchor,130,7.938461538461539,1.6078964357574914,True,394.0,work
+038548951X,Sister of My Heart,Chitra Banerjee Divakaruni,2000.0,Anchor Pub,35,8.82857142857143,0.8906611650478367,False,,unavailable
+0385490445,Alias Grace : A Novel,Margaret Atwood,1997.0,Anchor,39,8.487179487179487,1.232707650315799,True,167.0,work
+038549081X,The Handmaid's Tale : A Novel,Margaret Atwood,1998.0,Anchor,67,8.35820895522388,1.504553618865011,True,153.0,work
+0385490992,The Street Lawyer,John Grisham,1998.0,Doubleday Books,57,7.421052631578948,1.657745547649542,True,197.0,work
+0385492081,Into Thin Air : A Personal Account of the Mt. Everest Disaster,JON KRAKAUER,1998.0,Anchor,138,8.08695652173913,1.8540870650568626,True,216.0,work
+0385493800,The Testament,John Grisham,1999.0,Doubleday Books,54,7.314814814814815,1.9888754201200016,True,159.0,work
+0385494246,Amsterdam : A Novel,IAN MCEWAN,1999.0,Anchor,32,7.28125,1.5077086866735787,True,136.0,work
+0385497466,The Brethren,JOHN GRISHAM,2000.0,Doubleday,61,7.245901639344262,1.8498264576703587,True,40.0,work
+0385498721,Survivor : A Novel,CHUCK PALAHNIUK,2000.0,Anchor,39,8.23076923076923,1.2868062967456018,True,87.0,work
+0385498802,Bee Season: A Novel,Myla Goldberg,2001.0,Anchor Books/Doubleday,90,7.5,1.4553272924293998,True,153.0,work
+038550120X,A Painted House,JOHN GRISHAM,2001.0,Doubleday,81,7.580246913580247,1.8765939726727259,True,65.0,work
+0385502532,Drowning Ruth,Christina Schwarz,2000.0,Doubleday,49,7.673469387755102,1.5463364648694775,True,39.0,work
+0385503822,The Summons,John Grisham,2002.0,Doubleday Books,107,7.280373831775701,2.0037436308511847,True,125.0,work
+0385503857,Oryx and Crake,Margaret Atwood,2003.0,Nan A. Talese,32,8.375,1.408499544814245,True,120.0,work
+0385503954,Atonement: A Novel,Ian McEwan,2002.0,Nan A. Talese,50,7.94,1.503872552133732,True,94.0,work
+0385504209,The Da Vinci Code,Dan Brown,2003.0,Doubleday,487,8.435318275154003,1.668956775797428,True,106.0,work
+0385505833,Skipping Christmas,JOHN GRISHAM,2001.0,Doubleday,120,7.441666666666666,1.7237629023207826,True,89.0,work
+0385507593,Jennifer Government : A Novel,Max Barry,2003.0,Doubleday,33,7.848484848484849,1.0344446614371199,True,53.0,work
+0385508042,The King of Torts,John Grisham,2003.0,Doubleday Books,89,7.415730337078652,1.6362997944645281,True,138.0,work
+0385508417,Skipping Christmas,JOHN GRISHAM,2002.0,Doubleday,45,7.8,1.7786613965666322,True,89.0,work
+038550926X,The Devil Wears Prada : A Novel,LAUREN WEISBERGER,2003.0,Doubleday,61,7.016393442622951,1.717476863295772,False,,unavailable
+0385509456,The Curious Incident of the Dog in the Night-Time : A Novel,MARK HADDON,2003.0,Doubleday,39,7.897435897435898,1.788778939519061,True,81.0,work
+0385509510,Under the Banner of Heaven : A Story of Violent Faith,JON KRAKAUER,2003.0,Doubleday,38,7.894736842105263,1.8713988651968425,True,322.0,work
+0385510438,The Last Juror,John Grisham,2004.0,Doubleday,63,8.34920634920635,1.2846328728565035,True,151.0,work
+0385511612,Bleachers,John Grisham,2003.0,Doubleday,74,6.648648648648648,2.260030503082019,False,,unavailable
+0385512104,The Curious Incident of the Dog in the Night-Time (Today Show Book Club #13),Mark Haddon,2003.0,Doubleday,54,8.333333333333334,1.4008083919449499,True,81.0,work
+0385720106,A Map of the World,Jane Hamilton,1999.0,Anchor Books/Doubleday,111,7.0,1.513574937328539,True,310.0,work
+0385720920,Choke,CHUCK PALAHNIUK,2002.0,Anchor,41,8.024390243902438,1.5570453570472633,True,113.0,work
+0385720955,The Blind Assassin,Margaret Atwood,2001.0,Anchor Books/Doubleday,60,7.5,1.7024409196050716,True,48.0,work
+0385721420,Three Junes,JULIA GLASS,2003.0,Anchor,54,7.333333333333333,1.6710633830554358,True,322.0,work
+038572179X,Atonement : A Novel,IAN MCEWAN,2003.0,Anchor,67,7.626865671641791,1.7218367650038318,True,94.0,work
+0385722192,Lullaby: A Novel,Chuck Palahniuk,2003.0,Anchor Books/Doubleday,32,7.6875,1.8038936382349477,True,206.0,work
+0385722206,Balzac and the Little Chinese Seamstress : A Novel,DAI SIJIE,2002.0,Anchor,129,8.023255813953488,1.208466980045572,False,,unavailable
+0385722435,Ella Minnow Pea: A Novel in Letters,Mark Dunn,2002.0,Anchor Books/Doubleday,34,8.176470588235293,1.140722478009444,True,259.0,work
+0385729332,The Sisterhood of the Traveling Pants,Ann Brashares,2001.0,Delacorte Press,42,7.928571428571429,1.5043490958187171,True,222.0,work
+0385730586,Sisterhood of the Traveling Pants,ANN BRASHARES,2003.0,Delacorte Books for Young Readers,61,8.245901639344263,1.5669049929177576,True,222.0,work
+0393312836,A Clockwork Orange (Norton Paperback Fiction),Anthony Burgess,1986.0,W. W. Norton & Company,31,8.419354838709678,1.7468866314749238,True,198.0,work
+0393317552,"Guns, Germs, and Steel: The Fates of Human Societies",Jared Diamond,1999.0,W. W. Norton & Company,36,8.416666666666666,1.6278820596099708,True,31.0,work
+0393319296,Invisible Monsters,Chuck Palahniuk,1999.0,W.W. Norton & Company,32,7.65625,1.9445436482630056,True,188.0,edition
+039480001X,The Cat in the Hat,Dr. Seuss,1957.0,Random House Books for Young Readers,33,9.242424242424242,1.275497526220235,True,38.0,work
+0394820371,The Phantom Tollbooth,Norton Juster,1993.0,Yearling Books,58,8.551724137931034,1.6980113631044114,True,147.0,work
+039592720X,Interpreter of Maladies,Jhumpa Lahiri,1999.0,Houghton Mifflin Co,78,8.435897435897436,1.4822739952978323,True,397.0,work
+0399141146,The Hundred Secret Senses,Amy Tan,1995.0,Putnam Pub Group,30,8.0,2.0510720493742136,True,292.0,edition
+0399141464,Cause of Death,Patricia Daniels Cornwell,1996.0,Putnam Pub Group,30,7.466666666666667,1.5698305055298019,True,188.0,edition
+0399143947,Point of Origin,Patricia Daniels Cornwell,1998.0,Putnam Pub Group,45,7.688888888888889,1.8564656329877605,True,59.0,work
+0399144463,Who Moved My Cheese? An Amazing Way to Deal with Change in Your Work and in Your Life,Spencer Johnson,1998.0,Putnam Pub Group (Paper),90,7.155555555555556,2.5612106999791897,True,220.0,work
+0399145087,Black Notice,Patricia Daniels Cornwell,1999.0,Putnam Pub Group,42,7.5476190476190474,1.741913455221584,True,114.0,work
+0399146253,The Last Precinct,Patricia Daniels Cornwell,2000.0,Putnam Publishing Group,42,7.809523809523809,1.5963081681529925,True,25.0,work
+0399146431,The Bonesetter's Daughter,Amy Tan,2001.0,Putnam Publishing Group,48,8.1875,1.315314864011413,True,286.0,work
+0399147195,P Is for Peril (Kinsey Millhone Mysteries (Hardcover)),Sue Grafton,2001.0,Putnam Publishing Group,49,7.714285714285714,1.892969448600091,True,247.0,work
+039914739X,Isle of Dogs,Patricia Daniels Cornwell,2001.0,Putnam Publishing Group,30,5.666666666666667,2.0733669657618843,True,102.0,work
+0399148027,Blue Diary,Alice Hoffman,2001.0,G. P. Putnam's Sons,36,7.25,1.592392629257711,False,,unavailable
+0399148639,Mortal Prey,John Sandford,2002.0,Putnam Publishing Group,32,7.6875,1.8038936382349475,True,71.0,work
+0399149155,Q Is for Quarry,Sue Grafton,2002.0,Putnam Publishing Group,61,8.065573770491802,1.4817653037173417,True,295.0,work
+0399149325,Portrait of a Killer: Jack the Ripper -- Case Closed,Patricia Cornwell,2002.0,G. P. Putnam's Sons,47,6.574468085106383,2.174403274974577,True,209.0,work
+0399150897,Blow Fly: A Scarpetta Novel,Patricia Cornwell,2003.0,Putnam Publishing Group,58,7.327586206896552,1.7610595996418246,True,43.0,work
+0399501487,Lord of the Flies,William Gerald Golding,1959.0,Perigee Trade,108,7.9907407407407405,1.5677555262541356,True,171.0,work
+0413537900,The Secret Diary of Adrian Mole Aged 13 3/4,Sue Townsend,1982.0,Methuen Publishing Ltd,31,8.193548387096774,1.3017771145299715,True,138.0,work
+0425083837,The Hunt for Red October,Tom Clancy,1985.0,Berkley Publishing Group,48,8.333333333333334,1.373508217192396,True,101.0,work
+0425092917,The Accidental Tourist,Anne Tyler,1994.0,Berkley Publishing Group,33,7.606060606060606,1.7489174140628025,True,61.0,work
+042510107X,Red Storm Rising,Tom Clancy,1997.0,Berkley Publishing Group,45,7.511111111111111,1.740196203961734,True,22.0,work
+0425107469,Watchers,Dean R. Koontz,1996.0,Berkley Publishing Group,48,8.145833333333334,1.5843595032255127,False,,unavailable
+0425109720,Patriot Games (Jack Ryan Novels),Tom Clancy,1992.0,Berkley Publishing Group,45,8.088888888888889,1.3111795907471717,True,52.0,work
+0425115801,Lightning,Dean R. Koontz,1996.0,Berkley Publishing Group,41,8.268292682926829,1.516977096793199,True,30.0,work
+0425116840,The Cardinal of the Kremlin (Jack Ryan Novels),Tom Clancy,1989.0,Berkley Publishing Group,41,7.414634146341464,1.596490052522996,True,76.0,work
+042511774X,Breathing Lessons,Anne Tyler,1994.0,Berkley Publishing Group,43,7.395348837209302,1.904125031955634,True,22.0,work
+0425119653,Mutation,Robin Cook,1991.0,Berkley Publishing Group,30,6.9,2.0231419743250503,False,,unavailable
+0425121259,The Servants of Twilight,Dean R. Koontz,1996.0,Berkley Publishing Group,35,7.3428571428571425,1.3707631438868846,True,24.0,work
+0425121631,Rules of Prey,John Sandford,1992.0,Berkley Publishing Group,33,7.7272727272727275,1.7548633720450868,True,56.0,work
+0425122123,Clear and Present Danger (Jack Ryan Novels),Tom Clancy,1996.0,Berkley Publishing Group,42,7.833333333333333,1.1243787806057277,True,48.0,work
+0425124347,The Bad Place,Dean R. Koontz,1994.0,Berkley Publishing Group,47,7.76595744680851,1.5771846953883533,True,36.0,work
+0425128164,The Voice of the Night,Dean R. Koontz,1996.0,Berkley Publishing Group,39,7.0,1.9601288894248496,True,52.0,work
+0425129586,And Then There Were None,Agatha Christie,1995.0,Berkley Publishing Group,30,8.166666666666666,1.5331584108120329,True,270.0,work
+0425132048,Eyes of Prey,John Sandford,2004.0,Berkley Publishing Group,33,7.878787878787879,2.0118022976546386,True,104.0,work
+0425133540,The Sum of All Fears (Jack Ryan Novels),Tom Clancy,1996.0,Berkley Publishing Group,32,7.5,1.9007638532459659,True,83.0,work
+042513525X,Hideaway,Dean R. Koontz,1992.0,Berkley Publishing Group,48,7.5,1.8906263737466436,True,58.0,work
+0425136981,Shadowfires,Dean R. Koontz,1994.0,Berkley Publishing Group,32,7.1875,1.9250052366916621,False,,unavailable
+0425143325,Without Remorse,Tom Clancy,2004.0,Berkley Publishing Group,59,7.830508474576271,1.5442054353780401,True,257.0,work
+0425144429,Mr. Murder,Dean R. Koontz,1996.0,Berkley Publishing Group,47,7.340425531914893,1.6975249981469935,True,128.0,work
+0425147584,Debt of Honor (Jack Ryan Novels),Tom Clancy,1997.0,Berkley Publishing Group,42,7.0476190476190474,1.9248361470003286,True,199.0,work
+0425147622,The Body Farm,Patricia Daniels Cornwell,1995.0,Berkley Publishing Group,81,8.024691358024691,1.5489940981325214,True,422.0,work
+0425151867,Acceptable Risk,Robin Cook,1996.0,Berkley Publishing Group,41,7.146341463414634,1.9308155739189086,True,37.0,work
+0425152251,Sophie's World: A Novel About the History of Philosophy,Jostein Gaarder,1996.0,Berkley Publishing Group,94,7.712765957446808,1.981757341272856,True,156.0,work
+0425153975,The Eyes of Darkness,Dean R. Koontz,1996.0,Berkley Publishing Group,40,7.975,1.3679012559954198,True,96.0,work
+0425154092,From Potter's Field,Patricia Daniels Cornwell,1996.0,Berkley Publishing Group,98,7.704081632653061,1.63220920223645,True,96.0,work
+0425155404,Invasion,Robin Cook,1997.0,Berkley Publishing Group,38,6.868421052631579,1.833193235735068,False,,unavailable
+0425158616,Cause of Death,Patricia Daniels Cornwell,1997.0,Berkley Publishing Group,63,7.587301587301587,1.5825145429176397,False,,unavailable
+042516098X,Hornet's Nest,Patricia Daniels Cornwell,1998.0,Berkley Publishing Group,64,6.640625,1.8027068491928977,True,145.0,work
+0425161242,Chromosome 6,Robin Cook,2000.0,Berkley Publishing Group,31,7.709677419354839,2.1006911305107305,False,,unavailable
+0425162443,The Rapture of Canaan,Sheri Reynolds,1997.0,Berkley Publishing Group,73,7.3561643835616435,1.939142586970525,True,74.0,work
+0425163385,The Night Crew,John Sandford,2004.0,Berkley Publishing Group,30,7.433333333333334,1.3047217521658452,False,,unavailable
+0425163407,Unnatural Exposure,Patricia Daniels Cornwell,1998.0,Berkley Publishing Group,72,7.791666666666667,1.6524629505126285,True,143.0,work
+0425166619,Toxin,Robin Cook,1999.0,Berkley Publishing Group,36,7.055555555555555,2.0275875100994063,False,,unavailable
+0425167313,Here on Earth,Alice Hoffman,1998.0,Berkley Publishing Group,71,7.211267605633803,1.850988098732647,True,107.0,work
+0425169693,Here on Earth (Oprah's Book Club),Alice Hoffman,1999.0,Berkley Publishing Group,37,7.108108108108108,1.629311098180656,True,107.0,work
+0425169863,Point of Origin,Patricia Daniels Cornwell,1999.0,Berkley Publishing Group,69,7.753623188405797,1.6485804687085588,True,59.0,work
+0425170349,Rainbow Six,Tom Clancy,2004.0,Berkley Publishing Group,45,7.4222222222222225,2.0168482262373555,False,,unavailable
+0425172546,Southern Cross,Patricia Daniels Cornwell,1999.0,Berkley Publishing Group,52,6.8076923076923075,1.793653971683431,False,,unavailable
+0425174271,Certain Prey,John Sandford,2000.0,Berkley Publishing Group,33,7.7272727272727275,1.420227254542545,True,64.0,work
+0425175405,Black Notice,Patricia Daniels Cornwell,2000.0,Berkley Publishing Group,88,7.693181818181818,1.417119910284727,True,114.0,work
+0425177173,Atlantis Found,Clive Cussler,2001.0,Berkley Publishing Group,49,7.224489795918367,1.82876673064173,True,110.0,work
+0425178102,Big Trouble,Dave Barry,2001.0,Berkley Publishing Group,41,7.390243902439025,1.6564728911226982,True,45.0,work
+0425178765,Easy Prey,John Sandford,2001.0,Berkley Publishing Group,43,7.3023255813953485,1.683744179767651,True,72.0,work
+0425179613,It's Not About the Bike: My Journey Back to Life,Lance Armstrong,2001.0,Berkley Publishing Group,40,7.8,1.6824889987067466,False,,unavailable
+0425179885,The Devil's Code,John Sandford,2004.0,Berkley Publishing Group,36,7.027777777777778,1.4240006242195888,True,32.0,work
+0425180638,The Last Precinct,Patricia Cornwell,2001.0,Berkley Publishing Group,84,7.309523809523809,1.6204728632813004,True,25.0,work
+0425180964,The Bear and the Dragon (Jack Ryan Novels),Tom Clancy,2001.0,Berkley Publishing Group,48,7.645833333333333,2.0985261629862015,True,103.0,work
+0425181103,Phantoms,Dean R. Koontz,2002.0,Berkley Publishing Group,35,7.6571428571428575,1.8301857370039722,True,30.0,work
+042518286X,Shock,Robin Cook,2002.0,Berkley Publishing Group,39,7.435897435897436,1.774006345963725,True,36.0,work
+0425182878,Chosen Prey,John Sandford,2004.0,Berkley Publishing Group,59,7.762711864406779,1.3305298795495162,True,222.0,work
+0425182908,Isle of Dogs,Patricia Cornwell,2002.0,Berkley Publishing Group,71,5.338028169014085,2.323443638664884,True,102.0,work
+0425183971,Reunion in Death,J. D. Robb,2002.0,Berkley Publishing Group,37,8.054054054054054,1.7786690708683455,True,180.0,work
+0425184129,Big Trouble,Dave Barry,2002.0,Berkley Publishing Group,31,7.225806451612903,1.7070379300483207,True,45.0,work
+0425184226,The Sum of All Fears,Tom Clancy,2002.0,Berkley Publishing Group,36,7.611111111111111,1.6949973076721605,True,83.0,work
+0425185710,Valhalla Rising (Dirk Pitt Adventures (Paperback)),Clive Cussler,2002.0,Berkley Publishing Group,40,7.225,2.018980448464534,True,226.0,work
+042518630X,Purity in Death,J.D. Robb,2002.0,Berkley Publishing Group,33,7.454545454545454,2.333062754874334,True,159.0,work
+0425189031,Portrait in Death,Nora Roberts,2003.0,Berkley Publishing Group,35,7.6,2.0750620118302914,True,190.0,work
+0425189864,Mortal Prey,John Sandford,2003.0,Berkley Publishing Group,30,7.866666666666666,1.3578211078487255,True,71.0,work
+0425191184,Red Rabbit,Tom Clancy,2003.0,Berkley Publishing Group,32,6.78125,1.963117583121625,True,366.0,work
+0425192725,Q Is for Quarry,Sue Grafton,2003.0,Berkley Publishing Group,54,7.722222222222222,1.571163091190567,True,295.0,work
+0425192733,Portrait of a Killer: Jack the Ripper-- Case Closed (Berkley True Crime),Patricia Cornwell,2003.0,Berkley Publishing Group,33,6.121212121212121,2.6191312462052156,True,209.0,work
+0439064864,Harry Potter and the Chamber of Secrets (Book 2),J. K. Rowling,1999.0,Scholastic,126,8.920634920634921,1.3833476763456085,True,69.0,work
+0439064872,Harry Potter and the Chamber of Secrets (Book 2),J. K. Rowling,2000.0,Scholastic,189,8.783068783068783,1.2634506534702346,True,69.0,work
+0439136350,Harry Potter and the Prisoner of Azkaban (Book 3),J. K. Rowling,1999.0,Scholastic,141,9.035460992907801,1.4263407102378673,True,99.0,work
+0439136369,Harry Potter and the Prisoner of Azkaban (Book 3),J. K. Rowling,2001.0,Scholastic,133,9.082706766917294,1.2495157412395317,True,99.0,work
+0439139597,Harry Potter and the Goblet of Fire (Book 4),J. K. Rowling,2000.0,Scholastic,137,9.262773722627736,1.2323463571619409,True,87.0,work
+0439139600,Harry Potter and the Goblet of Fire (Book 4),J. K. Rowling,2002.0,Scholastic Paperbacks,110,8.954545454545455,1.3019841149298281,True,87.0,work
+043935806X,Harry Potter and the Order of the Phoenix (Book 5),J. K. Rowling,2003.0,Scholastic,207,9.03864734299517,1.3250587480217342,True,107.0,work
+043936213X,Harry Potter and the Sorcerer's Stone (Book 1),J. K. Rowling,2001.0,Scholastic,55,9.236363636363636,1.1379584768125308,True,121.0,work
+0439404371,The Thief Lord,Cornelia Funke,2002.0,Scholastic,39,8.025641025641026,1.53017335597155,True,48.0,work
+0440108268,The Bridge Across Forever,Richard Bach,1986.0,Dell,33,7.606060606060606,2.0907443940405823,True,11.0,work
+0440122090,Echoes,Maeve Binchy,1989.0,Dell,35,7.857142857142857,1.6114089038671051,True,49.0,work
+0440127793,Galapagos,"Kurt, Jr. Vonnegut",1986.0,Dell,34,7.617647058823529,1.5572840748686707,True,46.0,work
+0440180295,Slaughterhouse Five or the Children's Crusade: A Duty Dance With Death,Kurt Vonnegut,1991.0,Laurel,83,8.337349397590362,1.6400260886810647,True,47.0,work
+0440200989,Weep No More My Lady,Mary Higgins Clark,1993.0,Dell,31,7.516129032258065,1.8595871897087892,True,121.0,work
+0440202043,Shell Seekers,Rosamunde Pilcher,1996.0,Dell,39,8.076923076923077,1.8120156759025563,True,165.0,work
+0440204887,Illusions: The Adventures of a Reluctant Messiah,Richard Bach,1994.0,Dell Publishing Company,45,8.444444444444445,1.778093406324921,True,45.0,work
+0440206154,Red Dragon,Thomas Harris,2000.0,Dell Publishing Company,166,7.957831325301205,1.4988982201626357,True,90.0,work
+0440211263,Circle of Friends,Maeve Binchy,1991.0,Dell,80,8.0625,1.487021915512744,True,139.0,work
+044021145X,The Firm,John Grisham,1992.0,Bantam Dell Publishing Group,210,7.804761904761905,1.726510486439578,True,52.0,work
+0440211727,A Time to Kill,JOHN GRISHAM,1992.0,Dell,194,7.93298969072165,1.6193916627567655,True,107.0,work
+0440212561,Outlander,DIANA GABALDON,1992.0,Dell,105,8.58095238095238,1.9053616271991334,True,212.0,work
+0440213029,The Lilac Bus: Stories,Maeve Binchy,1992.0,Dell,30,6.966666666666667,1.473521078171633,True,156.0,work
+0440213290,The Copper Beech,Maeve Binchy,1993.0,Dell,40,7.575,1.5340160130210923,True,74.0,work
+0440213525,The Client,John Grisham,1994.0,Dell Publishing Company,145,7.903448275862069,1.5515410705123445,True,167.0,work
+0440214041,The Pelican Brief,John Grisham,1993.0,Dell,174,7.586206896551724,1.6625888590303426,True,53.0,work
+0440215625,Dragonfly in Amber,DIANA GABALDON,1993.0,Dell,70,8.471428571428572,1.886038933093073,True,171.0,work
+0440217563,Voyager,DIANA GABALDON,1994.0,Dell,43,8.790697674418604,1.406754785124491,True,167.0,work
+0440218535,Smilla's Sense of Snow,Peter Hoeg,1997.0,Island,31,7.451612903225806,1.3623193379287484,True,56.0,work
+0440219078,The Giver (21st Century Reference),LOIS LOWRY,1994.0,Laure Leaf,101,8.663366336633663,1.563823696730372,True,38.0,work
+0440220424,Having Our Say : The Delany Sisters' First 100 Years,SARAH L. DELANY,1994.0,Dell,30,8.8,1.2148506364839746,False,,unavailable
+0440220602,The Chamber,John Grisham,1995.0,Dell Publishing Company,146,7.431506849315069,1.6141936569141044,True,30.0,work
+044022103X,One True Thing,Anna Quindlen,1995.0,Dell,50,7.62,1.759986085288223,True,52.0,work
+0440221471,The Runaway Jury,JOHN GRISHAM,1997.0,Dell,152,7.743421052631579,1.4580069428441227,True,21.0,work
+0440221595,The Glass Lake,Maeve Binchy,1996.0,Dell,56,7.964285714285714,1.5950410164493714,True,211.0,work
+044022165X,The Rainmaker,JOHN GRISHAM,1996.0,Dell,139,7.453237410071942,1.6516264341583529,True,32.0,work
+0440222656,The Horse Whisperer,Nicholas Evans,1996.0,Dell,140,7.45,1.871117082571437,True,307.0,work
+0440223202,Evening Class,Maeve Binchy,1998.0,Dell Publishing Company,54,8.38888888888889,1.2946430507791782,True,72.0,work
+044022425X,Drums of Autumn,DIANA GABALDON,1997.0,Dell,33,8.727272727272727,1.4847711791873706,True,188.0,work
+0440224594,The Return Journey,MAEVE BINCHY,1999.0,Dell,39,7.076923076923077,1.6604472350071575,True,86.0,work
+0440224624,The Loop,Nicholas Evans,1999.0,Dell Publishing Company,57,7.228070175438597,1.7425099288469852,False,,unavailable
+0440224675,Hannibal,Thomas Harris,2000.0,Dell Publishing Company,101,7.158415841584159,2.052962119803124,True,69.0,work
+0440224705,Hard Time (V.I. Warshawski Novels (Paperback)),SARA PARETSKY,2000.0,Dell,35,7.0285714285714285,1.444781975933806,True,34.0,work
+0440224764,The Partner,John Grisham,1998.0,Dell Publishing Company,143,7.713286713286713,1.5905636241812828,True,177.0,work
+0440225701,The Street Lawyer,JOHN GRISHAM,1999.0,Dell,133,7.62406015037594,1.7038348180688214,True,197.0,work
+0440225825,Move to Strike,Perri O'Shaughnessy,2001.0,Island,31,7.935483870967742,1.3400369117047426,True,54.0,work
+0440226104,Black and Blue,ANNA QUINDLEN,1999.0,Dell,98,7.5,1.7600960611085679,True,66.0,edition
+0440226430,Summer Sisters,Judy Blume,1999.0,Dell Publishing Company,214,7.55607476635514,1.731816467202541,True,42.0,work
+0440234743,The Testament,John Grisham,1999.0,Dell,169,7.704142011834319,1.6532923512676798,True,159.0,work
+0440235162,The Smoke Jumper,Nicholas Evans,2002.0,Dell Publishing Company,66,7.606060606060606,1.6629796046558014,True,30.0,work
+0440235502,October Sky: A Memoir,Homer Hickam,1999.0,Dell,31,8.741935483870968,1.3896700312300487,False,,unavailable
+0440235596,Tara Road,Maeve Binchy,2000.0,Dell Publishing Company,95,7.578947368421052,1.8483975081849358,True,42.0,work
+0440236053,Writ of Execution,Perri O'Shaughnessy,2002.0,Dell Publishing Company,34,7.4411764705882355,1.6731602555169995,False,,unavailable
+0440236673,The Brethren,John Grisham,2000.0,Island,150,7.5,1.591715127458386,True,40.0,work
+0440236703,Tell No One,Harlan Coben,2002.0,Dell Publishing Company,90,8.044444444444444,1.4449533339621523,True,324.0,work
+0440236738,Gone for Good,HARLAN COBEN,2003.0,Dell,34,7.882352941176471,1.9031824365544332,True,105.0,work
+044023722X,A Painted House,John Grisham,2001.0,Dell Publishing Company,282,7.340425531914893,1.7829951498529604,True,65.0,work
+0440241073,The Summons,John Grisham,2002.0,Dell Publishing Company,200,7.285,1.6207743666959609,True,125.0,work
+0440241162,Nerd in Shining Armor,Vicki Lewis Thompson,2003.0,Dell Publishing Company,35,7.0285714285714285,2.2814561176596673,True,197.0,work
+0440241413,Confessions of a Shopaholic,SOPHIE KINSELLA,2003.0,Dell,41,7.634146341463414,1.867566565894983,True,167.0,work
+0440241537,The King of Torts,JOHN GRISHAM,2003.0,Dell,92,7.619565217391305,1.669654115028565,True,138.0,work
+0440414806,Holes (Yearling Newbery),LOUIS SACHAR,2000.0,Yearling,76,8.657894736842104,1.3221460492088595,True,129.0,work
+0440439884,Island of the Blue Dolphins,SCOTT O'DELL,1971.0,Random House Children's Books,40,7.975,1.7757266479402531,True,74.0,work
+0440487617,A Wind in the Door,Madeleine L'Engle,1974.0,Yearling Books,30,8.4,1.6103115997457949,True,165.0,work
+0440498058,A Wrinkle In Time,MADELEINE L'ENGLE,1998.0,Yearling,81,8.876543209876543,1.155234998272892,True,78.0,work
+0440940001,Island of the Blue Dolphins (Laurel Leaf Books),Scott O'Dell,1978.0,Laure Leaf,42,8.19047619047619,1.783913145076121,True,74.0,work
+0440967694,The Outsiders,S. E. Hinton,1993.0,Learning Curve,32,8.5625,1.5644745588092162,True,122.0,work
+0440998050,A Wrinkle in Time,Madeleine L'Engle,1976.0,Laure Leaf,77,8.597402597402597,1.7789688043457286,True,78.0,work
+0441000916,The Laughing Corpse (Anita Blake Vampire Hunter (Paperback)),Laurell K. Hamilton,1994.0,Ace Books,36,8.027777777777779,1.3832903034041928,True,74.0,work
+0441003257,Good Omens,Neil Gaiman,1996.0,Ace Books,87,8.195402298850574,1.641320231921725,True,149.0,work
+0441005489,"Redwall (Redwall, Book 1)",Brian Jacques,1998.0,Ace Books,45,7.8,1.4863010829205867,True,48.0,work
+0441172717,Dune (Remembering Tomorrow),Frank Herbert,1996.0,ACE Charter,75,8.973333333333333,1.413958726158327,True,143.0,work
+0441304834,Guilty Pleasures (Anita Blake Vampire Hunter (Paperback)),Laurell K. Hamilton,1995.0,Ace Books,52,7.461538461538462,2.1093771821395344,True,84.0,work
+0441569595,Neuromancer (Remembering Tomorrow),William Gibson,1995.0,Ace Books,77,7.6103896103896105,1.8719244541369446,True,187.0,work
+0441783589,Starship Troopers,Robert A. Heinlein,1987.0,Ace Books,32,7.78125,1.3850439611050431,True,848.0,work
+0441790348,Stranger in a Strange Land (Remembering Tomorrow),Robert A. Heinlein,1995.0,ACE Charter,72,8.333333333333334,1.6614943214713946,True,98.0,work
+0445406518,Crocodile on the Sandbank,Elizabeth Peters,1988.0,Warner Books,30,7.766666666666667,1.8134237638032753,True,62.0,work
+0446310786,To Kill a Mockingbird,Harper Lee,1988.0,Little Brown & Company,214,8.94392523364486,1.3726488268655914,True,215.0,work
+0446343455,Tourist Season,Carl Hiaasen,1987.0,Warner Books,30,7.466666666666667,1.7759569219172373,True,24.0,work
+0446359866,Presumed Innocent,Scott Turow,1989.0,Warner Books,58,7.5344827586206895,1.6027992754058065,True,70.0,work
+0446360589,The Burden of Proof,Scott Turow,1991.0,Warner Books,35,7.057142857142857,1.3707631438868848,True,56.0,work
+0446363251,"Scarlett : The Sequel to Margaret Mitchell's \Gone With the Wind\""""",Alexandra Ripley,1992.0,Warner Books,40,7.0,2.1602468994692865,True,124.0,work
+0446364193,Along Came a Spider (Alex Cross Novels),James Patterson,1993.0,Warner Books,116,8.03448275862069,1.543181549705777,True,470.0,work
+0446364800,The General's Daughter,Nelson DeMille,1993.0,Warner Books,41,7.7560975609756095,1.639824499830364,True,128.0,work
+0446365386,Gone with the Wind,Margaret Mitchell,1993.0,Warner Books,42,8.976190476190476,1.2781101757557913,True,92.0,work
+0446391301,Geek Love,Katherine Dunn,1993.0,Warner Books,42,7.785714285714286,1.6752970509910277,True,141.0,work
+0446394521,Daisy Fay and the Miracle Man,Fannie Flagg,1992.0,Warner Books,57,7.56140350877193,1.679897359318304,True,36.0,work
+044651652X,The Bridges of Madison County,Robert James Waller,1992.0,Warner Books,152,7.506578947368421,2.1158396968733504,False,,unavailable
+0446516538,Slow Waltz in Cedar Bend,Robert James Waller,1993.0,Warner Books,50,6.42,1.9700823560947696,True,23.0,work
+044651862X,The Celestine Prophecy (Celestine Prophecy),James Redfield,1994.0,Warner Books,74,7.22972972972973,2.2546590866883243,True,425.0,work
+0446519138,Simple Abundance:  A Daybook of Comfort and Joy,Sarah Ban Breathnach,1995.0,Warner Books,49,7.877551020408164,1.7276266603496895,True,48.0,edition
+0446520802,The Notebook,Nicholas Sparks,1996.0,Warner Books,56,8.410714285714286,1.8168582845048828,True,418.0,work
+0446523569,Message in a Bottle,Nicholas Sparks,1998.0,Warner Books,40,8.325,1.4916433890176295,True,138.0,work
+0446525502,The Rescue,Nicholas Sparks,2000.0,Warner Books,40,8.1,2.1098061643862094,True,60.0,work
+0446525537,A Walk to Remember,Nicholas Sparks,1999.0,Warner Books,40,7.575,1.893138758510416,True,134.0,work
+0446525731,The Christmas Train,David Baldacci,2002.0,Warner Books,30,7.6,1.9930915164897591,False,,unavailable
+0446527033,The Switch,Sandra Brown,2000.0,Warner Books,41,7.439024390243903,1.5499803303236606,True,103.0,work
+0446527165,Wish You Well,David Baldacci,2000.0,Warner Books,33,7.515151515151516,1.8391780113887175,True,105.0,work
+0446527785,A Bend in the Road,Nicholas Sparks,2001.0,Warner Books,45,7.355555555555555,1.9903809086745587,True,123.0,work
+0446527793,The Guardian,Nicholas Sparks,2003.0,Warner Books,32,7.9375,2.046830752415123,True,12.0,work
+0446530077,Find Me,Rosie O'Donnell,2002.0,Warner Books,39,7.0,1.820930936000652,False,,unavailable
+0446530522,Cane River,Lalita Tademy,2001.0,Warner Books,37,8.324324324324325,1.355114879387108,True,31.0,work
+0446531332,Nights in Rodanthe,Nicholas Sparks,2002.0,Warner Books,65,7.7846153846153845,1.832794209774959,True,198.0,work
+0446532231,"Dude, Where's My Country?",Michael Moore,2003.0,Warner Books,89,8.337078651685394,1.4217772187135043,False,,unavailable
+0446532452,The Wedding,Nicholas Sparks,2003.0,Warner Books,34,8.5,2.191581689791714,True,262.0,work
+0446601241,Kiss the Girls,James Patterson,1995.0,Warner Books,81,7.864197530864198,1.4726938447938958,True,86.0,work
+0446602612,The Poet,Michael Connelly,1997.0,Warner Books,30,7.966666666666667,1.809616711814455,True,32.0,work
+0446602620,Blood Work,Michael Connelly,1998.0,Warner Books,42,8.023809523809524,1.5537224418307631,True,109.0,work
+0446603422,Stormy Weather,Carl Hiaasen,1996.0,Warner Books,30,7.933333333333334,1.7603552410558057,True,47.0,work
+0446603589,Absolute Power,David Baldacci,1996.0,Warner Books,43,7.6976744186046515,1.504515168242869,True,112.0,work
+0446603716,Hide & Seek,James Patterson,1996.0,Warner Books,38,7.552631578947368,1.9959061942569134,False,,unavailable
+0446603929,See How They Run,James Patterson,1997.0,Warner Books,32,6.6875,2.1766725123009323,True,97.0,work
+0446604658,Lucky You,Carl Hiaasen,1998.0,Warner Vision,30,7.733333333333333,1.4605934866804429,True,178.0,work
+0446604666,Sick Puppy,Carl Hiaasen,2001.0,Warner Vision,73,7.698630136986301,1.815710233756487,True,245.0,work
+0446604801,Jack & Jill (Alex Cross Novels),James Patterson,1997.0,Warner Books,68,7.838235294117647,1.3450882911446886,True,216.0,work
+0446604844,Total Control,David Baldacci,1997.0,Warner Books,45,7.222222222222222,1.964328347956588,True,119.0,work
+0446605239,The Notebook,Nicholas Sparks,1998.0,Warner Books,206,7.689320388349515,2.1708900106440203,True,418.0,work
+0446605409,Plum Island,Nelson DeMille,1998.0,Warner Books,46,7.695652173913044,1.4586076346584977,True,79.0,work
+0446605484,Roses Are Red (Alex Cross Novels),James Patterson,2001.0,Warner Vision,85,8.117647058823529,1.4992995563475182,True,128.0,work
+0446606189,Cat & Mouse (Alex Cross Novels),James Patterson,1998.0,Warner Books,77,8.0,1.4867838833500564,True,240.0,work
+0446606324,The Winner,David Baldacci,1998.0,Warner Vision,55,7.2727272727272725,1.7580981459830645,True,126.0,work
+0446606812,Message in a Bottle,Nicholas Sparks,1999.0,Warner Vision,131,7.435114503816794,2.083263846952371,True,138.0,work
+0446607193,Unspeakable,Sandra Brown,1999.0,Warner Books,41,7.487804878048781,1.748169774643072,True,52.0,work
+0446607657,When the Wind Blows,James Patterson,1999.0,Warner Vision,98,7.510204081632653,1.9909325274994467,True,125.0,work
+0446607711,The Simple Truth,David Baldacci,1999.0,Warner Books,55,7.163636363636364,1.6303105403304177,True,60.0,work
+0446608262,The Lion's Game,Nelson DeMille,2000.0,Warner Books,38,8.052631578947368,1.450952500220023,True,92.0,work
+0446608815,Pop Goes the Weasel,James Patterson,2000.0,Warner Vision,72,7.416666666666667,1.8745891568667128,True,152.0,work
+0446608890,Saving Faith,David Baldacci,2000.0,Warner Vision,43,7.325581395348837,1.5844622075848553,True,108.0,work
+0446608955,A Walk to Remember,Nicholas Sparks,2000.0,Warner Books,124,7.854838709677419,1.8814176819885413,True,49.0,edition
+0446609323,Black Friday,James Patterson,1989.0,Warner Vision,38,7.2631578947368425,1.7810444935231013,True,99.0,work
+0446609404,Cradle and All,James Patterson,2001.0,Warner Vision,63,7.507936507936508,1.80387589760722,False,,unavailable
+0446610038,1st to Die: A Novel,James Patterson,2002.0,Warner Vision,177,7.728813559322034,1.5465927558806076,True,156.0,work
+0446610100,Wish You Well,David Baldacci,2001.0,Warner Books,51,8.019607843137255,1.4351333886218574,True,105.0,work
+0446610399,The Rescue,Nicholas Sparks,2001.0,Warner Books,89,7.415730337078652,1.8513446511561964,True,60.0,work
+0446610542,The Bachelor (Warner Books Contemporary Romance),Carly Phillips,2002.0,Warner Forever,44,7.2727272727272725,1.9333503437807231,True,113.0,work
+0446611085,Suzanne's Diary for Nicholas,James Patterson,2003.0,Warner Books,69,7.666666666666667,1.8603183366632419,True,135.0,work
+0446611212,Violets Are Blue,James Patterson,2002.0,Warner Vision,92,7.695652173913044,1.7649775420218177,True,108.0,work
+0446611239,The Cabinet of Curiosities,Douglas Preston,2003.0,Warner Books,30,7.8,1.6691934868527747,True,38.0,edition
+0446611611,City of Bones,Michael Connelly,2003.0,Warner Books,30,8.033333333333333,1.2172137016162359,False,,unavailable
+044661162X,Chasing the Dime,Michael Connelly,2003.0,Warner Books,32,7.5,1.7038855027411945,True,170.0,work
+0446611638,Lost Light,Michael Connelly,2004.0,Warner Vision,32,8.09375,1.3762823931906025,False,,unavailable
+0446611778,Last Man Standing,David Baldacci,2002.0,Warner Vision,39,7.333333333333333,1.721892064184557,True,62.0,work
+0446611808,Envy,Sandra Brown,2002.0,Warner Books,50,7.82,1.5738941696133375,True,58.0,work
+0446611867,A Bend in the Road,Nicholas Sparks,2002.0,Warner Books,109,7.486238532110092,1.7565469013521033,True,123.0,work
+0446611913,Up Country,Nelson DeMille,2003.0,Warner Vision,30,8.0,1.4855627054164149,True,94.0,work
+0446611921,The Millionaires,Brad Meltzer,2002.0,Warner Vision,32,7.25,2.032002032003048,True,44.0,work
+044661193X,Basket Case,Carl Hiaasen,2003.0,Warner Books,39,7.512820512820513,1.553803395945691,True,191.0,work
+0446612545,The Beach House,James Patterson,2003.0,Warner Books,104,7.836538461538462,1.4688386332559422,True,148.0,work
+0446612790,2nd Chance,James Patterson,2003.0,Warner Vision,90,7.722222222222222,1.6761900201857445,True,92.0,work
+0446613266,Four Blind Mice,James Patterson,2003.0,Warner Books,44,7.704545454545454,1.8118414820357134,True,213.0,work
+0446613436,The Guardian,Nicholas Sparks,2004.0,Warner Books,31,7.935483870967742,1.4817890959010271,True,12.0,work
+0446667900,A Darkness More Than Night,Michael Connelly,2002.0,Warner Vision,42,7.523809523809524,1.5339745162460978,True,98.0,edition
+0446670111,Einstein's Dreams,Alan Lightman,1994.0,Warner Books,52,7.788461538461538,1.7749514045989496,True,34.0,work
+0446670251,The Virgin Suicides,Jeffrey Eugenides,1994.0,Warner Books,90,7.7555555555555555,1.671379105665866,True,559.0,work
+0446671002,The Celestine Prophecy,James Redfield,1995.0,Warner Books,38,6.7631578947368425,2.5934867537666384,True,425.0,work
+0446672211,Where the Heart Is (Oprah's Book Club (Paperback)),Billie Letts,1998.0,Warner Books,295,8.142372881355932,1.44986550981151,True,117.0,work
+0446673544,Sex & the City,Candace Bushnell,1997.0,Warner Books,38,6.184210526315789,2.4916646249303787,True,26.0,work
+0446675059,The Honk and Holler Opening Soon,Billie Letts,1999.0,Warner Books,50,8.04,1.5902765771515142,False,,unavailable
+0446676098,The Notebook,Nicholas Sparks,1999.0,Warner Books,30,8.3,1.9324809853193097,True,418.0,work
+0446677450,"Rich Dad, Poor Dad: What the Rich Teach Their Kids About Money--That the Poor and Middle Class Do Not!",Robert T. Kiyosaki,2000.0,Warner Books,42,8.166666666666666,2.1289716590887844,True,296.0,work
+0446678457,Cane River (Oprah's Book Club (Paperback)),Lalita Tademy,2002.0,Warner Books,32,7.75,1.3198240351921797,True,31.0,work
+0446679364,The Future Homemakers of America,Laurie Graham,2002.0,Warner Books,32,7.6875,1.446631236868564,True,40.0,work
+0446679593,Suzanne's Diary for Nicholas,James Patterson,2002.0,Warner Books,80,7.7125,2.200079112501599,True,135.0,work
+0449002632,London : The Novel,EDWARD RUTHERFURD,1998.0,Fawcett,31,8.161290322580646,1.3927616257768443,False,,unavailable
+044900371X,The Orchid Thief (Ballantine Reader's Circle),Susan Orlean,2000.0,Ballantine Books,38,7.657894736842105,1.8784167541133443,True,139.0,work
+0449003787,"\O\"" Is for Outlaw""",SUE GRAFTON,2001.0,Ballantine Books,66,7.333333333333333,1.6486202467362574,True,40.0,work
+0449003795,P Is for Peril,Sue Grafton,2002.0,Ballantine Books,81,7.2592592592592595,1.6261747890200622,True,247.0,work
+0449005615,Seabiscuit: An American Legend,LAURA HILLENBRAND,2002.0,Ballantine Books,120,8.483333333333333,1.6191258837567197,True,39.0,work
+0449006522,Manhattan Hunt Club,JOHN SAUL,2002.0,Ballantine Books,51,7.627450980392157,1.5743034563098117,True,259.0,work
+0449006530,Midnight Voices,JOHN SAUL,2003.0,Ballantine Books,32,7.5,2.0,True,291.0,work
+0449203794,Space,James A. Michener,1988.0,Fawcett Books,33,7.818181818181818,1.5094399924836663,True,131.0,work
+0449212602,The Handmaid's Tale,Margaret Atwood,1989.0,Fawcett Books,111,8.495495495495495,1.374269219845911,True,153.0,work
+0449213943,All Quiet on the Western Front,Erich Maria Remarque,1995.0,Ballantine Books,32,8.53125,1.413857112824302,True,86.0,work
+0449219364,G Is for Gumshoe (Kinsey Millhone Mysteries (Paperback)),Sue Grafton,1991.0,Fawcett Books,60,8.0,1.2487281665351773,True,203.0,work
+0449219461,H Is for Homicide (Kinsey Millhone Mysteries (Paperback)),Sue Grafton,1993.0,Fawcett Books,52,7.75,1.21872643265298,True,43.0,work
+044922046X,Catering to Nobody,Diane Mott Davidson,1995.0,Fawcett Books,30,7.533333333333333,1.6344003083137535,True,154.0,work
+0449221482,J Is for Judgment,Sue Grafton,1999.0,Fawcett Books,55,7.963636363636364,1.5981892110162534,True,32.0,edition
+0449221490,L Is for Lawless,Sue Grafton,1996.0,Fawcett Books,47,7.680851063829787,1.830970080000637,True,130.0,work
+0449221504,K Is for Killer (Kinsey Millhone Mysteries (Paperback)),Sue Grafton,1999.0,Fawcett Books,47,7.659574468085107,1.4487865348911053,True,258.0,work
+0449221512,I Is for Innocent,Sue Grafton,1994.0,Fawcett Books,55,7.5636363636363635,1.5001683407221509,True,128.0,work
+0449223604,M Is for Malice,Sue Grafton,1998.0,Fawcett Books,45,7.822222222222222,1.3699517059983088,True,145.0,work
+0449223612,N Is for Noose,Sue Grafton,1999.0,Fawcett Books,49,7.489795918367347,1.6345545899366567,True,22.0,work
+0449907481,A Thousand Acres (Ballantine Reader's Circle),JANE SMILEY,1992.0,Ballantine Books,74,7.527027027027027,1.729858438843368,True,81.0,work
+0449911004,Patty Jane's House of Curl (Ballantine Reader's Circle),LORNA LANDVIK,1996.0,Ballantine Books,33,7.818181818181818,1.4459976109624422,False,,unavailable
+0449911446,Before Women Had Wings (Ballantine Reader's Circle),Connie May Fowler,1997.0,Ballantine Books,32,8.15625,1.2978735710582958,False,,unavailable
+0449911519,Secret History : A Novel,DONNA TARTT,1996.0,Ballantine Books,48,8.479166666666666,1.501624415932567,True,64.0,work
+0449912558,The Sparrow,MARY DORIA RUSSELL,1997.0,Fawcett Books,50,8.24,1.9436972973365656,True,59.0,work
+0451137965,Thinner,Stephen King,1985.0,New Amer Library,39,7.666666666666667,1.420402710377984,True,63.0,work
+0451142934,Skeleton Crew,Stephen King,1986.0,New Amer Library,41,7.975609756097561,1.524595108185265,True,336.0,work
+0451151259,Eyes of the Dragon,Stephen King,1988.0,Penguin Putnam~mass,39,8.128205128205128,1.5248725085532338,True,155.0,work
+0451153553,Misery,Stephen King,1988.0,New Amer Library,45,8.11111111111111,1.5986105077709065,True,87.0,work
+0451155750,The Dead Zone,Stephen King,2004.0,Signet Book,38,7.5,1.4284749002137,True,235.0,work
+0451156609,The Tommyknockers,Stephen King,1994.0,Signet Book,75,7.16,1.7632893095545008,True,57.0,work
+0451160525,"The Gunslinger (The Dark Tower, Book 1)",Stephen King,1994.0,New American Library,58,8.137931034482758,1.6905130111224669,True,170.0,work
+0451161351,Cujo,Stephen King,2004.0,Signet Book,34,7.4411764705882355,1.6911745330532186,True,35.0,work
+0451163524,"The Drawing of the Three (The Dark Tower, Book 2)",Stephen King,1997.0,Signet Book,41,8.24390243902439,1.6398244998303635,True,56.0,work
+0451163966,One Flew Over the Cuckoo's Nest,Ken Kesey,1989.0,Signet Book,54,8.5,1.3563268933075956,True,44.0,work
+0451166582,The Eyes of the Dragon,Stephen King,2001.0,Signet Book,38,8.421052631578947,1.570532341275686,True,155.0,work
+0451166892,The Pillars of the Earth,Ken Follett,1996.0,Signet Book,87,8.39080459770115,1.5874238442753605,True,107.0,work
+0451167317,The Dark Half,Stephen King,1994.0,Signet Book,68,7.632352941176471,1.7611428765952712,True,51.0,work
+0451167716,The Godfather,Mario Puzo,2004.0,Signet Book,34,8.764705882352942,1.1025816407458473,True,108.0,work
+0451167805,Firestarter,Stephen King,2003.0,Signet Book,30,7.8,1.2972118642263701,True,53.0,work
+0451169514,It,Stephen King,1997.0,Signet Book,44,8.068181818181818,1.933760371782317,True,120.0,work
+0451169522,Misery,Stephen King,2004.0,Penguin USA (Paper),49,8.10204081632653,1.55784169551958,True,87.0,work
+0451169530,The Stand: Complete and Uncut,Stephen King,1991.0,Signet Book,70,8.485714285714286,1.8785043167128745,True,84.0,work
+0451170385,Four Past Midnight,Stephen King,2001.0,Signet Book,40,7.65,1.7179295827483887,True,258.0,work
+0451172817,Needful Things,Stephen King,2004.0,Signet Book,70,7.942857142857143,1.6230737906887365,True,137.0,work
+0451176464,Gerald's Game,Stephen King,2001.0,Signet Book,68,7.367647058823529,1.8839812700268854,True,107.0,work
+0451177096,Dolores Claiborne,Stephen King,2004.0,Signet Book,60,7.833333333333333,1.3920679248314833,True,65.0,work
+0451180232,Nightmares & Dreamscapes,Stephen King,2004.0,Signet Book,47,7.9787234042553195,1.5249998104365905,True,346.0,work
+0451181379,The Door to December,Dean R. Koontz,1994.0,Signet Book,43,7.511627906976744,1.609082747039973,True,75.0,work
+0451183665,A Case of Need,Michael Crichton,1994.0,Signet Book,61,6.950819672131147,1.6675953696685206,True,54.0,work
+0451184963,Insomnia,Stephen King,1995.0,Signet Book,81,7.703703703703703,1.8127633908238308,True,75.0,work
+0451186362,Rose Madder,Stephen King,2004.0,Signet Book,47,7.617021276595745,1.7638050701889998,True,64.0,work
+0451188454,The Bone Collector (Lincoln Rhyme Novels (Paperback)),Jeff Deaver,2004.0,Signet Book,42,8.214285714285714,1.5066634804114605,True,21.0,work
+0451188462,Desperation,Stephen King,1997.0,Signet Book,42,7.285714285714286,2.0634533484560187,True,106.0,work
+0451190491,The Two Dead Girls (Green Mile Series),Stephen King,1996.0,Signet Book,38,8.473684210526315,1.6230908469897158,True,90.0,work
+0451190521,The Green Mile: The Mouse on the Mile (Green Mile Series),Stephen King,1996.0,Signet Book,33,7.787878787878788,1.9325756090897155,True,64.0,work
+0451190548,The Green Mile: Coffey's Hands (Green Mile Series),Stephen King,1996.0,Signet Book,34,7.911764705882353,1.8808065171835764,True,63.0,work
+0451191145,Atlas Shrugged,Ayn Rand,1996.0,Signet Book,58,8.137931034482758,1.7213649812486271,True,70.0,work
+0451191153,The Fountainhead,Ayn Rand,1996.0,New American Library,39,8.307692307692308,1.9351845574143727,True,37.0,work
+0451197399,The Ballad of Frankie Silver,Sharyn McCrumb,1999.0,Signet Book,30,8.0,1.414213562373095,True,212.0,work
+0451197747,The Deep End of the Ocean,Jacquelyn Mitchard,1999.0,Signet Book,32,7.3125,1.7308864035330234,True,121.0,work
+0451202341,Back Roads,Tawni O'Dell,2001.0,Signet Book,51,7.2745098039215685,1.697980345852672,True,153.0,work
+0451203771,Scarlet Feather,Maeve Binchy,2002.0,Signet Book,65,7.6,1.7571283390805577,True,34.0,work
+0451203895,4 Blondes,Candace Bushnell,2002.0,Signet Book,52,5.653846153846154,1.9289803807194628,True,72.0,work
+0451204530,Code to Zero,Ken Follett,2001.0,Signet Book,49,7.061224489795919,1.993825502910027,False,,unavailable
+0451205421,The Door to December,Dean R. Koontz,2002.0,Signet Book,41,7.487804878048781,1.6751410570383645,True,75.0,work
+0451206525,Dead Sleep,Greg Iles,2002.0,Signet Book,42,7.738095238095238,1.6388503378078394,True,97.0,work
+0451207521,Jackdaws,Ken Follett,2002.0,Signet Book,47,7.48936170212766,1.9096134417107193,True,250.0,work
+0451208765,Sleep No More,Greg Iles,2003.0,Signet Book,41,7.365853658536586,1.8132305088015641,True,60.0,edition
+0451209907,Quentins,Maeve Binchy,2003.0,Signet Book,40,7.675,1.5588868480836588,True,43.0,work
+0451524934,1984,George Orwell,1990.0,Signet Book,101,8.772277227722773,1.1990094921960537,True,225.0,work
+0451526341,Animal Farm,George Orwell,2004.0,Signet,92,8.369565217391305,1.4579632888875866,True,113.0,work
+0452260116,Song of Solomon (Oprah's Book Club (Paperback)),Toni Morrison,1987.0,Plume Books,53,7.339622641509434,2.018600012064865,True,91.0,work
+0452264464,Beloved (Plume Contemporary Fiction),Toni Morrison,1994.0,Plume,79,7.772151898734177,2.2300360298837507,True,406.0,work
+0452266564,The Claiming of Sleeping Beauty (Erotic Adventures of Sleeping Beauty),Rice Anne,1999.0,Plume Books,36,6.944444444444445,2.7249581327787085,True,166.0,work
+0452268060,How the Garcia Girls Lost Their Accents (Plume Contemporary Fiction),Julia Alvarez,1992.0,Plume Books,48,7.25,1.4946713863560412,True,69.0,work
+0452269571,Bastard Out of Carolina,Dorothy Allison,1993.0,Plume Books,63,8.238095238095237,1.4336315911594952,True,156.0,work
+0452279178,"Wizard and Glass (The Dark Tower, Book 4)",Stephen King,1997.0,Plume Books,35,8.228571428571428,2.0012601072341205,True,71.0,work
+0452280621,Beloved,Toni Morrison,1998.0,Plume Books,46,7.326086956521739,2.3290851597052913,True,406.0,work
+0452281903,A Man Named Dave: A Story of Triumph and Forgiveness,David J. Pelzer,2000.0,Plume Books,39,7.769230769230769,2.13321524639437,True,62.0,work
+0452282152,Girl with a Pearl Earring,Tracy Chevalier,2001.0,Plume Books,278,7.982014388489208,1.4356347694061902,True,127.0,work
+0452282195,The Bluest Eye,Toni Morrison,2000.0,Plume Books,50,7.36,1.8155788417505434,True,80.0,work
+0452282829,We Were the Mulvaneys,Joyce Carol Oates,1996.0,Plume,139,7.057553956834532,1.8287945826939531,True,33.0,work
+0452283205,Falling Angels,Tracy Chevalier,2002.0,Plume Books,68,7.455882352941177,1.5875807515427391,True,40.0,work
+0452283442,The Darwin Awards: Evolution in Action,Wendy Northcutt,2002.0,Plume Books,40,7.675,1.558886848083659,True,39.0,edition
+0452284449,The Virgin Blue,Tracy Chevalier,2003.0,Plume Books,56,7.839285714285714,1.3042139494630571,True,46.0,work
+0515095826,The Cat Who Knew Shakespeare,Lilian Jackson Braun,1988.0,Jove Books,30,6.966666666666667,1.711690701461939,True,47.0,work
+051511992X,That Camden Summer,Lavyrle Spencer,1997.0,Jove Books,35,7.828571428571428,1.4849383882190945,True,192.0,work
+0515120618,Montana Sky,Nora Roberts,2000.0,Jove Books,34,7.794117647058823,1.628894619890878,False,,unavailable
+0515121843,Sea Swept (Quinn Brothers (Paperback)),Nora Roberts,2001.0,Jove Books,39,7.897435897435898,1.6025452090654153,True,30.0,work
+0515122734,Sanctuary,Nora Roberts,2004.0,Jove Books,31,8.35483870967742,1.4270806353478933,False,,unavailable
+051512317X,Rising Tides,Nora Roberts,2001.0,Jove Books,30,8.033333333333333,1.8096167118144553,False,,unavailable
+051512608X,The Reef,Nora Roberts,1999.0,Jove Books,34,6.882352941176471,1.9658401840519772,False,,unavailable
+0515126772,Jewels of the Sun (Irish Trilogy),Nora Roberts,2004.0,Jove Books,63,7.968253968253968,1.7410439394156412,True,117.0,work
+0515127833,River's End,Nora Roberts,2003.0,Jove Books,36,7.527777777777778,1.6298310361350978,True,52.0,work
+0515128546,Tears of the Moon (Irish Trilogy),Nora Roberts,2000.0,Jove Books,61,7.868852459016393,1.5327036007881147,True,125.0,work
+0515128554,Heart of the Sea (Irish Trilogy),Nora Roberts,2000.0,Jove Books,65,7.876923076923077,1.8157960746227493,True,136.0,work
+0515130044,The Attorney,Steve Martini,2001.0,Jove Books,31,7.483870967741935,1.3631084021929556,True,41.0,work
+0515130389,Carolina Moon,Nora Roberts,2001.0,Jove Books,61,7.344262295081967,1.6521223310400812,True,203.0,work
+0515130966,Riptide,Catherine Coulter,2001.0,Jove Books,33,7.03030303030303,1.4892290053255846,True,120.0,work
+0515131229,Dance upon the Air (Three Sisters Island Trilogy),Nora Roberts,2003.0,Jove Books,105,8.038095238095238,1.802369218150043,True,209.0,work
+0515132020,Heaven and Earth (Three Sisters Island Trilogy),Nora Roberts,2003.0,Jove Books,76,7.921052631578948,1.8673557625315131,True,202.0,work
+0515132187,The Villa,Nora Roberts,2002.0,Jove Books,60,7.25,1.7430248401042192,False,,unavailable
+0515132268,The Cat Who Smelled a Rat (Cat Who... (Paperback)),Lilian Jackson Braun,2002.0,Jove Books,31,6.870967741935484,2.1093748755475867,True,47.0,work
+051513287X,Face the Fire (Three Sisters Island Trilogy),Nora Roberts,2002.0,Jove Books,89,7.921348314606742,1.8229890483708564,True,167.0,work
+0515133302,Hemlock Bay,Catherine Coulter,2002.0,Jove Books,40,6.85,2.0945594971686736,True,140.0,work
+0515133973,Midnight Bayou,Nora Roberts,2004.0,Jove Books,52,7.846153846153846,1.7307440923262376,True,223.0,work
+0515135062,Three Fates,Nora Roberts,2004.0,Jove Books,61,7.901639344262295,1.3626557162735184,True,178.0,work
+0515135739,Eleventh Hour: An FBI Thriller (FBI Thriller (Jove Paperback)),Catherine Coulter,2004.0,Jove Books,38,7.7631578947368425,1.6995104307197344,False,,unavailable
+051513628X,Key of Light (Key Trilogy (Paperback)),Nora Roberts,2003.0,Jove Books,50,8.1,1.705333769473332,True,193.0,work
+0515136379,Key of Knowledge (Key Trilogy (Paperback)),Nora Roberts,2003.0,Jove Books,50,7.94,1.7544113496194298,True,57.0,work
+0515136530,"Key of Valor (Roberts, Nora. Key Trilogy, 3.)",Nora Roberts,2003.0,Jove Pubns,51,8.509803921568627,1.7592333446090416,True,226.0,work
+0517122707,A Confederacy of Dunces,John Kennedy Toole,1995.0,Outlet Books Company,32,8.3125,2.054695644991829,True,62.0,work
+0525941908,The Regulators,Richard Bachman,1996.0,Dutton Books,34,7.147058823529412,1.844440507122343,True,96.0,work
+052594527X,Girl With a Pearl Earring,Tracy Chevalier,1999.0,Dutton Books,33,8.424242424242424,1.2997668788647982,True,127.0,work
+0525946829,Quentins,Maeve Binchy,2002.0,Dutton Books,39,7.6923076923076925,1.6725940482383732,True,43.0,work
+0525947299,No Second  Chance,Harlan Coben,2003.0,Dutton Books,33,8.454545454545455,1.6600246438477406,True,202.0,work
+0525947647,Lies and the Lying Liars Who Tell Them: A Fair and Balanced Look at the Right,Al Franken,2003.0,Dutton Books,65,8.615384615384615,1.5977748950914876,False,,unavailable
+0552143774,Horse Whisperer,Nicholas Evans,,Bantam Doubleday Dell,40,6.95,1.753385004600809,True,307.0,work
+0552996009,Notes From a Small Planet,Bill Bryson,,Bantam Doubleday Dell,48,7.666666666666667,1.492297006165304,False,,unavailable
+0552996181,Behind the Scenes at the Museum,Kate Atkinson,1996.0,Black Swan,36,7.5,1.3201731488169055,True,70.0,work
+0552998001,Blackberry Wine,Joanne Harris,2001.0,Black Swan,34,7.5588235294117645,1.778511063861587,True,116.0,work
+0552998486,Chocolat,Joanne Harris,2000.0,Black Swan,53,8.037735849056604,1.5059148018466715,True,191.0,work
+0553208845,Siddhartha,Hermann Hesse,1981.0,Bantam Classics,52,8.5,1.3210215892314883,True,52.0,work
+0553210092,The Scarlet Letter,NATHANIEL HAWTHORNE,1965.0,Bantam,39,7.564102564102564,1.7740063459637252,True,66.0,work
+0553210793,The Adventures of Huckleberry Finn (Bantam Classics),MARK TWAIN,1981.0,Bantam,30,8.3,1.512020798981193,True,116.0,work
+0553211404,Jane Eyre (Bantam Classics),Charlotte Bronte,1983.0,Bantam,42,8.642857142857142,1.3402116427589932,True,93.0,work
+0553213105,Pride and Prejudice,Jane Austen,1981.0,Bantam,42,8.428571428571429,1.9145509203154758,True,115.0,work
+055321313X,Anne of Green Gables (Anne of Green Gables Novels (Paperback)),L.M. MONTGOMERY,1982.0,Bantam Classics,53,8.90566037735849,1.5097650217500254,True,37.0,work
+0553213148,Anne of Avonlea (Anne of Green Gables Novels (Paperback)),L.M. MONTGOMERY,1984.0,Bantam Classics,46,8.956521739130435,1.5485695440793872,True,77.0,work
+0553213695,The Metamorphosis (Bantam Classics),FRANZ KAFKA,1972.0,Bantam,30,7.933333333333334,1.98152385340404,True,159.0,work
+0553250426,The Clan of the Cave Bear (Earth's Children (Paperback)),Jean M. Auel,1984.0,Bantam Books,89,8.213483146067416,1.7351441524629454,True,55.0,work
+0553250531,The Valley of Horses,JEAN M. AUEL,1984.0,Bantam,70,8.1,1.754084260861746,True,102.0,work
+0553258001,The Cider House Rules,John Irving,1986.0,Bantam Books,38,8.236842105263158,1.5145101879916765,True,45.0,work
+0553260111,The Bourne Identity,Robert Ludlum,1984.0,Bantam Books,74,7.5675675675675675,2.2639587166542037,False,,unavailable
+0553262505,"A Wizard of Earthsea (Earthsea Trilogy, Book 1)",URSULA K. LE GUIN,1984.0,Bantam,35,7.714285714285714,1.8402593898276243,True,229.0,work
+0553265741,Sacred Sins,Nora Roberts,1990.0,Bantam Books,34,7.588235294117647,1.8928517375998468,False,,unavailable
+0553268880,The Prince of Tides,Pat Conroy,1987.0,Bantam Books,76,7.881578947368421,1.6327245553626644,True,83.0,edition
+0553271636,D Is for Deadbeat (Kinsey Millhone Mysteries (Paperback)),Sue Grafton,1988.0,Bantam,60,7.733333333333333,1.3512914935590217,True,114.0,work
+0553272535,Night,Elie Wiesel,1982.0,Bantam Books,92,8.532608695652174,1.354285724365526,True,177.0,work
+0553273914,The House of the Spirits,Isabel Allende,1986.0,Bantam Books,65,8.246153846153845,1.346648260854162,True,19.0,edition
+0553274295,Where the Red Fern Grows,Wilson Rawls,1984.0,Random House Children's Books,57,8.666666666666666,1.7457431218879393,True,29.0,work
+0553274503,Flowers for Algernon (Bantam Classic),DANIEL KEYES,1984.0,Bantam,46,8.217391304347826,1.5042612580157573,True,88.0,work
+0553275976,The Bonfire of the Vanities,Tom Wolfe,1988.0,Bantam Books,56,7.232142857142857,1.5839085307448264,True,76.0,work
+0553277472,Zen and the Art of Motorcycle Maintenance: An Inquiry into Values,ROBERT PIRSIG,1984.0,Bantam,75,7.653333333333333,1.9693141441116495,True,113.0,work
+0553278223,The Martian Chronicles,RAY BRADBURY,1984.0,Spectra,30,8.6,1.7733661737517432,True,75.0,work
+0553278355,The Bell Jar,Sylvia Plath,1983.0,Bantam,31,8.0,2.0816659994661326,True,32.0,work
+0553279378,I Know Why the Caged Bird Sings,MAYA ANGELOU,1983.0,Bantam,68,8.073529411764707,1.4384504149038169,True,263.0,work
+0553279556,E Is for Evidence: A Kinsey Millhone Mystery (Kinsey Millhone Mysteries (Paperback)),Sue Grafton,1989.0,Bantam,54,8.0,1.4274928542926595,True,51.0,work
+0553279912,A Is for Alibi (Kinsey Millhone Mysteries (Paperback)),SUE GRAFTON,1987.0,Bantam,102,7.637254901960785,1.7507521194865436,True,156.0,work
+0553280341,B Is for Burglar (Kinsey Millhone Mysteries (Paperback)),Sue Grafton,1986.0,Bantam,83,7.843373493975903,1.3387464805887863,True,245.0,work
+0553280368,C Is for Corpse (Kinsey Millhone Mysteries (Paperback)),Sue Grafton,1987.0,Bantam,54,8.296296296296296,1.3406507801532979,True,184.0,work
+0553280414,A Separate Peace,John Knowles,1985.0,Bantam Books,54,7.333333333333333,2.009411816690796,True,27.0,work
+0553280945,The Mammoth Hunters (Earth's Children (Paperback)),JEAN M. AUEL,1986.0,Bantam,33,8.030303030303031,1.7586366965075613,True,258.0,work
+0553284789,F Is for Fugitive (Kinsey Millhone Mysteries (Paperback)),Sue Grafton,1990.0,Bantam,52,7.903846153846154,1.4452032272397306,True,86.0,work
+0553289411,The Plains of Passage (Earth's Children (Paperback)),JEAN M. AUEL,1991.0,Bantam,47,7.531914893617022,1.8515688275174182,True,32.0,work
+0553289691,SKINNY LEGS AND ALL,TOM ROBBINS,1991.0,Bantam,39,7.743589743589744,1.6498476599203542,True,366.0,work
+0553292722,Still Waters,TAMI HOAG,1992.0,Bantam,43,6.930232558139535,1.6532125844521384,True,217.0,work
+0553296981,Anne Frank: The Diary of a Young Girl,ANNE FRANK,1993.0,Bantam,77,8.7012987012987,1.424087289098521,True,173.0,edition
+0553348981,Jitterbug Perfume,TOM ROBBINS,1990.0,Bantam,31,8.67741935483871,1.3512240567770035,True,114.0,work
+0553375407,Ishmael: An Adventure of the Mind and Spirit,Daniel Quinn,1995.0,Bantam,94,8.457446808510639,1.5771547378214716,False,,unavailable
+0553377868,The Flanders Panel,ARTURO PEREZ-REVERTE,1996.0,Bantam,31,8.258064516129032,1.41345302800114,True,36.0,work
+0553380095,The Heart of a Woman,Maya Angelou,1997.0,Bantam,37,7.4324324324324325,1.7723264770185942,True,182.0,work
+0553560247,Dying for Chocolate (Culinary Mysteries (Paperback)),DIANE MOTT DAVIDSON,1993.0,Bantam,36,7.666666666666667,1.9566735620873064,True,206.0,work
+055356160X,Cry Wolf,TAMI HOAG,1993.0,Bantam,37,7.8108108108108105,1.6970208837488951,True,68.0,work
+0553561618,Dark Paradise,TAMI HOAG,1994.0,Bantam,41,7.195121951219512,1.5036540858043441,True,97.0,work
+0553562614,Snow Crash,Neal Stephenson,1993.0,Bantam,34,8.235294117647058,1.4367223541779583,True,101.0,work
+055356451X,Night Sins,TAMI HOAG,1995.0,Bantam,56,7.964285714285714,1.5720777879699759,True,147.0,work
+0553564528,Guilty as Sin,TAMI HOAG,1997.0,Bantam,36,7.583333333333333,1.574347937582868,True,50.0,work
+0553569155,Seinlanguage,Jerry Seinfeld,1995.0,Bantam Books,40,7.25,1.6290629680421054,True,88.0,work
+0553569910,The Ugly Duckling,Iris Johansen,1997.0,Bantam Books,42,7.761904761904762,1.5897464717265501,True,120.0,work
+0553571656,The Beekeeper's Apprentice,LAURIE R. KING,1996.0,Bantam,31,8.03225806451613,1.6017463587751533,True,129.0,work
+0553571818,Long After Midnight,IRIS JOHANSEN,1997.0,Bantam,31,7.225806451612903,1.542933945861041,False,,unavailable
+0553571885,A Thin Dark Line (Mysteries & Horror),TAMI HOAG,1998.0,Bantam,38,7.868421052631579,1.417478778745367,True,160.0,work
+0553572326,Survival of the Fittest: An Alex Delaware Novel,Jonathan Kellerman,1998.0,Bantam,31,7.838709677419355,1.7530311690240685,True,43.0,work
+055357258X,The Last Suppers,DIANE MOTT DAVIDSON,1995.0,Crimeline,32,7.9375,1.4577379737113252,True,180.0,work
+0553572997,The Alienist,Caleb Carr,1995.0,Bantam Books,120,7.766666666666667,1.7524692463446412,True,269.0,work
+0553573136,Couplehood,PAUL REISER,1995.0,Bantam,48,8.020833333333334,1.4945230981086044,False,,unavailable
+0553573403,"A Game of Thrones (A Song of Ice and Fire, Book 1)",George R.R. Martin,1997.0,Spectra Books,44,8.5,1.6774842736586513,True,523.0,work
+0553574574,Beach Music,Pat Conroy,1996.0,Bantam Books,63,7.619047619047619,2.0511882585197783,True,26.0,work
+0553574663,The Grilling Season,Diane Mott Davidson,1998.0,Bantam Books,31,7.612903225806452,1.7450390512313987,False,,unavailable
+0553574671,Prime Cut,Diane Mott Davidson,2000.0,Bantam Books,30,7.633333333333334,1.607811391695048,True,135.0,work
+0553575384,To Say Nothing of the Dog,Connie Willis,1998.0,Bantam,31,8.258064516129032,1.879144165757094,True,45.0,work
+0553576798,The Other Daughter,LISA GARDNER,1999.0,Bantam,30,7.7,1.8411016192523957,True,148.0,work
+0553576801,The Perfect Husband,LISA GARDNER,1997.0,Bantam,43,7.27906976744186,1.7771778241994058,True,157.0,work
+0553578022,The Face of Deception,Iris Johansen,1999.0,Bantam Books,46,7.978260869565218,1.37419278018095,True,207.0,work
+0553578308,Tough Cookie,Diane Mott Davidson,2001.0,Bantam Books,31,7.290322580645161,1.636939184109513,True,531.0,work
+0553578316,Sticks & Scones,Diane Mott Davidson,2002.0,Bantam Books,40,7.2,1.9637744922496212,True,224.0,work
+0553578693,The Next Accident,LISA GARDNER,2002.0,Bantam,43,8.069767441860465,1.3869347640992742,True,212.0,work
+0553579606,Ashes to Ashes,TAMI HOAG,2000.0,Bantam,52,7.096153846153846,1.6833628269745708,True,54.0,work
+0553579754,Fear Nothing,DEAN KOONTZ,1998.0,Bantam,62,7.67741935483871,1.8086694099180611,True,144.0,work
+0553580191,Seize the Night,DEAN KOONTZ,1999.0,Bantam,40,7.8,1.6824889987067464,False,,unavailable
+0553580221,False Memory,Dean R. Koontz,2000.0,Bantam Books,65,7.753846153846154,1.541415433444709,True,360.0,work
+0553580930,A Man in Full,Tom Wolfe,1999.0,Bantam,31,7.225806451612903,1.3834661161819817,True,47.0,work
+0553581554,The Killing Game: Only One Can Win...and the Loser Dies,Iris Johansen,2000.0,Bantam Books,33,7.545454545454546,2.0014199504806127,True,151.0,work
+0553582127,The Search,Iris Johansen,2001.0,Bantam Books,52,7.5576923076923075,1.6967496208981743,True,176.0,work
+0553582135,Final Target,Iris Johansen,2002.0,Bantam Books,53,7.226415094339623,1.9674418125885262,True,205.0,work
+0553582143,Body of Lies,IRIS JOHANSEN,2003.0,Bantam,36,7.75,1.6278820596099706,True,184.0,work
+0553582526,Dust to Dust,TAMI HOAG,2002.0,Bantam,50,7.32,1.5835893097772593,True,176.0,work
+0553582747,From the Corner of His Eye,Dean Koontz,2001.0,Bantam Books,72,8.0,1.72798017724676,False,,unavailable
+0553582755,One Door Away from Heaven,Dean R. Koontz,2002.0,Bantam Books,96,7.6875,1.7369816530861497,True,69.0,work
+0553582763,By the Light of the Moon,DEAN KOONTZ,2003.0,Bantam,39,8.0,1.6543403837370223,True,570.0,work
+0553583468,"Whisper of Evil (Hooper, Kay. Evil Trilogy.)",Kay Hooper,2002.0,Bantam Books,36,7.472222222222222,2.0906063523855756,True,175.0,work
+0553584510,The Survivors Club,LISA GARDNER,2003.0,Bantam,37,7.918918918918919,1.6223847053433822,True,31.0,edition
+0553586122,Reap the Wind,Iris Johansen,2002.0,Bantam Books,34,7.735294117647059,2.1221604704613157,True,173.0,work
+0553801376,One Door Away from Heaven,Dean R. Koontz,2001.0,Bantam Books,35,7.771428571428571,1.8955941841344548,True,69.0,work
+0553801430,By the Light of the Moon,DEAN KOONTZ,2002.0,Bantam,31,7.838709677419355,1.9848891521282896,True,570.0,work
+0553802496,Odd Thomas,Dean Koontz,2003.0,Bantam,36,8.444444444444445,1.4627653741056836,True,42.0,work
+059030271X,Charlotte's Web,E. B. White,1974.0,Scholastic Paperbacks (T),30,8.233333333333333,2.192201433818704,True,88.0,work
+0590353403,Harry Potter and the Sorcerer's Stone (Book 1),J. K. Rowling,1998.0,Scholastic,119,8.983193277310924,1.4612694346465978,True,121.0,work
+059035342X,Harry Potter and the Sorcerer's Stone (Harry Potter (Paperback)),J. K. Rowling,1999.0,Arthur A. Levine Books,315,8.936507936507937,1.4307030906290579,True,121.0,work
+0590660543,Northern Lights (His Dark Materials S.),Philip Pullman,1998.0,Scholastic Point,35,8.371428571428572,1.6285271997532416,True,207.0,work
+0609608444,"The Devil in the White City : Murder, Magic, and Madness at the Fair That Changed America (Illinois)",ERIK LARSON,2003.0,Crown,32,8.65625,1.1807426585867271,True,86.0,work
+0609610597,"The Shelters of Stone (Earth's Children Series, No 5)",JEAN M. AUEL,2002.0,Crown,58,7.258620689655173,2.056741971616771,True,293.0,work
+0609804138,The Sweet Potato Queens' Book of Love,JILL CONNER BROWNE,1999.0,Three Rivers Press,97,7.628865979381444,2.2282260677352084,True,185.0,work
+0618002219,The Hobbit: or There and Back Again,J.R.R. Tolkien,1999.0,Houghton Mifflin Company,39,9.0,1.486783883350056,True,113.0,work
+0618002227,"The Fellowship of the Ring (The Lord of the Rings, Part 1)",J. R. R. Tolkien,1999.0,Houghton Mifflin Company,43,9.093023255813954,1.3941024333543017,True,180.0,work
+0618129022,The Lord of the Rings (Movie Art Cover),J.R.R. Tolkien,2001.0,Houghton Mifflin Company,38,9.0,1.3355836865519826,True,307.0,work
+0670030643,The Eyre Affair (Alex Awards (Awards)),Jasper Fforde,2002.0,Viking Books,38,7.7631578947368425,1.3443417062057161,True,291.0,work
+0670032379,The Secret Life of Bees,Sue Monk Kidd,2002.0,Viking Books,34,8.5,1.2613124477737825,True,155.0,work
+0670839531,Needful Things: The Last Castle Rock Story,Stephen King,1991.0,Viking Books,33,7.878787878787879,2.1759706994462227,True,137.0,work
+0670844527,Dolores Claiborne,Stephen King,1992.0,Viking Books,34,7.411764705882353,1.892851737599847,True,65.0,work
+0670858692,Rose Madder,Stephen King,1995.0,Viking Books,30,7.533333333333333,1.7952683659406263,True,64.0,work
+0670865796,The Deep End of the Ocean (Oprah's Book Club (Hardcover)),Jacquelyn Mitchard,1996.0,Penguin USA,50,7.34,1.8910098802880269,True,211.0,work
+0670868361,Desperation,Stephen King,1996.0,Viking Books,38,8.0,1.5596257347301092,True,106.0,work
+0670880728,Bridget Jones's Diary,Helen Fielding,1998.0,Viking Books,53,7.622641509433962,2.0683179257768822,True,66.0,work
+067088300X,The Girls' Guide to Hunting and Fishing,Melissa Bank,1999.0,Viking Books,74,6.95945945945946,1.4845246385437791,True,49.0,work
+0670892963,Bridget Jones : The Edge of Reason,Helen Fielding,2000.0,Viking Books,63,7.285714285714286,1.7267214078352353,True,200.0,work
+0670894184,Back Roads,Tawni O'Dell,2000.0,Viking Books,42,7.214285714285714,2.0781759624753757,False,,unavailable
+0670894605,The Secret Life of Bees,Sue Monk Kidd,2002.0,Viking Books,62,8.516129032258064,1.1414965081679853,True,155.0,work
+0671001795,Two for the Dough,Janet Evanovich,1996.0,Pocket,112,8.258928571428571,1.2927067469425282,True,56.0,work
+0671003755,She's Come Undone (Oprah's Book Club (Paperback)),Wally Lamb,1996.0,Washington Square Press,207,7.531400966183575,1.7059944196288832,False,,unavailable
+0671004107,Contact,Carl Sagan,1997.0,Pocket,67,7.82089552238806,1.6599139548193125,True,41.0,work
+0671004530,On the Street Where You Live,Mary Higgins Clark,2002.0,Pocket,84,7.654761904761905,1.40132508391894,True,82.0,edition
+0671004549,You Belong To Me,Mary Higgins Clark,1999.0,Pocket Books,45,7.466666666666667,1.7135821066886863,True,229.0,work
+0671004565,We'll Meet Again,Mary Higgins Clark,2000.0,Pocket,48,7.5,1.6502739940140694,True,42.0,work
+0671004573,Before I Say Good-Bye,Mary Higgins Clark,2001.0,Pocket,58,7.586206896551724,1.533651562232298,False,,unavailable
+0671011367,Deja Dead,Kathy Reichs,1998.0,Pocket,56,7.25,1.5982945456158746,False,,unavailable
+0671011375,Death du Jour,Kathy Reichs,2000.0,Pocket,40,7.875,1.5053324021709098,True,191.0,work
+0671014196,The Summerhouse,Jude Deveraux,2002.0,Pocket,65,7.584615384615384,1.647842412181643,True,66.0,work
+067101420X,"Forever... : A Novel of Good and Evil, Love and Hope",Jude Deveraux,2002.0,Pocket,37,6.945945945945946,2.28456105613731,True,525.0,work
+0671021001,She's Come Undone (Oprah's Book Club),Wally Lamb,1998.0,Pocket,217,7.700460829493087,1.7892812982957123,False,,unavailable
+0671023616,Postmortem (Kay Scarpetta Mysteries (Paperback)),Patricia Cornwell,1998.0,Pocket,41,7.7317073170731705,1.6586800511838085,True,69.0,work
+0671024094,The Coffin Dancer (Lincoln Rhyme Novels (Paperback)),Jeffery Deaver,1999.0,Pocket Books,30,7.833333333333333,1.7036134686526492,True,129.0,work
+067102423X,Bag of Bones,Stephen King,1999.0,Pocket,90,7.944444444444445,1.8442812376087756,True,155.0,work
+0671024248,Hearts In Atlantis,Stephen King,2000.0,Pocket,75,7.6,1.7320508075688772,True,142.0,work
+0671025333,Empty Promises,Ann Rule,2000.0,Pocket,30,6.9,2.279594640311722,False,,unavailable
+0671026011,The Empty Chair,Jeffery Deaver,2001.0,Pocket,33,7.606060606060606,1.4564381625088383,True,26.0,work
+0671027344,The Perks of Being a Wallflower,Stephen Chbosky,1999.0,MTV,65,8.23076923076923,2.0973884860794056,True,91.0,work
+0671027360,Angels & Demons,Dan Brown,2001.0,Pocket Star,269,8.100371747211897,1.6002448073272748,True,100.0,work
+0671027387,Deception Point,Dan Brown,2002.0,Pocket,93,7.602150537634409,1.682000523097658,True,147.0,work
+0671027573,Mr. Perfect,Linda Howard,2001.0,Pocket Star,32,7.875,1.8965163309469248,True,278.0,work
+0671027581,Open Season,Linda Howard,2002.0,Pocket,38,7.2631578947368425,1.954678525118033,True,143.0,work
+0671027662,Coast Road: A Novel,Barbara Delinsky,1999.0,Pocket Books,34,7.735294117647059,1.7805144562893211,True,128.0,work
+0671028367,Deadly Decisions,Kathy Reichs,2001.0,Pocket Books,32,7.3125,1.5747503642410816,False,,unavailable
+0671028375,Fatal Voyage,Kathy Reichs,2002.0,Pocket,51,7.96078431372549,1.31088953483847,False,,unavailable
+0671034006,Heartbreaker,Julie Garwood,2001.0,Pocket,32,7.96875,1.282245384396626,True,24.0,work
+0671036505,The Vineyard,Barbara Delinsky,2001.0,Pocket Books,36,7.166666666666667,1.9346465162548796,False,,unavailable
+0671038184,Jewel,Bret Lott,1999.0,Washington Square Press,82,7.463414634146342,1.6865123773028006,False,,unavailable
+0671038443,The Devil's Teardrop,Jeffery Deaver,2000.0,Pocket,35,7.628571428571429,1.6818357317441643,True,159.0,work
+0671041789,The Green Mile,Stephen King,1999.0,Pocket,94,8.48936170212766,1.5151186535817847,True,147.0,work
+0671042262,The Blue Nowhere : A Novel,Jeffery Deaver,2002.0,Pocket,62,8.17741935483871,1.7132482192031766,True,130.0,work
+0671042572,Jewel (Oprah's Book Club),Bret Lott,1999.0,Pocket,42,7.5,1.214746786823312,False,,unavailable
+0671042858,The Girl Who Loved Tom Gordon,Stephen King,2000.0,Pocket,95,7.063157894736842,2.0254262819812037,True,17.0,work
+0671250671,"ROAD LESS TRAVELED : A New Psychology of Love, Traditional Values, and Spritual Growth (Touchstone Books (Paperback))",M. Scott Peck,1980.0,Touchstone,49,7.73469387755102,1.7050844334431268,True,15.0,work
+0671510053,SHIPPING NEWS,Annie Proulx,1994.0,Scribner,150,7.733333333333333,1.7014272203446597,True,131.0,work
+0671525743,Night Whispers,Judith McNaught,1999.0,Pocket,31,7.870967741935484,1.6277169181376094,True,249.0,work
+0671568175,Let Me Call You Sweetheart,Mary Higgins Clark,1996.0,Pocket,40,7.525,1.694447947313179,False,,unavailable
+0671617028,The Color Purple,Alice Walker,1985.0,Pocket Books,59,8.694915254237289,1.1927111580292327,True,103.0,work
+0671670689,Dawn (Cutler),V.C. Andrews,1990.0,Pocket,30,7.533333333333333,2.359622023111758,True,254.0,work
+067168390X,Lonesome Dove,Larry McMurtry,1988.0,Pocket,34,9.205882352941176,0.7698646777865489,True,504.0,work
+0671683993,The Temple of My Familiar,Alice Walker,1990.0,Pocket,33,7.606060606060606,1.8017247628903037,True,38.0,work
+0671693816,Wifey,Judy Blume,1989.0,Pocket,56,6.696428571428571,1.8676153278946426,True,29.0,work
+067169507X,SEAT OF THE SOUL,Gary Zukav,1990.0,Free Press,32,7.90625,1.8727136598030423,True,152.0,work
+0671708635,Seven Habits Of Highly Effective People,Stephen R. Covey,1990.0,Free Press,52,7.0,1.8364501135636229,True,139.0,work
+0671727583,Smart Women,Judy Blume,1990.0,Pocket Books,30,6.633333333333334,1.4259499757471625,True,56.0,work
+0671727796,The Color Purple,Alice Walker,1990.0,Pocket,69,8.492753623188406,1.441233013835897,True,103.0,work
+0671729411,Flowers In The Attic (Dollanganger),V.C. Andrews,1990.0,Pocket,37,8.08108108108108,1.5701800742161598,True,83.0,work
+0671743058,Boy's Life,Robert McCammon,1992.0,Pocket,30,8.266666666666667,1.6386144974533723,True,59.0,work
+0671744216,The Secret,Julie Garwood,1992.0,Pocket,31,8.096774193548388,1.7767918413004455,True,200.0,work
+0671758896,"Loves Music, Loves to Dance",Mary Higgins Clark,1992.0,Pocket,54,7.388888888888889,1.6644639532210743,True,123.0,work
+0671776134,Plain Truth,Jodi Picoult,2001.0,Washington Square Press,47,8.148936170212766,1.488780116393157,True,182.0,work
+0671793489,All Around the Town,Mary Higgins Clark,1993.0,Pocket Star,57,8.140350877192983,1.3421544047222316,True,107.0,work
+0671867091,Remember Me,Mary Higgins Clark,1995.0,Pocket,36,7.916666666666667,1.5189281935440058,False,,unavailable
+0671867113,Moonlight Becomes You,Mary Higgins Clark,1997.0,Pocket,51,7.745098039215686,1.842206690411279,True,45.0,work
+0671867156,Pretend You Don't See Her,Mary Higgins Clark,1998.0,Pocket,55,8.127272727272727,1.4663452356687185,True,44.0,work
+0671867172,The Lottery Winner : Alvirah And Willy Stories,Mary Higgins Clark,1995.0,Pocket,49,7.224489795918367,1.7708908554082905,True,69.0,work
+0671880187,Kitchen,Banana Yoshimoto,1994.0,Washington Square Press,44,7.886363636363637,1.6873800951841522,True,35.0,work
+0671880314,Schindler's List,Thomas Keneally,1993.0,Touchstone,36,8.305555555555555,1.3694512862445398,True,107.0,work
+0671888587,I'll Be Seeing You,Mary Higgins Clark,1994.0,Pocket,36,7.555555555555555,1.5756077184818824,True,157.0,work
+0671894455,FORREST GUMP (Movie Tie in),Winston Groom,1994.0,Pocket,50,7.42,2.2323228498858425,True,115.0,work
+0679419462,The Lost World: A Novel,Michael Crichton,1995.0,Alfred A. Knopf,32,7.34375,1.4942767157477248,True,93.0,work
+0679429220,Midnight in the Garden of Good and Evil: A Savannah Story,John Berendt,1994.0,Random House,107,7.794392523364486,1.5341294486537276,True,305.0,work
+0679432477,Empire Falls,RICHARD RUSSO,2001.0,Knopf,40,7.7,1.8838041163342725,True,234.0,work
+0679439382,The Little Friend,Donna Tartt,2002.0,Alfred A. Knopf,31,6.419354838709677,2.247579343032367,True,16.0,work
+0679441018,Memnoch the Devil : The Vampire Chronicles (Vampire Chronicles),ANNE RICE,1995.0,Knopf,31,7.064516129032258,2.2050772302569923,True,132.0,work
+0679442790,The Reader,Bernhard Schlink,1997.0,Random House,44,7.2272727272727275,1.7502642506621326,True,235.0,edition
+0679444815,Timeline,Michael Crichton,1999.0,Alfred A. Knopf,59,7.864406779661017,1.6448207859472956,True,70.0,work
+0679446486,Airframe,Michael Crichton,1996.0,Alfred A. Knopf,46,7.543478260869565,1.6694180188733831,True,80.0,work
+0679457526,Into Thin Air : A Personal Account of the Mount Everest Disaster,JON KRAKAUER,1997.0,Villard,43,8.372093023255815,1.195691786491611,True,216.0,work
+0679459626,Flesh and Blood,Jonathan Kellerman,2001.0,Random House,32,7.5,1.3440430100644942,True,36.0,work
+0679720200,The Stranger,ALBERT CAMUS,1989.0,Vintage,41,8.024390243902438,1.981007381082271,False,,unavailable
+0679723161,Lolita (Vintage International),VLADIMIR NABOKOV,1989.0,Vintage,50,8.36,1.6874083497409604,True,118.0,work
+0679731148,A Year in Provence,Peter Mayle,1991.0,Vintage Books USA,67,8.0,1.302677894557859,True,104.0,work
+0679731725,The Remains of the Day (Vintage International),Kazuo Ishiguro,1993.0,Vintage Books USA,37,7.783783783783784,1.668917399179865,True,61.0,work
+0679732411,Gift from the Sea,Anne Morrow Lindbergh,1991.0,Pantheon Books,30,8.333333333333334,2.0057388927143847,True,217.0,work
+0679734775,The House on Mango Street (Vintage Contemporaries),SANDRA CISNEROS,1991.0,Vintage,62,7.419354838709677,1.6550804754519055,True,104.0,work
+0679735771,American Psycho (Vintage Contemporaries),Bret Easton Ellis,2000.0,Vintage Books USA,55,6.9818181818181815,2.3530194084835627,True,66.0,work
+0679735909,Possession : A Romance,A.S. BYATT,1991.0,Vintage,47,7.659574468085107,1.6586610071757442,True,126.0,work
+0679744398,"All the Pretty Horses (The Border Trilogy, Vol 1)",CORMAC MCCARTHY,1993.0,Vintage,44,7.454545454545454,1.9464283982499178,True,135.0,work
+0679745203,The English Patient,Michael Ondaatje,1996.0,Vintage Books USA,90,7.433333333333334,1.9375067959286394,True,79.0,work
+0679746048,"Girl, Interrupted",SUSANNA KAYSEN,1994.0,Vintage,118,7.338983050847458,1.7356017650629876,True,138.0,work
+0679751521,Midnight in the Garden of Good and Evil,John Berendt,1999.0,Vintage Books USA,64,7.46875,1.9515459887053,True,305.0,work
+0679751602,Mama Makes Up Her Mind: And Other Dangers of Southern Living,Bailey White,1994.0,Vintage Books USA,38,7.578947368421052,1.5532281805770956,True,34.0,work
+067976397X,Corelli's Mandolin : A Novel,LOUIS DE BERNIERES,1995.0,Vintage,34,8.029411764705882,1.6234138014586694,False,,unavailable
+067976402X,Snow Falling on Cedars,David Guterson,1995.0,Vintage Books USA,257,7.797665369649805,1.8744567955037301,True,179.0,work
+0679772677,A Civil Action,JONATHAN HARR,1996.0,Vintage,39,7.871794871794871,1.3412383747372227,True,66.0,work
+0679785892,Fear and Loathing in Las Vegas : A Savage Journey to the Heart of the American Dream,HUNTER S. THOMPSON,1998.0,Vintage Books,36,8.527777777777779,1.4240006242195882,True,122.0,work
+0684195984,FROM POTTER'S FIELD,Patricia Cornwell,1995.0,Scribner,34,7.382352941176471,1.5766228941778162,True,96.0,work
+0684800713,Sun Also Rises,Ernest Hemingway,1995.0,Scribner,30,7.166666666666667,2.4365511710603167,True,34.0,work
+0684801221,OLD MAN AND THE SEA,Ernest Hemingway,1995.0,Scribner,32,8.40625,1.68215251887996,True,60.0,work
+0684801523,The Great Gatsby,F. Scott Fitzgerald,1995.0,Scribner,106,7.688679245283019,1.982606305549146,True,186.0,work
+0684814994,Christmas Box (Christmas Box Trilogy),Richard Paul Evans,1995.0,Simon & Schuster,32,8.28125,1.7640564507096486,True,193.0,work
+0684833395,Catch 22,Joseph Heller,1996.0,Simon & Schuster,53,8.226415094339623,1.967441812588526,True,121.0,work
+068483376X,Succulent Wild Woman,Sark,1997.0,Fireside,31,8.161290322580646,2.05096358156434,True,14.0,work
+0684835983,Before I Say Good-Bye : A Novel,Mary Higgins Clark,2000.0,Simon & Schuster,33,7.848484848484849,1.8391780113887173,False,,unavailable
+068484267X,Angela's Ashes: A Memoir,Frank McCourt,1999.0,Scribner,98,8.26530612244898,1.8586716263507401,True,212.0,work
+068484477X,STONES FROM THE RIVER,Ursula Hegi,1997.0,Touchstone,127,8.086614173228346,1.5380033544209917,True,86.0,work
+0684848783,Tis : A Memoir,Frank McCourt,1999.0,Scribner,77,7.142857142857143,1.9036964438628183,True,391.0,work
+0684853507,BAG OF BONES : A NOVEL,Stephen King,1998.0,Scribner,43,8.13953488372093,1.626878333450105,True,155.0,work
+0684853515,Hearts In Atlantis : New Fiction,Stephen King,1999.0,Scribner,50,7.74,1.8161407838983121,True,142.0,work
+0684853523,On Writing,Stephen King,2000.0,Scribner,32,7.875,2.012060410816284,True,58.0,work
+0684857820,Lucky,Alice Sebold,1999.0,Scribner,38,8.210526315789474,1.4915599441042688,True,27.0,work
+0684862719,Pay It Forward: A Novel,Catherine Ryan Hyde,2000.0,Simon & Schuster,37,7.756756756756757,1.5706581317928376,True,78.0,work
+0684865742,Tis: A Memoir,Frank McCourt,2000.0,Scribner,52,7.538461538461538,1.7088184022373578,True,25.0,work
+0684867621,The Girl Who Loved Tom Gordon : A Novel,Stephen King,1999.0,Scribner,60,7.116666666666666,2.017648124624871,True,17.0,work
+0684872153,Angela's Ashes (MMP) : A Memoir,Frank McCourt,1999.0,Scribner,136,8.0,1.8053418676968798,True,212.0,work
+0684874350,ANGELA'S ASHES,Frank McCourt,1996.0,Scribner,132,8.386363636363637,1.5612078279416772,True,212.0,work
+0688170528,The Pact: A Love Story,Jodi Picoult,1999.0,Quill,43,8.209302325581396,1.806840698895434,True,30.0,work
+0688177751,Miss Julia Speaks Her Mind : A Novel,Ann B. Ross,2000.0,Perennial,57,7.526315789473684,1.3242958123079003,True,146.0,work
+0688177859,"Ahab's Wife: Or, The Star-Gazer: A Novel",Sena Jeter Naslund,2000.0,Perennial,46,7.739130434782608,1.9599861973289012,True,100.0,work
+0689817851,Go Ask Alice,Anonymous,1998.0,Simon Pulse,51,8.137254901960784,1.5234120630103627,True,154.0,work
+0740704818,The Blue Day Book,Bradley Trevor Greive,2000.0,Andrews McMeel Publishing,30,8.933333333333334,1.8925139881655564,False,,unavailable
+0743203631,Gap Creek: The Story Of A Marriage,Robert Morgan,2000.0,Touchstone,58,7.482758620689655,1.4295304014899541,True,213.0,work
+0743206029,On the Street Where You Live : A Novel,Mary Higgins Clark,2001.0,Simon & Schuster,44,7.363636363636363,1.556545206851544,False,,unavailable
+0743206045,Daddy's Little Girl,Mary Higgins Clark,2002.0,Simon & Schuster,53,7.886792452830188,1.4499386904610108,True,140.0,work
+0743211375,From a Buick 8 : A Novel,Stephen King,2002.0,Scribner,59,7.288135593220339,1.7024409196050718,False,,unavailable
+0743211383,Dreamcatcher,Stephen King,2001.0,Scribner,57,6.964912280701754,2.1294274237179827,True,22.0,work
+0743224574,A Beautiful Mind: The Life of Mathematical Genius and Nobel Laureate John Nash,Sylvia Nasar,2001.0,Simon & Schuster,50,7.56,1.6432918679483892,True,30.0,work
+0743225082,Man and Boy: A Novel,Tony Parsons,2002.0,Touchstone,37,7.405405405405405,1.5716138106958626,True,154.0,work
+074322535X,Gap Creek: The Story of a Marriage,Robert Morgan,2001.0,Touchstone,38,7.342105263157895,1.976569725689456,False,,unavailable
+0743225406,The Shipping News : A Novel,Annie Proulx,2001.0,Scribner,69,7.3768115942028984,1.9105084730892847,True,131.0,work
+0743227441,The Other Boleyn Girl,Philippa Gregory,2002.0,Touchstone,88,8.431818181818182,1.3961807884899362,True,80.0,work
+0743235150,Everything's Eventual : 14 Dark Tales,Stephen King,2002.0,Scribner,45,7.911111111111111,1.9865710776271372,True,82.0,work
+0743237188,Fall On Your Knees (Oprah #45),Ann-Marie MacDonald,2002.0,Touchstone,127,7.574803149606299,1.702098075249419,True,86.0,work
+0743411250,The Woman Next Door,Barbara Delinsky,2002.0,Pocket,51,7.2745098039215685,1.6009800919755248,True,37.0,work
+0743412028,Pay It Forward,Catherine Ryan Hyde,2000.0,Pocket,59,7.610169491525424,1.4973188584535935,True,78.0,work
+0743417682,From a Buick 8,Stephen King,2003.0,Pocket Books,40,7.35,1.5940594847826854,True,40.0,edition
+0743418174,Good in Bed,Jennifer Weiner,2002.0,Washington Square Press,236,8.046610169491526,1.3280721720576838,True,24.0,work
+0743418204,In Her Shoes : A Novel,Jennifer Weiner,2003.0,Washington Square Press,62,7.693548387096774,1.6153841311164754,True,127.0,work
+0743436210,Hearts in Atlantis,Stephen King,2001.0,Pocket,70,7.514285714285714,1.8236995139507675,True,142.0,work
+074343627X,Dreamcatcher,Stephen King,2001.0,Pocket,94,7.276595744680851,2.096614041012543,True,22.0,work
+0743437640,The Mulberry Tree,Jude Deveraux,2003.0,Pocket,49,7.836734693877551,1.6751484856512247,True,176.0,work
+0743437802,The Stone Monkey (Lincoln Rhyme Novels (Paperback)),Jeffery Deaver,2003.0,Pocket,37,8.378378378378379,1.3611953764441211,True,139.0,work
+0743439740,"Every Breath You Take : A True Story of Obsession, Revenge, and Murder",Ann Rule,2002.0,Pocket,32,8.5,1.1639753904947556,False,,unavailable
+0743457358,Everything's Eventual : 14 Dark Tales,Stephen King,2002.0,Pocket,51,7.588235294117647,1.7570027955383036,True,82.0,work
+0743460529,Daddy's Little Girl,Mary Higgins Clark,2003.0,Pocket,43,7.372093023255814,1.6764937307475622,True,140.0,work
+0743467523,Dreamcatcher,Stephen King,2003.0,Pocket,51,7.254901960784314,2.1151183158859173,True,22.0,work
+0743469801,Why Girls Are Weird : A Novel,Pamela Ribon,2003.0,Downtown Press,40,7.9,1.706698717647761,False,,unavailable
+0743486226,Angels & Demons,Dan Brown,2003.0,Atria,33,7.606060606060606,1.8698160661445073,True,100.0,work
+0765341972,The Mothman Prophecies,John A. Keel,2002.0,Tor Books,30,6.3,1.8411016192523961,True,112.0,work
+0767900383,Under the Tuscan Sun,Frances Mayes,1997.0,Broadway,74,7.256756756756757,1.8657754699871516,True,142.0,work
+0767902521,A Walk in the Woods: Rediscovering America on the Appalachian Trail (Official Guides to the Appalachian Trail),Bill Bryson,1999.0,Broadway Books,106,8.20754716981132,1.2399460904723352,True,46.0,work
+0767902890,The Things They Carried,TIM O'BRIEN,1998.0,Broadway,33,7.909090909090909,1.6838133129083144,True,52.0,work
+0767903382,Tender at the Bone: Growing Up at the Table,Ruth Reichl,1999.0,Broadway Books,32,7.96875,1.2822453843966262,True,274.0,work
+076790382X,I'm a Stranger Here Myself: Notes on Returning to America After 20 Years Away,Bill Bryson,2000.0,Broadway Books,39,7.6923076923076925,1.6084292133671763,True,157.0,work
+0767905180,Jemima J: A Novel About Ugly Ducklings and Swans,Jane Green,2001.0,Broadway Books,99,7.525252525252525,1.8480184332029383,True,72.0,work
+0767905202,Mr. Maybe,Jane Green,2002.0,Broadway Books,38,7.394736842105263,1.910702059796,True,142.0,work
+0767905385,Catch Me If You Can: The True Story of a Real Fake,Stan Redding,2000.0,Broadway,69,7.927536231884058,1.3966224023326268,True,270.0,work
+076790592X,"Tuesdays with Morrie: An Old Man, a Young Man, and Life's Greatest Lesson",Mitch Albom,2002.0,Broadway,50,8.48,1.668923641886884,True,77.0,work
+0767907817,Bookends : A Novel,Jane Green,2003.0,Broadway,36,7.75,1.4015297764534704,True,319.0,work
+0767915054,A Girl Named Zippy: Growing Up Small in Mooreland Indiana (Today Show Book Club #3),HAVEN KIMMEL,2002.0,Broadway Books,39,6.615384615384615,1.9141493179310833,True,128.0,work
+0767916069,Under the Tuscan Sun : At Home in Italy,FRANCES MAYES,2003.0,Broadway,30,6.833333333333333,1.8398525678065534,True,142.0,work
+0786817070,"Artemis Fowl (Artemis Fowl, Book 1)",Eoin Colfer,2002.0,Miramax Kids,74,7.648648648648648,1.6995763568223061,True,175.0,work
+0786866586,Shopgirl : A Novella,Steve Martin,2000.0,Hyperion Press,44,6.681818181818182,1.9382649550411843,True,104.0,work
+0786867647,Lucky Man: A Memoir,Michael J. Fox,2002.0,Hyperion,65,8.23076923076923,1.1959466800566247,True,182.0,work
+0786868015,The Diary of Ellen Rimbauer: My Life at Rose Red,Joyce Reardon,2001.0,Hyperion,31,7.612903225806452,1.9266104839819715,True,189.0,work
+0786868619,Stolen Lives: Twenty Years in a Desert Jail,Malika Oufkir,2001.0,Talk Miramax Books,30,7.833333333333333,2.0524725767134915,True,197.0,work
+0786868716,The Five People You Meet in Heaven,Mitch Albom,2003.0,Hyperion,242,8.016528925619834,1.789705328555584,True,72.0,work
+0786881852,Don't Sweat the Small Stuff and It's All Small Stuff : Simple Ways to Keep the Little Things from Taking Over Your Life (Don't Sweat the Small Stuff Series),Richard Carlson,1997.0,Hyperion,100,7.51,1.6174240650060225,True,30.0,work
+0786885688,Shopgirl,Steve Martin,2001.0,Hyperion,70,7.185714285714286,1.7386722999057724,True,104.0,work
+0786890436,The Diary of Ellen Rimbauer: My Life at Rose Red,Ellen Rimbauer,2002.0,Hyperion Press,43,6.8604651162790695,2.0653766559388167,True,189.0,work
+0802130208,A Confederacy of Dunces (Evergreen Book),John Kennedy Toole,1987.0,Grove Press,69,7.202898550724638,2.615450192633178,True,62.0,work
+080213825X,Four Blondes,Candace Bushnell,2001.0,Grove Press,54,5.444444444444445,2.0156619462997774,True,72.0,work
+0802139256,Peace Like a River,Leif Enger,2002.0,Grove Press,49,8.020408163265307,1.4504280390969553,True,228.0,work
+0804102988,Sarum: The Novel of England,Edward Rutherford,1992.0,Ivy Books,30,8.033333333333333,1.4499306364701432,False,,unavailable
+080410526X,All I Really Need to Know,ROBERT FULGHUM,1989.0,Ivy Books,93,7.989247311827957,1.766196008472999,True,309.0,work
+0804105820,It Was on Fire When I Lay Down on It,Robert Fulghum,1993.0,Ivy Books,45,8.066666666666666,1.4206272622267315,False,,unavailable
+0804106304,The Joy Luck Club,Amy Tan,1994.0,Prentice Hall (K-12),194,8.195876288659793,1.288765125763048,True,177.0,work
+080410753X,The Kitchen God's Wife,Amy Tan,1992.0,Ivy Books,99,8.01010101010101,1.3131590628658527,True,98.0,work
+0804108749,Saint Maybe,ANNE TYLER,1992.0,Ivy Books,36,7.5,1.4638501094227998,True,96.0,work
+080411109X,The Hundred Secret Senses,Amy Tan,1996.0,Ivy Books,86,7.872093023255814,1.5400268265647157,True,36.0,edition
+0804111359,Secret History,DONNA TARTT,1993.0,Ballantine Books,67,7.462686567164179,2.002486017118776,True,64.0,work
+0804114986,The Bonesetter's Daughter,Amy Tan,2002.0,Ballantine Books,112,7.901785714285714,1.5419644743490168,True,286.0,work
+0804115761,Thousand Acres,JANE SMILEY,1996.0,Ivy Books,35,6.6,1.9583906958640955,False,,unavailable
+080411868X,"Welcome to the World, Baby Girl!",Fannie Flagg,1999.0,Ballantine Books,60,7.6,1.6692635136389045,True,100.0,work
+080411918X,A Patchwork Planet,ANNE TYLER,2001.0,Ballantine Books,38,7.131578947368421,1.6136420553481032,True,192.0,work
+080411935X,Standing in the Rainbow,FANNIE FLAGG,2003.0,Ballantine Books,43,7.953488372093023,1.4134302814698216,True,227.0,work
+0805019375,L Is for Lawless (Kinsey Millhone Mysteries),Sue Grafton,1995.0,Henry Holt & Company,33,7.151515151515151,1.603145582152712,True,130.0,work
+0805036504,N Is for Noose (Kinsey Millhone Mysteries (Hardcover)),Sue Grafton,1998.0,Henry Holt & Company,30,7.533333333333333,1.5477087254553343,True,22.0,work
+0805059555,"\O\"" Is for Outlaw""",Sue Grafton,1999.0,Henry Holt & Company,42,7.619047619047619,1.738409434952186,True,40.0,work
+0805062971,Fight Club,Chuck Palahniuk,1999.0,Owl Books,50,8.5,1.2330483215451478,True,95.0,work
+0805063889,Nickel and Dimed: On (Not) Getting By in America,Barbara Ehrenreich,2001.0,Metropolitan Books,40,8.275,1.3584965294445255,True,19.0,work
+0805063897,Nickel and Dimed: On (Not) Getting By in America,Barbara Ehrenreich,2002.0,Owl Books,134,8.253731343283581,1.4336795667837425,True,19.0,work
+0811801802,Sabine's Notebook: In Which the Extraordinary Correspondence of Griffin & Sabine Continues,Nick Bantock,1992.0,Chronicle Books,33,8.757575757575758,1.1188806636071333,True,69.0,work
+0811825558,The Worst-Case Scenario Survival Handbook,Joshua Piven,1999.0,Chronicle Books,40,7.7,1.9637744922496208,False,,unavailable
+0812511816,"The Eye of the World (The Wheel of Time, Book 1)",Robert Jordan,1990.0,Tor Fantasy,63,7.888888888888889,1.9847085681173504,True,65.0,work
+0812548051,"Wizard's First Rule (Sword of Truth, Book 1)",Terry Goodkind,1997.0,Tor Fantasy,36,8.194444444444445,1.8333333333333335,True,71.0,work
+0812550706,Ender's Game (Ender Wiggins Saga (Paperback)),Orson Scott Card,1994.0,Tor Books,117,8.837606837606838,1.332338267064291,True,318.0,work
+0812570944,What Dreams May Come : A Novel,Richard Matheson,1998.0,Tor Books,41,8.170731707317072,1.3946762890432722,False,,unavailable
+0842329129,Left Behind: A Novel of the Earth's Last Days (Left Behind No. 1),Tim Lahaye,1996.0,Tyndale House Publishers,155,7.716129032258064,2.1913491032543115,False,,unavailable
+0842329218,Tribulation Force: The Continuing Drama of Those Left Behind (Left Behind No. 2),Tim LaHaye,1997.0,Tyndale House Publishers,86,8.406976744186046,1.8174183821903513,True,91.0,work
+0842329242,Nicolae: The Rise of Antichrist (Left Behind No. 3),Tim F. Lahaye,1998.0,Tyndale House Publishers,59,8.254237288135593,1.8438454974822651,True,130.0,work
+0842329250,Soul Harvest: The World Takes Sides (Left Behind No. 4),Tim Lahaye,1999.0,Tyndale House Publishers,47,8.574468085106384,1.5844993839924144,True,137.0,work
+0842329269,Apollyon: The Destroyer Is Unleashed (Left Behind No. 5),Jerry Jenkins,2000.0,Tyndale House Publishers,36,8.555555555555555,1.5573685579838916,True,79.0,work
+0842332251,The Mark: The Beast Rules the World (Left Behind #8),Tim LaHaye,2000.0,Tyndale House Publishers,31,8.193548387096774,1.6617130686675854,True,72.0,work
+084233226X,Desecration: Antichrist Takes the Throne (Left Behind No. 9),Tim Lahaye,2001.0,Tyndale House Publishers,31,8.0,1.751190071541826,True,84.0,work
+0842342702,Left Behind: A Novel of the Earth's Last Days (Left Behind #1),Tim Lahaye,2000.0,Tyndale House Publishers,48,7.75,2.4624844745163452,False,,unavailable
+0871136791,Cold Mountain,Charles Frazier,1997.0,Atlantic Monthly Press,78,8.102564102564102,1.6403178626847577,True,154.0,work
+0874776945,The Artist's Way : A Spiritual Path to Higher Creativity,Julia Cameron,1992.0,Jeremy P. Tarcher,32,8.25,1.7227135384282177,True,117.0,work
+0875421180,Wicca: A Guide for the Solitary Practitioner,Scott Cunningham,1988.0,Llewellyn Publications,32,8.40625,1.8983757913440877,True,92.0,work
+0877017883,Griffin & Sabine: An Extraordinary Correspondence,Nick Bantock,1991.0,Chronicle Books,48,9.0625,1.1743037774367107,False,,unavailable
+0887307876,"The Dilbert Principle: A Cubicle'S-Eye View of Bosses, Meetings, Management Fads & Other Workplace Afflictions",Scott Adams,1996.0,HarperBusiness,40,8.075,1.3471241923978612,True,150.0,work
+0894803204,The Book of Questions,Gregory Stock,1987.0,Workman Publishing,37,7.891891891891892,1.5773357245646813,True,91.0,work
+0894805770,What to Expect the First Year,Arlene Eisenberg,1989.0,Workman Publishing,51,8.313725490196079,1.7145284608711682,True,21.0,work
+0894808249,All I Need to Know I Learned from My Cat,Suzy Becker,1990.0,Workman Publishing,40,8.25,1.8912755158683456,False,,unavailable
+089480829X,What to Expect When You're Expecting (Revised Edition),Arlene Eisenberg,1996.0,Workman Pub Co,64,8.265625,1.8960459064498094,False,,unavailable
+0971880107,Wild Animus,Rich Shapero,2004.0,Too Far,581,4.3907056798623065,2.3796224746473964,True,216.0,work
+140003065X,A Fine Balance,Rohinton Mistry,2001.0,Vintage Books USA,58,8.051724137931034,1.8008030741973748,True,440.0,work
+1400031346,The No. 1 Ladies' Detective Agency,Alexander McCall Smith,2002.0,Anchor (UK),48,8.229166666666666,1.3085574863319767,True,135.0,work
+1400031354,Tears of the Giraffe (No.1 Ladies Detective Agency),Alexander McCall Smith,2002.0,Anchor,95,8.452631578947368,1.2357134303595165,True,136.0,work
+1400031362,Morality for Beautiful Girls (No.1 Ladies Detective Agency),Alexander McCall Smith,2002.0,Anchor,47,8.361702127659575,1.4053551603543157,True,95.0,work
+1400032717,The Curious Incident of the Dog in the Night-Time (Vintage Contemporaries),Mark Haddon,2004.0,Vintage,51,8.588235294117647,1.2357422156458895,True,81.0,work
+1400034779,The No. 1 Ladies' Detective Agency (Today Show Book Club #8),Alexander McCall Smith,2003.0,Anchor,183,8.049180327868852,1.5628892957659135,True,135.0,work
+1551668998,Beach House,Mary Alice Monroe,2002.0,Mira,38,8.552631578947368,1.4274787530212731,True,136.0,work
+1558531025,Life's Little Instruction Book (Life's Little Instruction Books (Paperback)),H. Jackson Brown,1991.0,Thomas Nelson,42,7.738095238095238,1.725837001736299,True,102.0,work
+155874262X,Chicken Soup for the Soul (Chicken Soup for the Soul),Jack Canfield,1993.0,Health Communications,95,7.71578947368421,2.0193908808537424,False,,unavailable
+1558743669,"A Child Called \It\"": One Child's Courage to Survive""",Dave Pelzer,1995.0,Health Communications,134,8.0,1.8918106058538346,True,163.0,work
+1558744150,Chicken Soup for the Woman's Soul (Chicken Soup for the Soul Series (Paper)),Jack Canfield,1996.0,Health Communications,66,7.787878787878788,1.5543007481986284,True,19.0,edition
+1558744630,Chicken Soup for the Teenage Soul (Chicken Soup for the Soul),Jack Canfield,1997.0,Health Communications,51,7.509803921568627,2.248310912837527,True,56.0,work
+1558745157,The Lost Boy: A Foster Child's Search for the Love of a Family,Dave Pelzer,1997.0,Health Communications,70,8.2,1.629439309630192,True,167.0,work
+1558745718,Chicken Soup for the Pet Lover's Soul (Chicken Soup for the Soul),Jack Canfield,1998.0,Health Communications,47,8.085106382978724,1.652794566708452,True,129.0,work
+1559029838,Call of the Wild,Jack London,,Selldowns/no More Orders,54,7.851851851851852,1.763437973695695,False,,unavailable
+1565122968,Gap Creek: A Novel,Robert Morgan,2000.0,Algonquin Books of Chapel Hill,35,7.4,1.4792684996705798,True,213.0,work
+1573221937,How to Be Good,Nick Hornby,2001.0,Riverhead Books,45,6.7555555555555555,1.5397100605981213,True,61.0,work
+1573225517,High Fidelity,Nick Hornby,1996.0,Riverhead Books,52,8.346153846153847,1.3845734868807626,True,89.0,work
+1573225789,The Color of Water: A Black Man's Tribute to His White Mother,James McBride,1997.0,Riverhead Books,92,8.25,1.6483424908170536,True,165.0,work
+1573226521,The Beach,Alex Garland,1998.0,Riverhead Books,30,7.9,1.6049492418657723,False,,unavailable
+1573227331,About a Boy,Nick Hornby,1999.0,Riverhead Books,54,7.592592592592593,1.3943080859102344,True,77.0,work
+1573228214,High Fidelity,Nick Hornby,2000.0,Riverhead Books,39,7.846153846153846,1.6942388686751213,True,89.0,work
+1573229326,How to Be Good,Nick Hornby,2002.0,Riverhead Books,104,6.673076923076923,1.6572424616059245,True,61.0,work
+1573229571,About a Boy (Movie Tie-In),Nick Hornby,2002.0,Riverhead Books,56,7.910714285714286,1.771253133331784,True,77.0,work
+1576737330,The Prayer of Jabez: Breaking Through to the Blessed Life,Bruce Wilkinson,2000.0,Multnomah,45,7.088888888888889,2.140754138809098,True,79.0,work
+1592400876,"Eats, Shoots & Leaves: The Zero Tolerance Approach to Punctuation",Lynne Truss,2004.0,Gotham Books,56,8.5,1.1281521496355331,True,133.0,work
+1844262553,Free,Paul Vincent,2003.0,Upfront Publishing,50,8.6,1.3093073414159542,True,50.0,work
+1857022424,Shipping News,E Annie Proulx,,Fourth Estate,35,7.828571428571428,1.599369623719705,True,131.0,work
+1878424319,The Four Agreements: A Practical Guide to Personal Freedom,Don Miguel Ruiz,1997.0,Amber-Allen Publishing,62,7.5,2.414097937627845,True,168.0,work
+1931561648,The Time Traveler's Wife (Today Show Book Club #15),Audrey Niffenegger,2003.0,MacAdam/Cage Publishing,37,8.513513513513514,1.8947533058659878,True,104.0,work
+3257228007,Das Parfum: Die Geschichte Eines Morders,Patrick Suskind,1994.0,Distribooks Inc,30,7.866666666666666,2.4457328544635244,True,167.0,work
+3257229534,Der Vorleser,Bernhard Schlink,1999.0,Diogenes Verlag AG,32,7.875,1.8794302499736797,False,,unavailable
+3404148665,Illuminati.,Dan Brown,2003.0,LÃ?Â¼bbe,34,8.235294117647058,2.045820921832303,True,100.0,work
+3423202327,MÃ?Â¶rder ohne Gesicht.,Henning Mankell,1999.0,Dtv,35,7.742857142857143,1.5212776585113297,False,,unavailable
+3442541751,Russendisko.,Wladimir Kaminer,2002.0,Goldmann,36,6.75,1.9179602260139361,False,,unavailable
+3492045170,Stupid White Men. Eine Abrechnung mit dem Amerika unter George W. Bush,Michael Moore,2003.0,Piper,38,7.105263157894737,1.7674148732772537,False,,unavailable

@@ -1,0 +1,13 @@
+feature_id,representation,category,structured_features,textual_features,total_features,training_shape,testing_shape,matrix_type,training_sparsity_percentage,training_memory_MB
+F01,Metadata only,Structured,83,0,83,"(894, 83)","(236, 83)",Sparse,93.97590361445783,0.054569244384765625
+F02,Extended metadata,Structured,85,0,85,"(894, 85)","(236, 85)",Sparse,92.80826424529543,0.06595611572265625
+F03,Bag-of-Words only,Text only,0,5000,5000,"(894, 5000)","(236, 5000)",Sparse,99.11456375838927,0.3053779602050781
+F04,TF-IDF only,Text only,0,5000,5000,"(894, 5000)","(236, 5000)",Sparse,99.11456375838927,0.45635986328125
+F05,SVD-100 only,Text only,0,100,100,"(894, 100)","(236, 100)",Dense,11.297539149888147,0.68206787109375
+F06,SVD-200 only,Text only,0,200,200,"(894, 200)","(236, 200)",Dense,11.297539149888147,1.3641357421875
+F07,SVD-300 only,Text only,0,300,300,"(894, 300)","(236, 300)",Dense,11.297539149888147,2.04620361328125
+F08,Metadata + Bag-of-Words,Combined,85,5000,5085,"(894, 5085)","(236, 5085)",Sparse,99.00914872228051,0.5189018249511719
+F09,Metadata + TF-IDF,Combined,85,5000,5085,"(894, 5085)","(236, 5085)",Sparse,99.00914872228051,0.5189018249511719
+F10,Metadata + SVD-100,Combined,85,100,185,"(894, 185)","(236, 185)",Sparse,48.74841284237258,0.9734725952148438
+F11,Metadata + SVD-200,Combined,85,200,285,"(894, 285)","(236, 285)",Sparse,35.60775540641312,1.8809890747070312
+F12,Metadata + SVD-300,Combined,85,300,385,"(894, 385)","(236, 385)",Sparse,29.29341352160144,2.7885055541992188

@@ -1,0 +1,7 @@
+metric,value
+Total ISBNs,1130
+Unique split groups,922
+Singleton groups,739
+Multi-ISBN groups,183
+ISBNs in multi-ISBN groups,391
+Largest group size,5
