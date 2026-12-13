@@ -24,8 +24,7 @@ AI assistance included:
   software testing and validation procedures.
 - Troubleshooting errors and resolving software
   compatibility issues.
-- Assisting with the organization and refinement
-  of project documentation.
+
 
 ## Individual Contributions and Responsibilities
 
@@ -58,8 +57,7 @@ of selected AI interactions:
   during experimental validation.
 - Help diagnose software errors and compatibility
   issues.
-- Assist with organizing and refining project
-  documentation.
+
 
 ## Changes, Corrections and Rejected Suggestions
 
