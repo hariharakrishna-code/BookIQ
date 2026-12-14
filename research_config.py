@@ -10,6 +10,7 @@ RAW_DATA_DIR = PROJECT_DIR / "book-crossings"
 RESULTS_DIR = PROJECT_DIR / "results"
 FIGURES_DIR = PROJECT_DIR / "figures"
 ARTIFACTS_DIR = PROJECT_DIR / "artifacts"
+OPENLIBRARY_DIR = ARTIFACTS_DIR / "openlibrary"
 
 APP_DIR = PROJECT_DIR / "streamlit_app"
 RESEARCH_DIR = PROJECT_DIR / "research"
@@ -17,7 +18,8 @@ RESEARCH_DIR = PROJECT_DIR / "research"
 for directory in [
     RESULTS_DIR,
     FIGURES_DIR,
-    ARTIFACTS_DIR
+    ARTIFACTS_DIR,
+    OPENLIBRARY_DIR
 ]:
     directory.mkdir(parents=True, exist_ok=True)
 

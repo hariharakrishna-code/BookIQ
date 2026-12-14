@@ -19,6 +19,47 @@ Open Library bibliographic metadata and book descriptions
 to investigate whether textual information improves
 book-level rating prediction.
 
+## Research Question and Intended Audience
+
+Does incorporating textual book descriptions improve
+ISBN-level average explicit rating prediction beyond
+structured bibliographic metadata alone?
+
+BookIQ is intended for readers exploring similar books
+and data science students and analysts examining
+predictive modeling, textual representations and
+model evaluation.
+
+The observation unit is one ISBN. The prediction target
+is its mean explicit rating on the original 1–10 scale.
+
+## Development Beyond the Midterm
+
+The earlier BookWise project focused on personalized
+recommendations using user–book interactions and
+collaborative filtering.
+
+Its initial processed dataset came from an upstream
+tutorial pipeline that retained users with at least
+200 ratings and books with at least 50 ratings, with
+duplicate interactions removed.
+
+The final BookIQ project instead starts from the raw
+Book-Crossing files and develops a separate ISBN-level
+analytical workflow.
+
+Major additions include:
+
+- Raw-data inspection and ISBN-level rating aggregation.
+- Open Library edition and work metadata enrichment.
+- Description matching, cleaning and quality screening.
+- Twelve structured and textual feature representations.
+- Eight comparative predictive modeling experiments.
+- Connected-group splitting and grouped cross-validation.
+- Bootstrap uncertainty and subgroup error analysis.
+- TF-IDF-based content recommendations.
+- An integrated nine-page Streamlit application.
+
 ## Project Objectives
 
 - Investigate the predictive value of book descriptions.
@@ -87,11 +128,35 @@ previously unseen books during normal operation.
 
 ### 1. Data Preparation
 
-- Inspect the original Book-Crossing datasets.
-- Distinguish explicit ratings from zero-valued implicit interactions.
-- Construct an ISBN-level analytical population.
-- Require at least 30 explicit ratings per eligible ISBN.
-- Aggregate explicit ratings into book-level mean ratings.
+The original Book-Crossing data contains:
+
+| Dataset | Original records |
+|---|---:|
+| Books | 271,360 |
+| Rating interactions | 1,149,780 |
+| Users | 278,858 |
+
+Zero-valued interactions are treated as implicit
+feedback rather than numerical ratings.
+
+The preparation workflow produced:
+
+| Preparation stage | Records |
+|---|---:|
+| Raw explicit ratings | 433,671 |
+| Explicit ratings matched with book metadata | 383,843 |
+| Retained explicit ratings | 71,994 |
+| Eligible ISBNs | 1,130 |
+
+Each eligible ISBN has at least 30 explicit ratings.
+This threshold balances the stability of the estimated
+mean rating against the size of the analytical population.
+
+The threshold is a practical analytical choice rather
+than an empirically established optimum.
+
+The target is calculated separately for each ISBN,
+not by pooling ratings across identical book titles.
 
 ### 2. External Metadata Enrichment
 
@@ -156,8 +221,16 @@ residual diagnostics, subgroup comparisons and uncertainty analysis.
 
 ### 6. Content-Based Recommendations
 
-The recommendation system uses textual similarity between
-eligible book descriptions.
+The recommendation system represents eligible book
+descriptions using TF-IDF vectors and calculates cosine
+similarity between them.
+
+Candidates with positive similarity are ranked to return
+up to five books from distinct connected groups.
+
+The application retrieves recommendations from
+precomputed similarity artifacts rather than fitting
+a new text model for each query.
 
 Recommendation candidates are filtered to exclude the query
 ISBN, related books in the same connected group, and repeated
@@ -226,67 +299,72 @@ BookIQ/
 │   ├── data/
 │   ├── utils/
 │   └── views/
-├── research/
 ├── docs/
 │   └── licenses/
 ├── research_config.py
 ├── DATA_SOURCES.md
 ├── THIRD_PARTY_NOTICES.md
 ├── AI_DISCLOSURE.md
+├── VALIDATION_REPORT.md
 ├── .gitignore
 └── README.md
 ```
 
-This diagram describes the intended complete local research
-workspace. Some notebooks and analytical data artifacts
-may be excluded from the published repository pending
-privacy and redistribution review.
+The public repository contains all three research
+notebooks, the Streamlit source code and all 27
+application data assets required for normal operation.
+
+Raw user-level datasets, original bulk metadata dumps
+and additional local research intermediates are not
+included.
 
 ## Local Application Installation
 
-Python 3.11 was used during application development
-and standalone verification.
+Python 3.11.14 was used for isolated local application
+verification. Python 3.11 is recommended for local use.
 
-The following instructions assume access to the complete
-authorized application bundle, including its analytical assets.
+The public repository includes the analytical assets
+required to run the application without retraining.
 
 ### macOS and Linux
 
 ```bash
+git clone https://github.com/hariharakrishna-code/BookIQ.git
 cd BookIQ/streamlit_app
 
 python3.11 -m venv .venv
-
 source .venv/bin/activate
 
 python -m pip install -r requirements.txt
-
 python -m streamlit run app.py
 ```
 
 ### Windows PowerShell
 
 ```powershell
+git clone https://github.com/hariharakrishna-code/BookIQ.git
 cd BookIQ/streamlit_app
 
 py -3.11 -m venv .venv
-
 .venv\Scripts\Activate.ps1
 
 python -m pip install -r requirements.txt
-
 python -m streamlit run app.py
 ```
 
-Open the local URL displayed by Streamlit,
-normally http://localhost:8501.
+Open the local URL displayed by Streamlit, normally
+http://localhost:8501.
 
-The application requires the analytical assets in
-`streamlit_app/data/`. A source-only checkout without these
-assets is not a complete runnable application.
+The application reads its precomputed analytical
+artifacts from `streamlit_app/data/`.
 
-Clean-environment installation remains subject to final
-dependency verification.
+Installation and application execution were verified
+in an isolated macOS ARM64 environment. The Windows
+instructions are provided for convenience but were
+not independently tested.
+
+See [VALIDATION_REPORT.md](VALIDATION_REPORT.md)
+for the tested environment and validation scope.
 
 ## Research Notebooks
 
@@ -425,6 +503,13 @@ Bappy Ahmed (2025).
 The initial cleaned dataset used in the earlier personalized
 research branch matches the locally retained upstream dataset.
 
+The earlier tutorial-based filtering retained users with
+at least 200 ratings and books with at least 50 ratings,
+with duplicate interactions removed.
+
+The final BookIQ analytical population was constructed
+separately from the raw Book-Crossing files.
+
 The upstream software is distributed under the MIT License.
 Its original copyright and license notice are preserved.
 
@@ -433,19 +518,27 @@ See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 ## AI Assistance
 
 OpenAI ChatGPT (GPT-6.2 during the final development
-and documentation stages) was used to assist with
-selected aspects of Python programming, debugging,
-Streamlit interface development, experimental design,
-statistical analysis, research calculations,
-software testing, validation and documentation.
+and report preparation stages; earlier model versions
+were not systematically recorded) was used to assist with:
 
-I was responsible for conducting the research,
-executing the analyses, reviewing and understanding
-the generated code, verifying the outputs,
+- Writing, refining, understanding and debugging Python code.
+- Developing Streamlit pages and interactive controls.
+- Experimental design, statistical analysis and research calculations.
+- Software testing, validation and compatibility troubleshooting.
+- GitHub organization and technical documentation.
+- Presentation slide development and speaking preparation.
+- Written report drafting, organization and formatting.
+
+AI generated substantial portions of code and assisted
+with the preparation of project materials.
+
+I was responsible for executing the analyses, reviewing
+and understanding the generated code, making final
+methodological decisions, checking analytical outputs,
 interpreting the results and explaining the findings.
 
-AI-generated suggestions and code were reviewed
-and tested through local execution and validation.
+AI-generated code and suggestions were reviewed and
+tested through local execution and analytical validation.
 
 Further details are provided in
 [AI_DISCLOSURE.md](AI_DISCLOSURE.md).
@@ -463,11 +556,18 @@ permission and privacy review.
 
 ## Project Status
 
-Research analysis and interactive application development
-are complete.
+- Research analysis: completed.
+- Streamlit application development: completed.
+- GitHub repository publication: completed.
+- Streamlit Cloud deployment: completed.
+- Final presentation and peer reviews: completed.
+- Written final report: completed.
 
-Repository publication, clean-environment verification
-and final research documentation are being finalized.
+The public application provides access to the preserved
+analytical results without requiring model retraining.
+
+Complete end-to-end research notebook reproduction
+has not been independently established.
 
 ## Clean Environment Validation
 
@@ -502,3 +602,47 @@ availability and original research statistics are preserved.
 
 The deployed application uses precomputed research results
 and does not retrain models using the replacement messages.
+
+## Final Notebook Portability and Research Dependencies
+
+The three research notebooks use repository-relative
+initialization through `research_config.py`.
+
+Notebook 03 uses the centralized `OPENLIBRARY_DIR`
+configuration, which resolves to:
+
+```text
+artifacts/openlibrary/
+```
+
+This local directory contains Open Library metadata,
+ISBN-to-work mappings, semantic validation records,
+description-selection artifacts and modeling split
+assignments.
+
+The original research intermediates are not included
+in the public repository. Researchers reproducing the
+analysis must regenerate or separately obtain the
+required local dependencies, subject to applicable
+data-use conditions.
+
+The final portability audit corrected 19 executable
+path references without changing the analytical
+procedures or published analytical assets.
+
+Historical Markdown is retained for research context.
+Some historical code is archived as Markdown rather
+than executable cells.
+
+Notebook execution counts and saved outputs were
+cleared during publication preparation. Consequently,
+execution order cannot be established from the
+published notebook metadata.
+
+All three notebooks passed structural validation and
+the final static path inspection. Complete end-to-end
+execution has not been revalidated.
+
+The deployed Streamlit application operates using its
+separately prepared analytical assets and does not
+require the private research intermediates.

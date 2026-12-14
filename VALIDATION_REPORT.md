@@ -145,3 +145,120 @@ after targeted follow-up verification.
 No unresolved failures remained within the tested
 scope, and the existing research and application
 files were preserved.
+
+---
+
+## Final Publication Verification — December 13, 2026
+
+This section supplements the earlier validation evidence
+and records the final publication checks.
+
+### Notebook Portability
+
+| Verification | Result |
+|---|---:|
+| Notebooks structurally validated | 3/3 |
+| Total notebook cells | 429 |
+| Executable code cells | 206 |
+| Corrected executable path references | 19 |
+| Remaining detected machine-specific paths | 0 |
+| Saved error outputs | 0 |
+| Saved execution counts | 0 |
+| Local research metadata files preserved | 18/18 |
+| Published analytical assets preserved | 27/27 |
+
+Repository-relative initialization is provided through
+`research_config.py`. Open Library research intermediates
+are configured under `artifacts/openlibrary/`.
+
+The 18 local research files were verified using SHA-256
+hashes and remain excluded from Git.
+
+Historical Markdown was preserved, and some historical
+code is retained as non-executable Markdown.
+
+Notebook outputs and execution counts were cleared during
+publication preparation. The absence of saved errors does
+not demonstrate successful notebook execution.
+
+### Clean-Checkout Application Verification
+
+Tested Git commit: `937bad0`.
+
+The application was tested using a clean committed snapshot
+created with `git archive HEAD` and the previously prepared
+isolated Python environment.
+
+The dependency consistency check reported no broken
+requirements. A fresh dependency installation was not
+performed during this final check.
+
+| Application page | Result |
+|---|---|
+| Home | Pass |
+| Explore Books | Pass |
+| Rating Prediction | Pass |
+| Recommendations | Pass |
+| Exploratory Data Analysis | Pass |
+| Data Preparation | Pass |
+| Feature Engineering & NLP | Pass |
+| Model Performance | Pass |
+| Documentation | Pass |
+
+All nine pages passed default-state Streamlit AppTest
+checks with zero application exceptions and zero errors.
+
+Nine intentional scientific limitation warnings and
+expected bare-mode ScriptRunContext diagnostics were
+observed.
+
+The clean snapshot did not contain private research
+directories. All nine tested pages operated using the
+published analytical assets.
+
+### Public Deployment Data Integrity
+
+| Verification | Result |
+|---|---:|
+| Published analytical assets | 27/27 |
+| Unique catalog ISBNs | 1,130 |
+| Books with description placeholders | 1,000 |
+| Books without descriptions | 130 |
+| Training books | 894 |
+| Held-out testing books | 236 |
+| Selected experiment | E06 |
+
+All 27 published analytical assets matched their protected
+SHA-256 hashes before and after testing.
+
+Original research descriptions are not distributed in
+the public deployment catalog.
+
+### Final Documentation Review
+
+The README, data source documentation and AI disclosure
+were revised to clarify the research purpose, dataset
+provenance, earlier tutorial filtering, analytical
+methodology, AI assistance and reproduction limitations.
+
+The documentation includes AI assistance with report
+organization and formatting. Complete disclosure of
+all AI contributions requires manual content review.
+
+### Verification Scope and Remaining Limitations
+
+- Complete end-to-end notebook execution was not revalidated.
+- Historical notebook execution order remains unverified.
+- External Open Library data may change over time.
+- Private research intermediates are not publicly distributed.
+- Full-text redistribution permissions remain unverified.
+- The incremental predictive benefit of NLP remains inconclusive.
+- Recommendation relevance lacks independent human evaluation.
+- The final application check did not repeat every widget interaction.
+
+No models were retrained and no published analytical
+results were modified.
+
+The application verification applies to commit `937bad0`.
+Final documentation and notebook portability revisions
+were prepared locally after that commit.
