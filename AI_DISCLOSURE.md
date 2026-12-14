@@ -80,5 +80,4 @@ I take responsibility for the final project, including
 its implementation, interpretation of results, research
 conclusions and submitted materials.
 
-Complete end-to-end research notebook reproduction
-has not been independently established.
+
