@@ -527,7 +527,7 @@ were not systematically recorded) was used to assist with:
 - Software testing, validation and compatibility troubleshooting.
 - GitHub organization and technical documentation.
 - Presentation slide development and speaking preparation.
-- Written report drafting, organization and formatting.
+- Report, organization and formatting.
 
 AI generated substantial portions of code and assisted
 with the preparation of project materials.
